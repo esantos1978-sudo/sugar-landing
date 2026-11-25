@@ -253,14 +253,16 @@ const hero = await css('.hero-title', ['color']);
 const heroOutline = await css('.outline-text', ['-webkit-text-stroke-color']);
 const heroMeta = await css('.hero-meta', ['border-top-color']);
 const heroScroll = await css('.hero-meta-scroll', ['color']);
-const heroScrim = await css('.hero-image-container', ['background-color', 'content', 'pointer-events'], '::after');
+const heroImage = await css('.hero-image', ['object-fit', 'object-position', 'opacity']);
+const heroScrim = await css('.hero-image-container', ['content', 'background-color'], '::after');
 check('hero: titular negro, outline negro, meta sutil y scroll en fucsia',
     eq(hero.color, EXPECT.text) && eq(heroOutline['-webkit-text-stroke-color'], EXPECT.text) &&
     eq(heroMeta['border-top-color'], EXPECT.borderLight) && eq(heroScroll.color, EXPECT.accentHover),
     { hero: hero.color, outline: heroOutline['-webkit-text-stroke-color'], meta: heroMeta['border-top-color'], scroll: heroScroll.color });
-check('hero: velo blanco sobre la foto garantiza lectura del titular',
-    eq(heroScrim['background-color'], 'rgba(255, 255, 255, 0.55)') && eq(heroScrim['pointer-events'], 'none'),
-    heroScrim);
+check('hero: foto de campaña sin velo (contraste propio del fondo claro)',
+    eq(heroScrim.content, 'none') && eq(heroScrim['background-color'], 'rgba(0, 0, 0, 0)') &&
+    eq(heroImage.opacity, '1') && eq(heroImage['object-fit'], 'cover'),
+    { scrim: heroScrim, image: heroImage });
 
 /* ================= 3. Grid y tarjetas ================= */
 const grid = await css('#drops', ['background-color', 'border-top-color']);
@@ -548,11 +550,13 @@ check('bottom nav movil: fondo blanco puro, linea negra, iconos negros y activo 
     eq(bottomNavIdle.color, EXPECT.text) && eq(bottomNavActive.color, EXPECT.accentHover),
     { bottomNav, idle: bottomNavIdle.color, active: bottomNavActive.color });
 
-const mobileScrim = await css('.hero-image-container', ['background-color'], '::after');
+const mobileScrim = await css('.hero-image-container', ['content', 'background-color'], '::after');
 const mobileHeroTitle = await css('.hero-title', ['color']);
-check('movil: titular negro y velo mas ligero sobre la foto',
-    eq(mobileHeroTitle.color, EXPECT.text) && eq(mobileScrim['background-color'], 'rgba(255, 255, 255, 0.35)'),
-    { title: mobileHeroTitle.color, scrim: mobileScrim['background-color'] });
+const mobileHeroImage = await css('.hero-image', ['opacity']);
+check('movil: titular negro y foto nitida, sin velo',
+    eq(mobileHeroTitle.color, EXPECT.text) && eq(mobileScrim.content, 'none') &&
+    eq(mobileScrim['background-color'], 'rgba(0, 0, 0, 0)') && eq(mobileHeroImage.opacity, '1'),
+    { title: mobileHeroTitle.color, scrim: mobileScrim, imageOpacity: mobileHeroImage.opacity });
 
 const mobileHeroShot = await screenshot('palette-mobile-hero.png', await clipOf('.hero-brutal'));
 const mobileCardShot = await screenshot('palette-mobile-card.png', await clipOf('[data-product="tee-black"]'));

@@ -88,7 +88,7 @@ sugar-landing/
 │   └── script.js       # Lógica de UI, Observer y E-commerce
 ├── assets/
 │   └── images/         # Assets optimizados (WebP/JPG/PNG)
-│       ├── hero-bg.webp        # LCP image (fetchpriority="high")
+│       ├── hero-overlay.webp    # LCP image (fetchpriority="high")
 │       ├── bleed-block.webp    # "Born in the block" full-bleed overlay
 │       ├── lookbook-01.webp    # Lookbook slide 01
 │       ├── lookbook-02.jpg     # Lookbook slide 02
@@ -114,7 +114,7 @@ Performance and accessibility were treated as **design constraints**, not as a p
 
 ### ⚡ Performance decisions
 
-- WebP for photographic assets (`hero-bg`, `bleed-block`, lookbook slides), with transparent PNGs kept only where the product cut-out requires an alpha channel.
+- WebP for photographic assets (`hero-overlay`, `bleed-block`, lookbook slides), with transparent PNGs kept only where the product cut-out requires an alpha channel.
 - The hero image — the LCP element — is the only image loaded eagerly, and it carries `fetchpriority="high"`.
 - Everything below the fold uses `loading="lazy"` + `decoding="async"` so the first paint is never blocked.
 - All animations are CSS-only (`transform`/`opacity`) with `will-change` hints on the marquees.

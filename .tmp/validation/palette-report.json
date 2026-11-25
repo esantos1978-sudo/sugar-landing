@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T11:14:28.459Z",
+  "generatedAt": "2026-11-25T10:07:12.317Z",
   "viewport": "1600x1000 + 390x844",
   "images": {
     "ok": true,
@@ -74,12 +74,18 @@
       }
     },
     {
-      "name": "hero: velo blanco sobre la foto garantiza lectura del titular",
+      "name": "hero: foto de campaña sin velo (contraste propio del fondo claro)",
       "ok": true,
       "detail": {
-        "background-color": "rgba(255, 255, 255, 0.55)",
-        "content": "\"\"",
-        "pointer-events": "none"
+        "scrim": {
+          "content": "none",
+          "background-color": "rgba(0, 0, 0, 0)"
+        },
+        "image": {
+          "object-fit": "cover",
+          "object-position": "50% 40%",
+          "opacity": "1"
+        }
       }
     },
     {
@@ -495,11 +501,15 @@
       }
     },
     {
-      "name": "movil: titular negro y velo mas ligero sobre la foto",
+      "name": "movil: titular negro y foto nitida, sin velo",
       "ok": true,
       "detail": {
         "title": "rgb(10, 10, 10)",
-        "scrim": "rgba(255, 255, 255, 0.35)"
+        "scrim": {
+          "content": "none",
+          "background-color": "rgba(0, 0, 0, 0)"
+        },
+        "imageOpacity": "1"
       }
     }
   ],

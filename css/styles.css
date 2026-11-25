@@ -148,17 +148,8 @@ img { display: block; max-width: 100%; }
     transition: filter 0.5s ease;
 }
 .hero-image-container:hover .hero-image { filter: grayscale(0%) contrast(1); }
-/* Velo blanco: el titular negro se lee siempre sobre la foto.
-   Al hover se retira y la imagen se revela a color. */
-.hero-image-container::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: rgba(255, 255, 255, 0.55);
-    transition: opacity 0.5s ease;
-    pointer-events: none;
-}
-.hero-image-container:hover::after { opacity: 0; }
+/* Sin velo: la foto de campaña tiene fondo claro, así que el titular negro
+   se lee por contraste propio y la imagen se ve nítida. */
 .hero-meta {
     display: flex;
     justify-content: space-between;
@@ -759,8 +750,6 @@ footer .logo-svg { color: var(--inverse-text); }
     .hero-title { font-size: clamp(2rem, 12vw, 8rem); }
     .logo-svg { height: 1.8rem; }
     .hero-image-container { width: 80vw; height: 34vh; top: 20%; right: 10%; }
-    .hero-image { opacity: 0.6; }
-    .hero-image-container::after { background: rgba(255, 255, 255, 0.35); }
     .hero-meta { position: relative; z-index: 11; flex-direction: column; align-items: flex-start; margin-top: 2.5rem; }
     .grid-section { padding: 3rem 1.5rem; }
     .product-item:nth-child(n) { grid-column: span 12; grid-row: auto; }
