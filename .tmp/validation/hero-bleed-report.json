@@ -1,0 +1,815 @@
+{
+  "generatedAt": "2026-11-28T11:47:17.858Z",
+  "viewport": {
+    "desktop": {
+      "w": 1600,
+      "h": 1000
+    },
+    "mobile": {
+      "w": 390,
+      "h": 844
+    }
+  },
+  "passed": 33,
+  "total": 33,
+  "checks": [
+    {
+      "name": "hero usa bleed-block.webp",
+      "pass": true,
+      "detail": "assets/images/bleed-block.webp"
+    },
+    {
+      "name": "hero tiene la clase hero--dark",
+      "pass": true,
+      "detail": [
+        "hero-brutal",
+        "hero--dark"
+      ]
+    },
+    {
+      "name": "hero fondo #0a0a0a (contraste del titular claro)",
+      "pass": true,
+      "detail": "rgb(10, 10, 10)"
+    },
+    {
+      "name": "titular solido #fafafa",
+      "pass": true,
+      "detail": "rgb(250, 250, 250)"
+    },
+    {
+      "name": "titular outline stroke #fafafa 2px",
+      "pass": true,
+      "detail": {
+        "stroke": "rgb(250, 250, 250)",
+        "width": "2px"
+      }
+    },
+    {
+      "name": "hero meta info #fafafa",
+      "pass": true,
+      "detail": "rgb(250, 250, 250)"
+    },
+    {
+      "name": "hero meta scroll muted inverso",
+      "pass": true,
+      "detail": "rgb(161, 161, 170)"
+    },
+    {
+      "name": "borde meta visible sobre negro",
+      "pass": true,
+      "detail": "rgba(250, 250, 250, 0.18)"
+    },
+    {
+      "name": "quality tag fondo #fafafa / texto #0a0a0a",
+      "pass": true,
+      "detail": {
+        "bg": "rgb(250, 250, 250)",
+        "color": "rgb(10, 10, 10)"
+      }
+    },
+    {
+      "name": "quality tag conserva borde punteado fucsia",
+      "pass": true,
+      "detail": {
+        "style": "dashed",
+        "color": "rgb(255, 0, 153)"
+      }
+    },
+    {
+      "name": "scrim ::after activo y scopeado",
+      "pass": true,
+      "detail": {
+        "content": "\"\"",
+        "position": "absolute",
+        "bg": "rgba(0, 0, 0, 0.25)",
+        "inset": "0px 0px 0px 0px"
+      }
+    },
+    {
+      "name": "hero imagen cargada",
+      "pass": true,
+      "detail": {
+        "w": 2752,
+        "h": 1536
+      }
+    },
+    {
+      "name": "bleed usa hero-overlay.webp",
+      "pass": true,
+      "detail": "assets/images/hero-overlay.webp"
+    },
+    {
+      "name": "bleed imagen cargada",
+      "pass": true,
+      "detail": {
+        "w": 1376,
+        "h": 768
+      }
+    },
+    {
+      "name": "bleed texto claro (#fafafa / outline)",
+      "pass": true,
+      "detail": {
+        "title": "rgb(250, 250, 250)",
+        "stroke": "rgb(250, 250, 250)"
+      }
+    },
+    {
+      "name": "bleed subtitulo #fafafa (legibilidad)",
+      "pass": true,
+      "detail": "rgb(250, 250, 250)"
+    },
+    {
+      "name": "bleed sin solapamiento texto/cara",
+      "pass": true,
+      "detail": {
+        "face": {
+          "x": 998.5500000000001,
+          "y": 213.8418604651163,
+          "w": 317.00000000000006,
+          "h": 283.0883720930233
+        },
+        "rects": [
+          {
+            "x": 64,
+            "y": 134.796875,
+            "w": 147.375,
+            "h": 15
+          },
+          {
+            "x": 64,
+            "y": 149.796875,
+            "w": 814.421875,
+            "h": 188
+          },
+          {
+            "x": 64,
+            "y": 286.59375,
+            "w": 730.96875,
+            "h": 324.796875
+          },
+          {
+            "x": 207.5,
+            "y": 620.1875,
+            "w": 574.078125,
+            "h": 44
+          }
+        ],
+        "overlaps": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "bleed brightness 0.45 (rango 0.35-0.55)",
+      "pass": true,
+      "detail": "grayscale(1) contrast(1.15) brightness(0.45)"
+    },
+    {
+      "name": "bleed conserva grayscale + contraste",
+      "pass": true,
+      "detail": "grayscale(1) contrast(1.15) brightness(0.45)"
+    },
+    {
+      "name": "bleed titulo grande con contraste >= 3:1 (p95)",
+      "pass": true,
+      "detail": {
+        "p95": "0.168",
+        "ratio": "4.61"
+      }
+    },
+    {
+      "name": "bleed subtitulo con contraste >= 4.5:1 (p95)",
+      "pass": true,
+      "detail": {
+        "p95": "0.168",
+        "ratio": "4.61"
+      }
+    },
+    {
+      "name": "bleed conserva detalle en la zona de la cara",
+      "pass": true,
+      "detail": {
+        "mean": "0.011",
+        "p95": "0.112",
+        "skinMean": "0.006",
+        "skinP95": "0.019"
+      }
+    },
+    {
+      "name": "JS: talla XL activa y Quick Add -> ADDED + toast",
+      "pass": true,
+      "detail": {
+        "activeSize": "XL",
+        "addedText": "ADDED [XL]",
+        "addedClass": true,
+        "toastVisible": true
+      }
+    },
+    {
+      "name": "sin scroll horizontal a 1600px",
+      "pass": true,
+      "detail": "0px"
+    },
+    {
+      "name": "390px: titular #fafafa y outline #fafafa",
+      "pass": true,
+      "detail": {
+        "title": "rgb(250, 250, 250)",
+        "stroke": "rgb(250, 250, 250)"
+      }
+    },
+    {
+      "name": "390px: tag #fafafa / texto #0a0a0a",
+      "pass": true,
+      "detail": {
+        "bg": "rgb(250, 250, 250)",
+        "color": "rgb(10, 10, 10)"
+      }
+    },
+    {
+      "name": "390px: meta info #fafafa",
+      "pass": true,
+      "detail": "rgb(250, 250, 250)"
+    },
+    {
+      "name": "390px: hero oscuro",
+      "pass": true,
+      "detail": "rgb(10, 10, 10)"
+    },
+    {
+      "name": "sin scroll horizontal a 390px",
+      "pass": true,
+      "detail": "0px"
+    },
+    {
+      "name": "390px: bleed sin solapamiento texto/cara",
+      "pass": true,
+      "detail": {
+        "objectPosition": "46% 40%",
+        "titleFont": "48px",
+        "face": {
+          "x": 333.63814453125,
+          "y": 141.789375,
+          "w": 181.456640625,
+          "h": 162.04500000000002
+        },
+        "rects": [
+          {
+            "x": 66.40625,
+            "y": 163.40625,
+            "w": 257.1875,
+            "h": 60
+          },
+          {
+            "x": 79.578125,
+            "y": 206.59375,
+            "w": 230.84375,
+            "h": 103.1875
+          },
+          {
+            "x": 36.8125,
+            "y": 335.96875,
+            "w": 316.359375,
+            "h": 38
+          }
+        ],
+        "overlaps": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "1024px: bleed sin solape/overflow",
+      "pass": true,
+      "detail": {
+        "titleFont": "97.28px",
+        "face": {
+          "x": 707.8066666666667,
+          "y": 224.00000000000003,
+          "w": 286.6666666666667,
+          "h": 256
+        },
+        "rects": [
+          {
+            "x": 40.953125,
+            "y": 232.671875,
+            "w": 521.234375,
+            "h": 121
+          },
+          {
+            "x": 40.953125,
+            "y": 320.21875,
+            "w": 467.828125,
+            "h": 208.546875
+          },
+          {
+            "x": 40.953125,
+            "y": 546.3125,
+            "w": 502.28125,
+            "h": 44
+          }
+        ],
+        "overlaps": [
+          0,
+          0,
+          0
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "768px: bleed sin solape/overflow",
+      "pass": true,
+      "detail": {
+        "titleFont": "72.96px",
+        "face": {
+          "x": 529.13,
+          "y": 168.00000000000003,
+          "w": 215,
+          "h": 192
+        },
+        "rects": [
+          {
+            "x": 30.71875,
+            "y": 172.515625,
+            "w": 390.921875,
+            "h": 91
+          },
+          {
+            "x": 30.71875,
+            "y": 238.171875,
+            "w": 350.875,
+            "h": 156.65625
+          },
+          {
+            "x": 30.71875,
+            "y": 416.484375,
+            "w": 408.828125,
+            "h": 38
+          }
+        ],
+        "overlaps": [
+          0,
+          0,
+          0
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "480px: bleed sin solape/overflow",
+      "pass": true,
+      "detail": {
+        "titleFont": "48px",
+        "face": {
+          "x": 396.65,
+          "y": 168.00000000000003,
+          "w": 215,
+          "h": 192
+        },
+        "rects": [
+          {
+            "x": 19.1875,
+            "y": 199.71875,
+            "w": 257.1875,
+            "h": 60
+          },
+          {
+            "x": 19.1875,
+            "y": 242.90625,
+            "w": 230.84375,
+            "h": 103.1875
+          },
+          {
+            "x": 19.1875,
+            "y": 372.28125,
+            "w": 233.515625,
+            "h": 59
+          }
+        ],
+        "overlaps": [
+          0,
+          0,
+          0
+        ],
+        "overflow": 0
+      }
+    }
+  ],
+  "hero": {
+    "classList": [
+      "hero-brutal",
+      "hero--dark"
+    ],
+    "heroBg": "rgb(10, 10, 10)",
+    "src": "assets/images/bleed-block.webp",
+    "alt": "Streetwear model standing in a graffiti-covered skatepark",
+    "natural": {
+      "w": 2752,
+      "h": 1536
+    },
+    "filter": "grayscale(1) contrast(1.2)",
+    "objectPosition": "50% 40%",
+    "titleColor": "rgb(250, 250, 250)",
+    "outlineStroke": "rgb(250, 250, 250)",
+    "outlineWidth": "2px",
+    "metaInfoColor": "rgb(250, 250, 250)",
+    "metaScrollColor": "rgb(161, 161, 170)",
+    "metaBorder": "rgba(250, 250, 250, 0.18)",
+    "tagBg": "rgb(250, 250, 250)",
+    "tagColor": "rgb(10, 10, 10)",
+    "tagBorderStyle": "dashed",
+    "tagBorderColor": "rgb(255, 0, 153)",
+    "scrimContent": "\"\"",
+    "scrimPosition": "absolute",
+    "scrimBg": "rgba(0, 0, 0, 0.25)",
+    "scrimInset": "0px 0px 0px 0px",
+    "titleRect": {
+      "x": 32,
+      "y": 333.5,
+      "w": 1521,
+      "h": 353.59375
+    },
+    "imageRect": {
+      "x": 865.75,
+      "y": 220,
+      "w": 640,
+      "h": 600
+    },
+    "viewport": {
+      "w": 1600,
+      "h": 1000
+    }
+  },
+  "bleed": {
+    "src": "assets/images/hero-overlay.webp",
+    "alt": "Model wearing a black SUGR bucket hat against a white wall",
+    "natural": {
+      "w": 1376,
+      "h": 768
+    },
+    "filter": "grayscale(1) contrast(1.15) brightness(0.45)",
+    "objectPosition": "46% 40%",
+    "container": {
+      "x": 0,
+      "y": 1030,
+      "w": 1585,
+      "h": 800
+    },
+    "rendered": {
+      "w": 1585.0000000000002,
+      "h": 884.6511627906978,
+      "ox": 1.0459189070388675e-13,
+      "oy": 33.8604651162791
+    },
+    "face": {
+      "x": 998.5500000000001,
+      "y": 213.8418604651163,
+      "w": 317.00000000000006,
+      "h": 283.0883720930233
+    },
+    "textRects": [
+      {
+        "x": 64,
+        "y": 134.796875,
+        "w": 147.375,
+        "h": 15
+      },
+      {
+        "x": 64,
+        "y": 149.796875,
+        "w": 814.421875,
+        "h": 188
+      },
+      {
+        "x": 64,
+        "y": 286.59375,
+        "w": 730.96875,
+        "h": 324.796875
+      },
+      {
+        "x": 207.5,
+        "y": 620.1875,
+        "w": 574.078125,
+        "h": 44
+      }
+    ],
+    "overlaps": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "titleColor": "rgb(250, 250, 250)",
+    "outlineStroke": "rgb(250, 250, 250)",
+    "labelColor": "rgb(255, 0, 153)",
+    "subColor": "rgb(250, 250, 250)",
+    "titleFont": "152px"
+  },
+  "mobile": {
+    "titleColor": "rgb(250, 250, 250)",
+    "outlineStroke": "rgb(250, 250, 250)",
+    "metaInfo": "rgb(250, 250, 250)",
+    "tagBg": "rgb(250, 250, 250)",
+    "tagColor": "rgb(10, 10, 10)",
+    "heroBg": "rgb(10, 10, 10)",
+    "titleRect": {
+      "x": 24,
+      "y": 391.3125,
+      "w": 342,
+      "h": 79.53125
+    },
+    "tagRect": {
+      "x": 23.788326263427734,
+      "y": 493.1187438964844,
+      "w": 198.32958984375,
+      "h": 29.434356689453125
+    },
+    "viewport": {
+      "w": 390,
+      "h": 844
+    }
+  },
+  "mobileBleed": {
+    "objectPosition": "46% 40%",
+    "titleFont": "48px",
+    "face": {
+      "x": 333.63814453125,
+      "y": 141.789375,
+      "w": 181.456640625,
+      "h": 162.04500000000002
+    },
+    "rects": [
+      {
+        "x": 66.40625,
+        "y": 163.40625,
+        "w": 257.1875,
+        "h": 60
+      },
+      {
+        "x": 79.578125,
+        "y": 206.59375,
+        "w": 230.84375,
+        "h": 103.1875
+      },
+      {
+        "x": 36.8125,
+        "y": 335.96875,
+        "w": 316.359375,
+        "h": 38
+      }
+    ],
+    "overlaps": [
+      0,
+      0,
+      0
+    ]
+  },
+  "responsive": {
+    "480": {
+      "titleFont": "48px",
+      "face": {
+        "x": 396.65,
+        "y": 168.00000000000003,
+        "w": 215,
+        "h": 192
+      },
+      "rects": [
+        {
+          "x": 19.1875,
+          "y": 199.71875,
+          "w": 257.1875,
+          "h": 60
+        },
+        {
+          "x": 19.1875,
+          "y": 242.90625,
+          "w": 230.84375,
+          "h": 103.1875
+        },
+        {
+          "x": 19.1875,
+          "y": 372.28125,
+          "w": 233.515625,
+          "h": 59
+        }
+      ],
+      "overlaps": [
+        0,
+        0,
+        0
+      ],
+      "overflow": 0
+    },
+    "768": {
+      "titleFont": "72.96px",
+      "face": {
+        "x": 529.13,
+        "y": 168.00000000000003,
+        "w": 215,
+        "h": 192
+      },
+      "rects": [
+        {
+          "x": 30.71875,
+          "y": 172.515625,
+          "w": 390.921875,
+          "h": 91
+        },
+        {
+          "x": 30.71875,
+          "y": 238.171875,
+          "w": 350.875,
+          "h": 156.65625
+        },
+        {
+          "x": 30.71875,
+          "y": 416.484375,
+          "w": 408.828125,
+          "h": 38
+        }
+      ],
+      "overlaps": [
+        0,
+        0,
+        0
+      ],
+      "overflow": 0
+    },
+    "1024": {
+      "titleFont": "97.28px",
+      "face": {
+        "x": 707.8066666666667,
+        "y": 224.00000000000003,
+        "w": 286.6666666666667,
+        "h": 256
+      },
+      "rects": [
+        {
+          "x": 40.953125,
+          "y": 232.671875,
+          "w": 521.234375,
+          "h": 121
+        },
+        {
+          "x": 40.953125,
+          "y": 320.21875,
+          "w": 467.828125,
+          "h": 208.546875
+        },
+        {
+          "x": 40.953125,
+          "y": 546.3125,
+          "w": 502.28125,
+          "h": 44
+        }
+      ],
+      "overlaps": [
+        0,
+        0,
+        0
+      ],
+      "overflow": 0
+    }
+  },
+  "brightnessAnalysis": {
+    "0.35": {
+      "text": {
+        "mean": 0.08569946884849274,
+        "p50": 0.08650046203654975,
+        "p90": 0.09989872824711389,
+        "p95": 0.09989872824711389,
+        "max": 0.09989872824711389,
+        "count": 26526
+      },
+      "face": {
+        "mean": 0.006844044825383891,
+        "p50": 0.0009105809506465124,
+        "p90": 0.008568125618069307,
+        "p95": 0.06662593864377289,
+        "max": 0.09758734714186246,
+        "count": 5680
+      },
+      "skin": {
+        "mean": 0.004064604573125222,
+        "p50": 0.0021246888848418626,
+        "p90": 0.008023192985384994,
+        "p95": 0.01228648835691587,
+        "max": 0.09989872824711389,
+        "count": 3136
+      },
+      "sub": {
+        "mean": 0.0864557851649599,
+        "p50": 0.08650046203654975,
+        "p90": 0.09989872824711389,
+        "p95": 0.09989872824711389,
+        "max": 0.09989872824711389,
+        "count": 1728
+      },
+      "contrastP95": 6.717868869040177,
+      "contrastMax": 6.717868869040177,
+      "contrastSub": 6.717868869040177
+    },
+    "0.45": {
+      "text": {
+        "mean": 0.14498515161039394,
+        "p50": 0.14702726649759498,
+        "p90": 0.16826940018969075,
+        "p95": 0.16826940018969075,
+        "max": 0.16826940018969075,
+        "count": 26526
+      },
+      "face": {
+        "mean": 0.011114566666261035,
+        "p50": 0.00121410793419535,
+        "p90": 0.01298303234217301,
+        "p95": 0.1119324278369056,
+        "max": 0.1651321945016676,
+        "count": 5680
+      },
+      "skin": {
+        "mean": 0.006123821246602401,
+        "p50": 0.0027317428519395373,
+        "p90": 0.011612245179743885,
+        "p95": 0.018500220128379697,
+        "max": 0.16826940018969075,
+        "count": 3136
+      },
+      "sub": {
+        "mean": 0.146276242226101,
+        "p50": 0.14702726649759498,
+        "p90": 0.16826940018969075,
+        "p95": 0.16826940018969075,
+        "max": 0.16826940018969075,
+        "count": 1728
+      },
+      "contrastP95": 4.613564700891876,
+      "contrastMax": 4.613564700891876,
+      "contrastSub": 4.613564700891876
+    },
+    "0.55": {
+      "text": {
+        "mean": 0.2236883612871136,
+        "p50": 0.22322795731680853,
+        "p90": 0.26225065752969623,
+        "p95": 0.26225065752969623,
+        "max": 0.26225065752969623,
+        "count": 26526
+      },
+      "face": {
+        "mean": 0.016660667142657553,
+        "p50": 0.00121410793419535,
+        "p90": 0.017641954488384078,
+        "p95": 0.16826940018969075,
+        "max": 0.2581828529215958,
+        "count": 5680
+      },
+      "skin": {
+        "mean": 0.00871363636357661,
+        "p50": 0.0033465357638991604,
+        "p90": 0.016807375752887384,
+        "p95": 0.026241221894849894,
+        "max": 0.26225065752969623,
+        "count": 3136
+      },
+      "sub": {
+        "mean": 0.22562967562927216,
+        "p50": 0.22322795731680853,
+        "p90": 0.26225065752969623,
+        "p95": 0.26225065752969623,
+        "max": 0.26225065752969623,
+        "count": 1728
+      },
+      "contrastP95": 3.2249731929042627,
+      "contrastMax": 3.2249731929042627,
+      "contrastSub": 3.2249731929042627
+    }
+  },
+  "interaction": {
+    "activeSize": "XL",
+    "addedText": "ADDED [XL]",
+    "addedClass": true,
+    "toastVisible": true
+  },
+  "overflow": {
+    "desktop": 0,
+    "mobile": 0
+  },
+  "screenshots": {
+    "hero1600": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\hero-bleed-hero-1600.png",
+    "bleed1600": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\hero-bleed-bleed-1600.png",
+    "hero390": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\hero-bleed-hero-390.png",
+    "bleed390": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\hero-bleed-bleed-390.png",
+    "variants": {
+      "0.35": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\hero-bleed-brightness-035.png",
+      "0.45": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\hero-bleed-brightness-045.png",
+      "0.55": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\hero-bleed-brightness-055.png"
+    }
+  }
+}
