@@ -80,14 +80,26 @@
             </div>
         </section>
 
-        <!-- Grid de producto -->
+        <!-- 047 Collection: Friends & Family (grid privado) -->
         <section class="grid-section" id="drops">
-            <div class="grid-header">
-                <span>[ Latest Drops ]</span>
-                <span>06 Items</span>
+            <div class="section-header">
+                <span class="section-label">[ FRIENDS &amp; FAMILY ]</span>
+                <h2 class="section-title font-display">047 COLLECTION.</h2>
+                <p class="section-subtitle">Six models. Thirty euros. No restocks. If you have the code, this is your drop.</p>
             </div>
 
-            <div class="product-grid">
+            <div class="lock-panel" id="lock-047">
+                <span class="lock-kicker">PRIVATE DROP</span>
+                <h3 class="lock-title">047 COLLECTION</h3>
+                <p class="lock-text">Edición exclusiva para amigos y familia. Introduce tu código para ver los 6 modelos.</p>
+                <form class="lock-form" id="lock-form" novalidate>
+                    <input type="text" id="lock-code" class="lock-input" placeholder="ENTER CODE" autocomplete="off" autocapitalize="characters" aria-label="Código colección 047">
+                    <button type="submit" class="lock-button">UNLOCK</button>
+                </form>
+                <p class="lock-error" id="lock-error" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="product-grid grid-wrapper is-locked" id="drop-047-grid">
                 <!-- ITEM 1: BLACK TEE -->
                 <div class="product-item fade-in" data-product="tee-black">
                     <div class="product-img-wrap">
@@ -98,7 +110,7 @@
                     <div class="product-info-rich">
                         <div class="product-header">
                             <h3 class="product-name">HEAVYWEIGHT TEE / BLACK</h3>
-                            <span class="product-price">€55.00</span>
+                            <span class="product-price">€30.00</span>
                         </div>
                         <div class="size-selector">
                             <span class="size-label">SIZE:</span>
@@ -107,9 +119,7 @@
                             <button class="size-btn" type="button" data-size="L">L</button>
                             <button class="size-btn" type="button" data-size="XL">XL</button>
                         </div>
-                        <button class="quick-add-btn" type="button">
-                            <span class="btn-text">QUICK ADD +</span>
-                        </button>
+                        <a href="#" class="reserve-btn" data-model="TEE BLACK">RESERVE →</a>
                     </div>
                 </div>
 
@@ -122,7 +132,7 @@
                     <div class="product-info-rich">
                         <div class="product-header">
                             <h3 class="product-name">LOGO TEE / SAGE</h3>
-                            <span class="product-price">€50.00</span>
+                            <span class="product-price">€30.00</span>
                         </div>
                         <div class="size-selector">
                             <span class="size-label">SIZE:</span>
@@ -131,9 +141,7 @@
                             <button class="size-btn active" type="button" data-size="L">L</button>
                             <button class="size-btn" type="button" data-size="XL">XL</button>
                         </div>
-                        <button class="quick-add-btn" type="button">
-                            <span class="btn-text">QUICK ADD +</span>
-                        </button>
+                        <a href="#" class="reserve-btn" data-model="TEE SAGE">RESERVE →</a>
                     </div>
                 </div>
 
@@ -147,7 +155,7 @@
                     <div class="product-info-rich">
                         <div class="product-header">
                             <h3 class="product-name">GRAPHIC TEE / FLAMINGO</h3>
-                            <span class="product-price">€50.00</span>
+                            <span class="product-price">€30.00</span>
                         </div>
                         <div class="size-selector">
                             <span class="size-label">SIZE:</span>
@@ -156,9 +164,7 @@
                             <button class="size-btn" type="button" data-size="L">L</button>
                             <button class="size-btn" type="button" data-size="XL">XL</button>
                         </div>
-                        <button class="quick-add-btn" type="button">
-                            <span class="btn-text">QUICK ADD +</span>
-                        </button>
+                        <a href="#" class="reserve-btn" data-model="TEE FLAMINGO">RESERVE →</a>
                     </div>
                 </div>
 
@@ -171,7 +177,7 @@
                     <div class="product-info-rich">
                         <div class="product-header">
                             <h3 class="product-name">KOI GRAPHIC TEE / BLACK</h3>
-                            <span class="product-price">€50.00</span>
+                            <span class="product-price">€30.00</span>
                         </div>
                         <div class="size-selector">
                             <span class="size-label">SIZE:</span>
@@ -180,9 +186,7 @@
                             <button class="size-btn" type="button" data-size="L">L</button>
                             <button class="size-btn" type="button" data-size="XL">XL</button>
                         </div>
-                        <button class="quick-add-btn" type="button">
-                            <span class="btn-text">QUICK ADD +</span>
-                        </button>
+                        <a href="#" class="reserve-btn" data-model="KOI GRAPHIC TEE / BLACK">RESERVE →</a>
                     </div>
                 </div>
 
@@ -195,7 +199,7 @@
                     <div class="product-info-rich">
                         <div class="product-header">
                             <h3 class="product-name">ESSENTIAL TEE / OFF WHITE</h3>
-                            <span class="product-price">€55.00</span>
+                            <span class="product-price">€30.00</span>
                         </div>
                         <div class="size-selector">
                             <span class="size-label">SIZE:</span>
@@ -204,9 +208,7 @@
                             <button class="size-btn active" type="button" data-size="L">L</button>
                             <button class="size-btn" type="button" data-size="XL">XL</button>
                         </div>
-                        <button class="quick-add-btn" type="button">
-                            <span class="btn-text">QUICK ADD +</span>
-                        </button>
+                        <a href="#" class="reserve-btn" data-model="ESSENTIAL TEE / OFF WHITE">RESERVE →</a>
                     </div>
                 </div>
 
@@ -219,7 +221,7 @@
                     <div class="product-info-rich">
                         <div class="product-header">
                             <h3 class="product-name">BIRD GRAPHIC TEE / SAGE</h3>
-                            <span class="product-price">€50.00</span>
+                            <span class="product-price">€30.00</span>
                         </div>
                         <div class="size-selector">
                             <span class="size-label">SIZE:</span>
@@ -228,9 +230,7 @@
                             <button class="size-btn" type="button" data-size="L">L</button>
                             <button class="size-btn" type="button" data-size="XL">XL</button>
                         </div>
-                        <button class="quick-add-btn" type="button">
-                            <span class="btn-text">QUICK ADD +</span>
-                        </button>
+                        <a href="#" class="reserve-btn" data-model="BIRD GRAPHIC TEE / SAGE">RESERVE →</a>
                     </div>
                 </div>
             </div>

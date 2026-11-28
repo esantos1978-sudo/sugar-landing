@@ -1,139 +1,209 @@
 /**
  * SUGR® — Urban Streetwear
  * Reveal progresivo de los productos al entrar en el viewport.
- * Interacciones de e-commerce: selector de tallas, Quick Add + toast y nav móvil.
+ * Interacciones: selector de tallas, gate 047, RESERVE + toast y nav móvil.
  */
-document.addEventListener('DOMContentLoaded', () => {
-    const items = document.querySelectorAll('.fade-in');
+const TALLY_FORM_URL = "https://tally.so/r/WJz19Q"; // TODO: URL real del formulario Tally
+const CODE_047 = "SUGR047";
+const UNLOCK_KEY = "sugr_047_unlocked";
 
-    // Accesibilidad: si el usuario prefiere menos movimiento, mostramos todo.
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.addEventListener("DOMContentLoaded", () => {
+  const items = document.querySelectorAll(".fade-in");
 
-    // Fallback para navegadores sin IntersectionObserver.
-    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
-        items.forEach(el => el.classList.add('visible'));
-    } else {
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    // La animación es de entrada: dejamos de observar el elemento.
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.1 });
+  // Accesibilidad: si el usuario prefiere menos movimiento, mostramos todo.
+  const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
 
-        items.forEach(el => observer.observe(el));
+  // Fallback para navegadores sin IntersectionObserver.
+  if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+    items.forEach((el) => el.classList.add("visible"));
+  } else {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            // La animación es de entrada: dejamos de observar el elemento.
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1 },
+    );
+
+    items.forEach((el) => observer.observe(el));
+  }
+
+  // 1. Size Selection Logic
+  document.querySelectorAll(".size-selector").forEach((selector) => {
+    const buttons = selector.querySelectorAll(".size-btn");
+
+    // Estado inicial accesible (coherente con la clase .active del HTML).
+    buttons.forEach((btn) =>
+      btn.setAttribute(
+        "aria-pressed",
+        btn.classList.contains("active") ? "true" : "false",
+      ),
+    );
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        buttons.forEach((b) => {
+          b.classList.remove("active");
+          b.setAttribute("aria-pressed", "false");
+        });
+        btn.classList.add("active");
+        btn.setAttribute("aria-pressed", "true");
+      });
+    });
+  });
+
+  // 2. Toast reutilizable, gate 047 y reservas
+  const toast = document.getElementById("cart-toast");
+  const toastMessage = document.getElementById("toast-message");
+  const TOAST_DURATION = 2500;
+  let toastTimeout;
+
+  const showToast = (message, duration = TOAST_DURATION) => {
+    if (!toast || !toastMessage) return;
+
+    toastMessage.textContent = message;
+    toast.classList.add("visible");
+
+    clearTimeout(toastTimeout);
+    toastTimeout = setTimeout(() => {
+      toast.classList.remove("visible");
+    }, duration);
+  };
+
+  const lockPanel = document.getElementById("lock-047");
+  const lockForm = document.getElementById("lock-form");
+  const lockInput = document.getElementById("lock-code");
+  const lockError = document.getElementById("lock-error");
+  const dropGrid = document.querySelector("#drops .grid-wrapper");
+
+  const unlock = () => {
+    if (dropGrid) dropGrid.classList.remove("is-locked");
+    if (lockPanel) lockPanel.classList.add("is-unlocked");
+    if (lockError) lockError.textContent = "";
+    if (lockInput) {
+      lockInput.removeAttribute("aria-invalid");
+      lockInput.value = "";
     }
 
-    // 1. Size Selection Logic
-    document.querySelectorAll('.size-selector').forEach(selector => {
-        const buttons = selector.querySelectorAll('.size-btn');
+    try {
+      sessionStorage.setItem(UNLOCK_KEY, "1");
+    } catch (error) {
+      // sessionStorage puede estar bloqueado (modo privado); el resto sigue funcionando.
+    }
+  };
 
-        // Estado inicial accesible (coherente con la clase .active del HTML).
-        buttons.forEach(btn => btn.setAttribute('aria-pressed', btn.classList.contains('active') ? 'true' : 'false'));
+  let alreadyUnlocked = false;
+  try {
+    alreadyUnlocked = sessionStorage.getItem(UNLOCK_KEY) === "1";
+  } catch (error) {
+    alreadyUnlocked = false;
+  }
 
-        buttons.forEach(btn => {
-            btn.addEventListener('click', () => {
-                buttons.forEach(b => {
-                    b.classList.remove('active');
-                    b.setAttribute('aria-pressed', 'false');
-                });
-                btn.classList.add('active');
-                btn.setAttribute('aria-pressed', 'true');
-            });
-        });
+  if (alreadyUnlocked) {
+    unlock();
+  } else {
+    const code = new URLSearchParams(window.location.search).get("code");
+    if (code && code.trim().toUpperCase() === CODE_047) {
+      unlock();
+      try {
+        const cleanUrl = new URL(window.location.href);
+        cleanUrl.searchParams.delete("code");
+        history.replaceState(
+          null,
+          "",
+          `${cleanUrl.pathname}${cleanUrl.search}${cleanUrl.hash}`,
+        );
+      } catch (error) {
+        // Si el navegador bloquea replaceState, el desbloqueo ya está aplicado.
+      }
+    }
+  }
+
+  if (lockForm && lockInput && lockError) {
+    lockForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      if (lockInput.value.trim().toUpperCase() === CODE_047) {
+        unlock();
+        return;
+      }
+
+      lockError.textContent = "Invalid code";
+      lockInput.setAttribute("aria-invalid", "true");
+      lockInput.classList.remove("shake");
+      void lockInput.offsetWidth; // reinicia la animación si se repite el error
+      lockInput.classList.add("shake");
+      lockInput.focus();
     });
 
-    // 2. Quick Add & Toast Notification Logic
-    const toast = document.getElementById('cart-toast');
-    const toastMessage = document.getElementById('toast-message');
-    const quickAddButtons = document.querySelectorAll('.quick-add-btn');
-    const TOAST_DURATION = 2500;
-    let toastTimeout;
-    let resetState = null;
-
-    // Restaura el feedback del último botón pulsado (evita textos "ADDED" colgados).
-    const restoreButton = () => {
-        if (!resetState) return;
-        resetState.label.textContent = resetState.originalText;
-        resetState.button.classList.remove('added');
-        resetState = null;
-    };
-
-    quickAddButtons.forEach(btn => {
-        btn.addEventListener('click', (e) => {
-            e.preventDefault();
-            const productCard = btn.closest('.product-item');
-            if (!productCard) return;
-
-            const nameEl = productCard.querySelector('.product-name');
-            const sizeEl = productCard.querySelector('.size-btn.active');
-            const label = btn.querySelector('.btn-text');
-            if (!nameEl || !sizeEl || !label) return;
-
-            const productName = nameEl.textContent.trim();
-            const activeSize = sizeEl.textContent.trim();
-
-            // Si se añade otro producto antes del reset, limpiamos el anterior.
-            restoreButton();
-
-            const originalText = label.textContent;
-            label.textContent = `ADDED [${activeSize}]`;
-            btn.classList.add('added');
-            resetState = { button: btn, label, originalText };
-
-            if (toast && toastMessage) {
-                toastMessage.textContent = `${productName} (${activeSize}) ADDED TO BAG`;
-                toast.classList.add('visible');
-
-                clearTimeout(toastTimeout);
-                toastTimeout = setTimeout(() => {
-                    toast.classList.remove('visible');
-                    restoreButton();
-                }, TOAST_DURATION);
-            } else {
-                // Sin toast en el DOM, devolvemos el botón a su estado original igualmente.
-                clearTimeout(toastTimeout);
-                toastTimeout = setTimeout(restoreButton, TOAST_DURATION);
-            }
-        });
+    lockInput.addEventListener("input", () => {
+      if (lockError.textContent) lockError.textContent = "";
+      lockInput.removeAttribute("aria-invalid");
     });
+  }
 
-    // 3. Mobile Bottom Nav: estado activo al navegar entre secciones
-    const mobileNavItems = document.querySelectorAll('.mobile-bottom-nav .nav-item');
-    mobileNavItems.forEach(item => {
-        item.addEventListener('click', () => {
-            mobileNavItems.forEach(navItem => {
-                navItem.classList.remove('active');
-                navItem.removeAttribute('aria-current');
-            });
-            item.classList.add('active');
-            item.setAttribute('aria-current', 'true');
-        });
+  document.querySelectorAll(".reserve-btn").forEach((btn) => {
+    btn.addEventListener("click", (event) => {
+      event.preventDefault();
+
+      const card = btn.closest(".product-item");
+      const activeSize = card ? card.querySelector(".size-btn.active") : null;
+      const model = btn.dataset.model || "";
+      const size = activeSize ? activeSize.textContent.trim() : "";
+
+      if (TALLY_FORM_URL.includes("CAMBIAR_ESTO")) {
+        showToast("Formulario de reserva sin configurar todavía");
+        return;
+      }
+
+      const reserveUrl = `${TALLY_FORM_URL}?model=${encodeURIComponent(model)}&size=${encodeURIComponent(size)}`;
+      window.open(reserveUrl, "_blank", "noopener");
     });
+  });
 
-    // 4. "Notify Me" Feedback (Next Drop): no añade al carrito, solo confirma
-    //    el registro con un estado temporal. Usamos una clase (no estilos
-    //    inline) para no romper el :hover definido en CSS.
-    document.querySelectorAll('.notify-btn').forEach(btn => {
-        const label = btn.querySelector('.btn-text');
-        if (!label) return;
-
-        const originalText = label.textContent;
-        let resetTimeout;
-
-        btn.addEventListener('click', (e) => {
-            e.preventDefault();
-            clearTimeout(resetTimeout);
-
-            label.textContent = 'REGISTERED ✓';
-            btn.classList.add('registered');
-
-            resetTimeout = setTimeout(() => {
-                label.textContent = originalText;
-                btn.classList.remove('registered');
-            }, 2000);
-        });
+  // 3. Mobile Bottom Nav: estado activo al navegar entre secciones
+  const mobileNavItems = document.querySelectorAll(
+    ".mobile-bottom-nav .nav-item",
+  );
+  mobileNavItems.forEach((item) => {
+    item.addEventListener("click", () => {
+      mobileNavItems.forEach((navItem) => {
+        navItem.classList.remove("active");
+        navItem.removeAttribute("aria-current");
+      });
+      item.classList.add("active");
+      item.setAttribute("aria-current", "true");
     });
+  });
+
+  // 4. "Notify Me" Feedback (Next Drop): no añade al carrito, solo confirma
+  //    el registro con un estado temporal. Usamos una clase (no estilos
+  //    inline) para no romper el :hover definido en CSS.
+  document.querySelectorAll(".notify-btn").forEach((btn) => {
+    const label = btn.querySelector(".btn-text");
+    if (!label) return;
+
+    const originalText = label.textContent;
+    let resetTimeout;
+
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      clearTimeout(resetTimeout);
+
+      label.textContent = "REGISTERED ✓";
+      btn.classList.add("registered");
+
+      resetTimeout = setTimeout(() => {
+        label.textContent = originalText;
+        btn.classList.remove("registered");
+      }, 2000);
+    });
+  });
 });

@@ -21,6 +21,7 @@
 
 - [🎯 About the Project](#-about-the-project)
 - [✨ Key Features](#-key-features)
+- [🔒 047 Collection (Friends & Family)](#-047-collection-friends--family)
 - [🛠️ Tech Stack](#-tech-stack)
 - [📂 Project Structure](#-project-structure)
 - [⚡ Performance & Accessibility](#-performance--accessibility)
@@ -39,26 +40,48 @@
 
 The visual language is **Neo-Brutalism**: raw 1px borders, oversized **Unbounded** typography, outlined headline text, full-bleed monochrome photography and a single neon-pink accent (`#FF0099`) used with surgical restraint. Nothing is soft, nothing is rounded, nothing is decorative for the sake of it.
 
-Underneath that aggressive surface lives a **conversion-first e-commerce UX**: thumb-reachable navigation, preselected sizes, a single-tap *Quick Add* flow and instant feedback on every action. The result is a storefront that reads like an editorial, behaves like a native app, and loads like a static page.
+Underneath that aggressive surface lives a **conversion-first e-commerce UX**: thumb-reachable navigation, preselected sizes, a single-tap *RESERVE* flow and instant feedback on every action. The result is a storefront that reads like an editorial, behaves like a native app, and loads like a static page.
 
 > **The challenge:** deliver a drop-ready storefront for a fashion brand with zero backend, zero build pipeline and zero framework overhead — without sacrificing the product interactions modern shoppers expect.
 >
-> **The approach:** semantic HTML as the foundation, utility-first CSS for speed of iteration, hand-written CSS for motion and layout, and ~120 lines of vanilla JS for the commerce logic.
+> **The approach:** semantic HTML as the foundation, utility-first CSS for speed of iteration, hand-written CSS for motion and layout, and a small vanilla JS layer for the commerce logic.
 
 ---
 
 ## ✨ Key Features
 
 - ✅ **Uniform CSS Grid** — A 12-column layout (`grid-template-columns: repeat(12, 1fr)`) with six equal Drop 01 cards in two rows of three. Each card spans 4 columns on desktop, 6 on tablet (`≤ 1024px`, two per row) and 12 on mobile (`≤ 768px`, one per row), scoped to `.grid-section` so the Next Drop grid keeps its own four-up layout.
-- ✅ **E-Commerce UX** — Interactive size selector (`aria-pressed` state synced with the active class) and a *Quick Add* button that confirms the exact product **and** size in a live Toast notification — no page reload, no dead-end click.
+- ✅ **047 Friends & Family Gate** — The Drop 01 section is private by default: a lock panel replaces the grid until the visitor enters `SUGR047`. The unlock persists in `sessionStorage` and can be shared with `?code=SUGR047`; the rest of the storefront stays public.
+- ✅ **E-Commerce UX** — Interactive size selector (`aria-pressed` state synced with the active class) and a *RESERVE* link that carries the exact model **and** active size to the Tally form. While the form URL is still a placeholder, the existing Toast explains that reservations are not configured yet.
 - ✅ **Next Drop / Waitlist Section** — A second, uniform 4-up grid (`.next-drop-grid`) for the upcoming collection, with neon `COMING SOON` badges and non-destructive *Notify Me* buttons that confirm with a 2-second `REGISTERED ✓` state. Collapses to 2 columns on tablet and 1 column on mobile.
 - ✅ **Scroll-Snap Lookbook** — Full-bleed horizontal gallery using `scroll-snap-type: x mandatory` + `scroll-snap-align: center`, with a hidden scrollbar for a native-app feel on touch devices.
 - ✅ **Mobile-First Navigation** — Fixed bottom navigation bar on mobile (`≤ 768px`), engineered around the thumb-zone and padded with `env(safe-area-inset-bottom)` so it never collides with iOS gesture bars.
 - ✅ **Performance Optimized** — Compressed WebP/JPEG assets (the newest product shots are 58 KB and 29 KB), `fetchpriority="high"` + `loading="eager"` on the LCP hero image, and `loading="lazy"` + `decoding="async"` on everything below the fold.
 - ✅ **Zero Bloat** — 100% Vanilla JS (no jQuery, no React) and Tailwind CSS via CDN. No `npm install`, no bundler, no hydration cost.
-- ✅ **Progressive Enhancement** — The page is fully readable without JavaScript thanks to a `<noscript>` fallback that reveals every `.fade-in` element; commerce interactions simply layer on top.
+- ✅ **Progressive Enhancement** — A `<noscript>` fallback reveals every `.fade-in` element, and the rest of the storefront stays readable without JavaScript. The private 047 grid is the deliberate exception: it needs JS to unlock.
 - ✅ **Motion That Respects Users** — Scroll reveals use `IntersectionObserver`, and the entire motion layer is disabled under `prefers-reduced-motion: reduce`, both in CSS and in JS.
 - ✅ **Brutalist Micro-Details** — Infinite CSS-only marquees (top ticker + oversized bottom marquee), grayscale-to-color image hover, outlined display type via `-webkit-text-stroke`, and custom inline SVG logotype.
+
+---
+
+## 🔒 047 Collection (Friends & Family)
+
+The main product section (`#drops`) is a private drop, not a public catalogue. The section header, lock panel and product grid live together, but the grid starts with `is-locked` and is hidden until the correct code is entered. The hero, origins, Next Drop, manifesto, lookbook and craft teaser remain public.
+
+| Piece | Implementation |
+| :--- | :--- |
+| **Access code** | `SUGR047` (trimmed and uppercased on submit). |
+| **Persistence** | `sessionStorage` key `sugr_047_unlocked`; reloads in the same tab stay unlocked. |
+| **Share link** | `?code=SUGR047` unlocks on load, then `history.replaceState` removes the `code` parameter so the URL ends clean. |
+| **Locked state** | `.lock-panel` visible, `.grid-wrapper.is-locked` hidden. |
+| **Unlocked state** | `.lock-panel.is-unlocked` hidden, grid visible. |
+| **Products** | Six cards at `€30.00`, each with `<a class="reserve-btn" data-model="...">RESERVE →</a>`. |
+| **Models sent to Tally** | `TEE BLACK`, `TEE SAGE`, `TEE FLAMINGO`, `KOI GRAPHIC TEE / BLACK`, `ESSENTIAL TEE / OFF WHITE`, `BIRD GRAPHIC TEE / SAGE`. |
+| **Tally form** | `TALLY_FORM_URL` in `js/script.js` is currently `https://tally.so/r/CAMBIAR_ESTO`. Replace it with the real form URL (the `TODO` marks the line). |
+| **Reservation URL** | `${TALLY_FORM_URL}?model=${encodeURIComponent(model)}&size=${encodeURIComponent(size)}`, opened in a new tab. `size` comes from the active `.size-btn` inside the same card. |
+| **Placeholder behaviour** | While `TALLY_FORM_URL` still contains `CAMBIAR_ESTO`, RESERVE does not navigate; it shows the existing toast: *Formulario de reserva sin configurar todavía*. |
+
+To test the locked state again after unlocking, clear `sessionStorage` for the site (or use a private window) and reload without `?code=`.
 
 ---
 
@@ -69,7 +92,7 @@ Underneath that aggressive surface lives a **conversion-first e-commerce UX**: t
 | **HTML5** | Semantic structure and accessibility: `<nav>`, `<main>`, `<section>`, `<footer>`, plus ARIA labels, `aria-live` and `aria-pressed` states. |
 | **Tailwind CSS** | Utility-first styling (CDN build) for rapid iteration on spacing, responsive utilities and small state styles. |
 | **Custom CSS** | The design layer: brutalist borders, marquees, image filters, `clamp()` fluid type, scroll-snap and all motion. |
-| **Vanilla JS** | Intersection Observer reveals, size selector state, Quick Add + Toast logic and mobile nav state — no dependencies. |
+| **Vanilla JS** | Intersection Observer reveals, size selector state, 047 unlock/sessionStorage logic, RESERVE + Toast and mobile nav state — no dependencies. |
 | **Vercel** | Deploy, CI/CD on every push to `main`, and global edge hosting. |
 | **Unbounded** | Display typeface (Google Fonts, weights 300/500/700/900) that carries the entire brand voice. |
 
@@ -118,7 +141,7 @@ Performance and accessibility were treated as **design constraints**, not as a p
 - The hero image — the LCP element — is the only image loaded eagerly, and it carries `fetchpriority="high"`.
 - Everything below the fold uses `loading="lazy"` + `decoding="async"` so the first paint is never blocked.
 - All animations are CSS-only (`transform`/`opacity`) with `will-change` hints on the marquees.
-- No JS framework, no hydration, no blocking bundle: the entire interaction layer is ~120 lines.
+- No JS framework, no hydration, no blocking bundle: the entire interaction layer stays under 200 lines.
 - Fluid typography via `clamp()` removes the need for dozens of media-query font overrides.
 
 ### ♿ Accessibility decisions
@@ -192,8 +215,8 @@ Design is only valuable when it moves a business metric. These are the deliberat
 | Decision | What it solves | Where it lives |
 | :--- | :--- | :--- |
 | **Preselected size** on every product | Removes a mandatory choice before purchase | `.size-btn.active` |
-| **Quick Add** with inline confirmation | A single tap from interest to bag — no product page detour | `js/script.js` |
-| **Contextual Toast** (`PRODUCT (SIZE) ADDED TO BAG`) | Instant, unambiguous feedback, announced to screen readers | `#cart-toast` |
+| **RESERVE with preselected size** | A single tap from interest to the Tally form, carrying model + size — no product page detour | `.reserve-btn`, `js/script.js` |
+| **Contextual Toast** (e.g. reservation form not configured) | Instant, unambiguous feedback, announced to screen readers | `#cart-toast` |
 | **Thumb-zone bottom nav** | Mobile users never stretch to reach navigation | `.mobile-bottom-nav` |
 | **Scarcity messaging** (`NO RESTOCKS`, `0 Restocks`) | Frames the drop as time-sensitive and limited | Ticker / manifesto stats |
 | **Quality proof** (`320 GSM`, `GARMENT DYED`, `100% Organic Cotton`) | Justifies premium pricing at a glance | Product badges / stats |
@@ -213,7 +236,7 @@ The current build is a complete, conversion-oriented front end on purpose: it va
 - [ ] **Waitlist backend** — persist *Notify Me* signups (email + ESP/webhook) instead of the local 2-second confirmation state.
 - [ ] **Content layer** — move products to Markdown/JSON or a headless CMS so drops ship without touching markup.
 - [ ] **Production CSS build** — compile Tailwind with the CLI and purge unused utilities to replace the CDN runtime.
-- [ ] **Analytics & events** — instrument `quick_add`, size changes and lookbook engagement.
+- [ ] **Analytics & events** — instrument `reserve_click`, size changes and lookbook engagement.
 - [ ] **Social preview** — Open Graph image, favicon set and `sitemap.xml`.
 
 ---

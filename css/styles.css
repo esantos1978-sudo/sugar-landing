@@ -234,6 +234,109 @@ img { display: block; max-width: 100%; }
     text-transform: uppercase;
 }
 .grid-header span:last-child { color: var(--accent-hover); }
+
+/* ---------- 047 Collection: Friends & Family gate ---------- */
+.lock-panel {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 48px 24px;
+    border: 1px solid #E1E1E1;
+    border-radius: 3px;
+    background: #F7F7F7;
+    text-align: center;
+}
+.lock-kicker {
+    display: block;
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: #d4007f;
+    text-transform: uppercase;
+}
+.lock-title {
+    margin: 12px 0 12px;
+    font-family: 'Unbounded', sans-serif;
+    font-size: 2rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #0a0a0a;
+    text-transform: uppercase;
+}
+.lock-text {
+    max-width: 400px;
+    margin: 0 auto;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #666666;
+}
+.lock-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+}
+.lock-input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #0a0a0a;
+    border-radius: 3px;
+    background: #ffffff;
+    color: #0a0a0a;
+    font-family: 'Space Mono', monospace;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-align: center;
+    text-transform: uppercase;
+    outline: none;
+}
+.lock-input::placeholder {
+    color: #888888;
+    letter-spacing: 0.12em;
+}
+.lock-input:focus {
+    border-color: var(--accent);
+}
+.lock-button {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #000000;
+    border-radius: 3px;
+    background: #000000;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+.lock-button:hover,
+.lock-button:focus-visible {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: #000000;
+}
+.lock-error {
+    min-height: 1.4em;
+    margin: 12px 0 0;
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    color: #d4007f;
+}
+@keyframes lock-shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-6px); }
+    40%, 80% { transform: translateX(6px); }
+}
+.lock-input.shake {
+    animation: lock-shake 0.35s ease;
+}
+.grid-wrapper.is-locked { display: none; }
+.lock-panel.is-unlocked { display: none; }
+
 .product-grid {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
@@ -680,6 +783,32 @@ footer .logo-svg { color: var(--inverse-text); }
     color: #000000;
     border-color: var(--accent);
 }
+/* Reserva 047: mismo lenguaje visual que el antiguo Quick Add. */
+.reserve-btn {
+    display: block;
+    width: 100%;
+    padding: 10px 16px;
+    border: 1px solid #000000;
+    border-radius: 3px;
+    background: #000000;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+.reserve-btn:hover,
+.reserve-btn:focus-visible {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: #000000;
+}
 
 /* --- Toast Notification --- */
 .cart-toast {
@@ -962,6 +1091,14 @@ footer .logo-svg { color: var(--inverse-text); }
     .quality-tag { font-size: 0.6rem; padding: 0.3rem 0.8rem; }
     .hero-meta { position: relative; z-index: 11; flex-direction: column; align-items: flex-start; margin-top: 2.5rem; }
     .grid-section { padding: 3rem 1.5rem; }
+    /* El titular 047 necesita un escalón menos en móvil para no forzar
+       el ancho mínimo de la página con "COLLECTION." en una sola palabra. */
+    .grid-section .section-title {
+        font-size: clamp(2rem, 8vw, 3rem);
+        line-height: 0.95;
+        overflow-wrap: break-word;
+    }
+    .lock-panel { padding: 32px 16px; }
     /* Drop 01: 1 card por fila en móvil */
     .grid-section .product-item { grid-column: span 12; }
     body { padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px)); }
@@ -1000,4 +1137,5 @@ footer .logo-svg { color: var(--inverse-text); }
     .product-item.fade-in { transition: none; }
     .fade-in { opacity: 1; transform: none; }
     .cart-toast { transition: none; }
+    .lock-input.shake { animation: none; }
 }
