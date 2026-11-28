@@ -1,6 +1,6 @@
 /* =============================================================
    SUGR® — Urban Streetwear
-   Estilos brutalistas: marquees, hero y grid asimétrico
+   Estilos brutalistas: marquees, hero y grid uniforme de producto
    ============================================================= */
 
 /* ---------- Variables ---------- */
@@ -76,6 +76,8 @@ img { display: block; max-width: 100%; }
     border-bottom: 1px solid var(--border);
 }
 .logo-svg { height: 2.5rem; width: auto; max-width: 100%; display: block; color: var(--text); }
+/* El logo enlaza a la home (craft.html no es la portada) */
+.logo-link { display: block; color: inherit; text-decoration: none; }
 .nav-links { display: flex; gap: 2rem; }
 .nav-link {
     font-size: 0.75rem;
@@ -164,6 +166,39 @@ img { display: block; max-width: 100%; }
 .hero-meta-info { max-width: 300px; }
 .hero-meta-scroll { white-space: nowrap; color: var(--accent-hover); }
 
+/* ---------- Etiqueta tejida: QUALITY LIKE QUALITY ---------- */
+/* Etiqueta física simulada: fondo negro, texto mono, costura punteada fucsia
+   y una rotación mínima para que no parezca un badge de interfaz.
+   `align-self` es necesario porque .hero-brutal es una columna flex y, sin
+   él, la etiqueta se estiraría a todo el ancho del hero. */
+.quality-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    align-self: flex-start;
+    position: relative;
+    z-index: 10;
+    background: #0a0a0a;
+    color: #ffffff;
+    padding: 0.4rem 1rem;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    border: 1px dashed var(--accent); /* Borde punteado fucsia simulando costura */
+    margin-top: 1.5rem;
+    transform: rotate(-1deg); /* Ligera rotación para aspecto orgánico */
+}
+.tag-stitch {
+    width: 4px;
+    height: 4px;
+    background: var(--accent);
+    border-radius: 50%;
+    /* Los puntos de costura no deben encogerse si el texto se parte */
+    flex: 0 0 4px;
+}
+
 /* Grid */
 .grid-section { padding: 4rem 2rem; border-top: 1px solid var(--border); background: var(--bg); }
 .grid-header {
@@ -179,37 +214,36 @@ img { display: block; max-width: 100%; }
     grid-template-columns: repeat(12, 1fr);
     gap: 1rem;
 }
+/* === PRODUCT CARDS - FA WORLD INSPIRED STYLE === */
 .product-item {
     position: relative;
-    border: 1px solid var(--border);
-    background: var(--bg);
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border: 1px solid #E1E1E1;
+    border-radius: 3px;
     overflow: hidden;
-    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    transition: box-shadow 0.2s ease;
 }
-/* Brutalista: el borde se vuelve fucsia y aparece una sombra dura del mismo color */
 .product-item:hover {
-    border-color: var(--accent);
-    box-shadow: 4px 4px 0 0 var(--accent);
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.17);
+    border-color: #E1E1E1; /* Mantener borde sutil, no cambiar a fucsia */
 }
-/* Destacado: flamingo con acento neón (después del hover para mantenerlo) */
-.product-item:nth-child(3) { border-color: var(--accent); }
-.product-item:nth-child(1) { grid-column: span 7; grid-row: span 2; }
-.product-item:nth-child(2) { grid-column: span 5; }
-.product-item:nth-child(3) { grid-column: span 5; }
-/* Fila inferior: 3 productos ocupando 4 columnas cada uno (4+4+4 = 12) */
-.product-item:nth-child(4),
-.product-item:nth-child(5),
-.product-item:nth-child(6) {
+/* Drop 01: grid uniforme, 3 cards por fila */
+.grid-section .product-item {
     grid-column: span 4;
     grid-row: auto;
 }
 
 .product-img-wrap {
+    position: relative;
+    flex: 1 1 auto;
     width: 100%;
-    height: 100%;
+    height: auto;
     min-height: 300px;
     overflow: hidden;
-    background: var(--photo-bg); /* gris real del fondo de las fotos (evita costura en la celda alta) */
+    background: #F7F7F7; /* Gris muy claro para el plato */
+    border-radius: 3px 3px 0 0;
 }
 .product-img-wrap img {
     width: 100%;
@@ -274,10 +308,10 @@ footer .logo-svg { color: var(--inverse-text); }
     opacity: 1;
     transform: translateY(0);
 }
-/* Los productos conservan su transición de borde/sombra al hacer hover */
+/* Los productos conservan su transición de sombra al hacer hover
+   y mantienen la animación de aparición por scroll. */
 .product-item.fade-in {
-    transition: border-color 0.3s ease,
-                box-shadow 0.3s ease,
+    transition: box-shadow 0.2s ease,
                 opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
                 transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -473,124 +507,123 @@ footer .logo-svg { color: var(--inverse-text); }
 }
 
 /* --- E-commerce Product Card Upgrades --- */
-/* La card pasa a columna: imagen arriba (flexible) + panel de compra abajo.
-   Así el grid asimétrico 7/5 + 5 sigue intacto. */
-.product-item {
-    display: flex;
-    flex-direction: column;
-}
+/* Estilo minimalista inspirado en FA World: card blanca, borde sutil,
+   tipografía Inter compacta y CTA negro. La card ya es columna desde su
+   definición base, así que el grid uniforme 2×3 sigue intacto. */
 .product-info-rich {
     flex: 0 0 auto;
-    padding: 1.5rem;
+    padding: 16px; /* 16px = 4x4 */
     display: flex;
     flex-direction: column;
-    gap: 1rem;
-    background: var(--bg);
-    border-top: 1px solid var(--border-light);
+    gap: 12px; /* 12px = 3x4 */
+    background: #ffffff;
 }
 .product-header {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 1rem;
+    gap: 8px;
 }
 .product-name {
-    font-family: 'Unbounded', sans-serif;
-    font-weight: 700;
-    font-size: 0.9rem;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #000000;
     text-transform: uppercase;
-    line-height: 1.2;
+    letter-spacing: 0.02em;
     margin: 0;
 }
 .product-price {
-    font-family: 'Unbounded', sans-serif;
-    font-weight: 700;
-    font-size: 1rem;
-    color: var(--accent-hover);
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #000000; /* Negro, no fucsia */
     white-space: nowrap;
 }
 .product-badge {
     position: absolute;
-    top: 1rem;
-    right: 1rem;
-    background: var(--bg);
-    color: var(--text);
-    font-size: 0.65rem;
-    font-weight: 700;
-    padding: 0.25rem 0.5rem;
+    top: 8px;
+    right: 8px;
+    background: #F7F7F7;
+    color: #000000;
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 4px 8px;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    border: 1px solid var(--border);
-    z-index: 2;
+    border: 1px solid #E1E1E1;
+    border-radius: 3px;
 }
 .neon-badge {
-    background: var(--accent);
-    color: var(--accent-contrast);
+    background: var(--accent); /* Mantener fucsia para badges destacados */
+    color: #000000;
     border-color: var(--accent);
 }
 .size-selector {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: 8px;
 }
 .size-label {
-    font-size: 0.7rem;
-    color: var(--muted);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    color: #888888;
     text-transform: uppercase;
-    font-weight: 700;
-    margin-right: 0.5rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    margin-right: 4px;
 }
 .size-btn {
-    width: 2.5rem;
-    height: 2.5rem;
+    width: 32px;
+    height: 32px;
     display: flex;
     align-items: center;
     justify-content: center;
     background: transparent;
-    border: 1px solid var(--border);
-    color: var(--text);
-    font-family: 'Unbounded', sans-serif;
-    font-size: 0.75rem;
-    font-weight: 700;
+    border: 1px solid #E1E1E1;
+    border-radius: 3px;
+    color: #000000;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
     cursor: pointer;
-    transition: all 0.2s ease;
+    transition: all 0.15s ease;
+    padding: 0;
 }
-.size-btn:not(.active):hover { border-color: var(--accent); color: var(--accent-hover); }
+.size-btn:hover {
+    border-color: #000000;
+}
 .size-btn.active {
-    background: var(--text);
-    color: var(--bg);
-    border-color: var(--text);
+    background: #000000;
+    color: #ffffff;
+    border-color: #000000;
 }
 .quick-add-btn {
     width: 100%;
-    padding: 1rem;
-    background: var(--text);
-    color: var(--bg);
-    border: 1px solid var(--text);
-    font-family: 'Unbounded', sans-serif;
-    font-size: 0.8rem;
-    font-weight: 900;
+    padding: 10px 16px;
+    background: #000000;
+    color: #ffffff;
+    border: 1px solid #000000;
+    border-radius: 3px;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     cursor: pointer;
-    transition: all 0.2s ease;
+    transition: all 0.15s ease;
 }
 .quick-add-btn:hover {
-    background: var(--accent);
+    background: var(--accent); /* Fucsia en hover */
     border-color: var(--accent);
-    color: var(--accent-contrast);
+    color: #000000;
 }
 .quick-add-btn.added {
     background: var(--accent);
+    color: #000000;
     border-color: var(--accent);
-    color: var(--accent-contrast);
-}
-
-/* La imagen ocupa el espacio restante de la card (item 1 sigue siendo la celda alta) */
-.product-img-wrap {
-    position: relative;
-    flex: 1 1 auto;
-    height: auto;
 }
 
 /* --- Toast Notification --- */
@@ -709,36 +742,157 @@ footer .logo-svg { color: var(--inverse-text); }
     max-width: 1400px;
     margin: 0 auto;
 }
+/* === NEXT DROP GRID - Mismo estilo === */
 .next-drop-grid .product-item {
     grid-column: span 3; /* 4 items * 3 = 12 columnas */
     grid-row: auto;
-    border: 1px solid var(--border);
+    border: 1px solid #E1E1E1;
 }
 .next-drop-grid .product-item:hover {
-    border-color: var(--accent);
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.17);
+    border-color: #E1E1E1; /* No cambiar a fucsia */
 }
 
 /* Botón Notify Me (variante outline del Quick Add) */
 .notify-btn {
     background: transparent;
-    border: 1px solid var(--border);
-    color: var(--text);
+    border: 1px solid #000000;
+    color: #000000;
 }
 .notify-btn:hover {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: var(--accent-contrast);
+    background: #000000;
+    color: #ffffff;
 }
 /* Estado de confirmación temporal (lo aplica script.js) */
 .notify-btn.registered {
     background: var(--accent);
+    color: #000000;
     border-color: var(--accent);
-    color: var(--accent-contrast);
 }
+
+/* ---------- Craft teaser (home) ---------- */
+.craft-teaser-section {
+    padding: 6rem 2rem;
+    background: var(--bg);
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+.craft-teaser-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+/* El teaser es un puente hacia el artículo, no un segundo hero: el título
+   baja un escalón para no competir con "URBAN PROTOCOL" y el copy respira. */
+.craft-teaser-section .section-title {
+    font-size: clamp(2.25rem, 5vw, 3.75rem);
+    margin-bottom: 1.25rem;
+}
+.craft-button {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 1rem 2rem;
+    background: var(--border);
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Unbounded', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 900;
+    letter-spacing: 0.1em;
+    transition: all 0.2s ease;
+    border: 2px solid var(--border);
+    max-width: 100%;
+}
+.craft-button:hover,
+.craft-button:focus-visible {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #0a0a0a;
+}
+
+/* ---------- Craft article (craft.html) ---------- */
+.craft-article {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    background: var(--bg);
+    color: var(--text);
+    /* Ninguna palabra del spec sheet puede empujar el ancho en móvil */
+    overflow-wrap: break-word;
+}
+.craft-article h1 {
+    font-family: 'Unbounded', sans-serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    margin-bottom: 0.5rem;
+    line-height: 1;
+}
+.craft-subtitle {
+    font-family: 'Unbounded', sans-serif;
+    font-size: clamp(1rem, 2.5vw, 1.35rem);
+    font-weight: 500;
+    letter-spacing: 0;
+    color: var(--accent-hover);
+    margin: 0 0 2.5rem;
+}
+.craft-article h2 {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+}
+.craft-article p, .craft-article li {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 1rem;
+}
+.craft-article ul {
+    padding-left: 1.5rem;
+    margin-bottom: 1.5rem;
+    list-style: square;
+}
+.craft-article li {
+    margin-bottom: 0.5rem;
+}
+.craft-article li::marker { color: var(--accent-hover); }
+/* Párrafo de entrada: un punto más grande y en negro para abrir el artículo */
+.craft-article .craft-lead {
+    font-size: 1.15rem;
+    color: var(--text);
+}
+.back-button {
+    display: inline-block;
+    margin-bottom: 3rem;
+    padding: 0.8rem 1.5rem;
+    background: transparent;
+    border: 2px solid var(--border);
+    color: var(--text);
+    text-decoration: none;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    transition: all 0.2s ease;
+}
+.back-button:hover,
+.back-button:focus-visible {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #0a0a0a;
+}
+/* El botón de cierre necesita aire respecto al último párrafo */
+.craft-article .back-button:last-of-type { margin-top: 2rem; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1024px) {
     .hero-image-container { width: 50vw; height: 50vh; }
+    /* Drop 01: 2 cards por fila en tablet */
+    .grid-section .product-item { grid-column: span 6; }
     /* Next Drop: 2 columnas en tablet (evita cards de ~180px) */
     .next-drop-grid .product-item { grid-column: span 6; }
 }
@@ -750,9 +904,11 @@ footer .logo-svg { color: var(--inverse-text); }
     .hero-title { font-size: clamp(2rem, 12vw, 8rem); }
     .logo-svg { height: 1.8rem; }
     .hero-image-container { width: 80vw; height: 34vh; top: 20%; right: 10%; }
+    .quality-tag { font-size: 0.6rem; padding: 0.3rem 0.8rem; }
     .hero-meta { position: relative; z-index: 11; flex-direction: column; align-items: flex-start; margin-top: 2.5rem; }
     .grid-section { padding: 3rem 1.5rem; }
-    .product-item:nth-child(n) { grid-column: span 12; grid-row: auto; }
+    /* Drop 01: 1 card por fila en móvil */
+    .grid-section .product-item { grid-column: span 12; }
     body { padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px)); }
     .mobile-bottom-nav { display: flex; }
     .next-drop-grid .product-item { grid-column: span 12; /* 1 columna en móvil */ }
@@ -767,6 +923,12 @@ footer .logo-svg { color: var(--inverse-text); }
     .bleed-subtitle { font-size: 0.875rem; }
     .lookbook-item { flex: 0 0 90vw; }
     .lookbook-item img { height: 60vh; }
+    /* Craft: teaser a ancho completo y artículo con menos aire lateral */
+    .craft-teaser-section { padding: 4rem 1.5rem; }
+    .craft-button { display: block; padding: 1rem 1.25rem; font-size: 0.75rem; }
+    .craft-article { padding: 3rem 1.5rem; }
+    .craft-article h2 { font-size: 1.2rem; margin-top: 2.5rem; }
+    .back-button { margin-bottom: 2rem; }
 }
 
 @media (max-width: 480px) {

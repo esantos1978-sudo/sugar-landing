@@ -1,0 +1,431 @@
+{
+  "checks": [
+    {
+      "name": "card base: blanca, borde 1px #E1E1E1, radio 3px, sin sombra",
+      "ok": true,
+      "detail": {
+        "background-color": "rgb(255, 255, 255)",
+        "border-top-color": "rgb(225, 225, 225)",
+        "border-top-width": "1px",
+        "border-top-style": "solid",
+        "border-top-left-radius": "3px",
+        "border-top-right-radius": "3px",
+        "box-shadow": "none",
+        "display": "flex",
+        "flex-direction": "column"
+      }
+    },
+    {
+      "name": "card sigue siendo columna flex (imagen arriba / panel abajo)",
+      "ok": true,
+      "detail": {
+        "background-color": "rgb(255, 255, 255)",
+        "border-top-color": "rgb(225, 225, 225)",
+        "border-top-width": "1px",
+        "border-top-style": "solid",
+        "border-top-left-radius": "3px",
+        "border-top-right-radius": "3px",
+        "box-shadow": "none",
+        "display": "flex",
+        "flex-direction": "column"
+      }
+    },
+    {
+      "name": "plato de imagen #F7F7F7 con esquinas superiores 3px",
+      "ok": true,
+      "detail": {
+        "background-color": "rgb(247, 247, 247)",
+        "border-top-left-radius": "3px",
+        "border-top-right-radius": "3px"
+      }
+    },
+    {
+      "name": "panel info: blanco, padding 16px, gap 12px, sin borde superior",
+      "ok": true,
+      "detail": {
+        "background-color": "rgb(255, 255, 255)",
+        "padding-top": "16px",
+        "padding-left": "16px",
+        "gap": "12px",
+        "border-top-width": "0px"
+      }
+    },
+    {
+      "name": "header producto: nombre/price a los extremos con gap 8px",
+      "ok": true,
+      "detail": {
+        "justify-content": "space-between",
+        "align-items": "flow-start",
+        "gap": "8px"
+      }
+    },
+    {
+      "name": "nombre: Inter 13px/600 #000 uppercase",
+      "ok": true,
+      "detail": {
+        "font-family": "Inter, sans-serif",
+        "font-size": "13px",
+        "font-weight": "600",
+        "line-height": "18.2px",
+        "color": "rgb(0, 0, 0)",
+        "text-transform": "uppercase",
+        "letter-spacing": "0.26px"
+      }
+    },
+    {
+      "name": "precio: Inter 13px/600 negro (no fucsia)",
+      "ok": true,
+      "detail": {
+        "font-family": "Inter, sans-serif",
+        "font-size": "13px",
+        "font-weight": "600",
+        "color": "rgb(0, 0, 0)"
+      }
+    },
+    {
+      "name": "badge normal: #F7F7F7, texto negro, borde #E1E1E1, radio 3px, Inter 10px",
+      "ok": true,
+      "detail": {
+        "background-color": "rgb(247, 247, 247)",
+        "color": "rgb(0, 0, 0)",
+        "font-family": "Inter, sans-serif",
+        "font-size": "10px",
+        "font-weight": "600",
+        "border-top-color": "rgb(225, 225, 225)",
+        "border-top-left-radius": "3px",
+        "top": "8px",
+        "right": "8px",
+        "padding-top": "4px",
+        "padding-left": "8px"
+      }
+    },
+    {
+      "name": "neon badge conserva fucsia con texto negro",
+      "ok": true,
+      "detail": {
+        "background-color": "rgb(255, 0, 153)",
+        "color": "rgb(0, 0, 0)",
+        "border-top-color": "rgb(255, 0, 153)"
+      }
+    },
+    {
+      "name": "talla inactiva: 32x32, transparente, borde #E1E1E1, radio 3px, Inter 12px",
+      "ok": true,
+      "detail": {
+        "width": "32px",
+        "height": "32px",
+        "background-color": "rgba(0, 0, 0, 0)",
+        "border-top-color": "rgb(225, 225, 225)",
+        "border-top-left-radius": "3px",
+        "color": "rgb(0, 0, 0)",
+        "font-family": "Inter, sans-serif",
+        "font-size": "12px",
+        "font-weight": "600",
+        "padding-left": "0px"
+      }
+    },
+    {
+      "name": "talla activa: fondo negro, texto blanco, borde negro",
+      "ok": true,
+      "detail": {
+        "background-color": "rgb(0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "border-top-color": "rgb(0, 0, 0)"
+      }
+    },
+    {
+      "name": "hover talla: borde negro",
+      "ok": true,
+      "detail": {
+        "border-top-color": "rgb(0, 0, 0)"
+      }
+    },
+    {
+      "name": "etiqueta SIZE: Inter 11px/600 gris #888",
+      "ok": true,
+      "detail": {
+        "font-family": "Inter, sans-serif",
+        "font-size": "11px",
+        "color": "rgb(136, 136, 136)",
+        "font-weight": "600",
+        "letter-spacing": "0.55px"
+      }
+    },
+    {
+      "name": "Quick Add: negro/blanco, radio 3px, Inter 12px/600, padding 10x16",
+      "ok": true,
+      "detail": {
+        "background-color": "rgb(0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "border-top-color": "rgb(0, 0, 0)",
+        "border-top-left-radius": "3px",
+        "font-family": "Inter, sans-serif",
+        "font-size": "12px",
+        "font-weight": "600",
+        "padding-top": "10px",
+        "padding-left": "16px",
+        "letter-spacing": "0.6px"
+      }
+    },
+    {
+      "name": "hover Quick Add: fucsia con texto negro",
+      "ok": true,
+      "detail": {
+        "background-color": "rgb(255, 0, 153)",
+        "color": "rgb(0, 0, 0)",
+        "border-top-color": "rgb(255, 0, 153)"
+      }
+    },
+    {
+      "name": "hover card: sombra suave 0 3px 8px y borde se mantiene #E1E1E1",
+      "ok": true,
+      "detail": {
+        "box-shadow": "rgba(0, 0, 0, 0.17) 0px 3px 8px 0px",
+        "border-top-color": "rgb(225, 225, 225)"
+      }
+    },
+    {
+      "name": "Next Drop card: blanca, borde #E1E1E1",
+      "ok": true,
+      "detail": {
+        "background-color": "rgb(255, 255, 255)",
+        "border-top-color": "rgb(225, 225, 225)"
+      }
+    },
+    {
+      "name": "Notify Me: transparente, borde/texto negros",
+      "ok": true,
+      "detail": {
+        "background-color": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "border-top-color": "rgb(0, 0, 0)"
+      }
+    },
+    {
+      "name": "hover Notify Me: fondo negro, texto blanco",
+      "ok": true,
+      "detail": {
+        "background-color": "rgb(0, 0, 0)",
+        "color": "rgb(255, 255, 255)"
+      }
+    },
+    {
+      "name": "Next Drop conserva 4 columnas (span 3)",
+      "ok": true,
+      "detail": {
+        "grid-column-start": "span 3"
+      }
+    },
+    {
+      "name": "Drop 01: 6 cards iguales, span 4, en 2 filas de 3",
+      "ok": true,
+      "detail": {
+        "count": 6,
+        "sameWidth": true,
+        "firstRow": [
+          {
+            "id": "tee-black",
+            "x": 32,
+            "y": -1588,
+            "w": 496.3,
+            "h": 643.8,
+            "span": "span 4",
+            "row": "auto"
+          },
+          {
+            "id": "tee-sage",
+            "x": 544.3,
+            "y": -1588,
+            "w": 496.3,
+            "h": 643.8,
+            "span": "span 4",
+            "row": "auto"
+          },
+          {
+            "id": "tee-flamingo",
+            "x": 1056.7,
+            "y": -1588,
+            "w": 496.3,
+            "h": 643.8,
+            "span": "span 4",
+            "row": "auto"
+          }
+        ],
+        "secondRow": [
+          {
+            "id": "tee-04",
+            "x": 32,
+            "y": -928.2,
+            "w": 496.3,
+            "h": 643.8,
+            "span": "span 4",
+            "row": "auto"
+          },
+          {
+            "id": "tee-05",
+            "x": 544.3,
+            "y": -928.2,
+            "w": 496.3,
+            "h": 643.8,
+            "span": "span 4",
+            "row": "auto"
+          },
+          {
+            "id": "tee-06",
+            "x": 1056.7,
+            "y": -928.2,
+            "w": 496.3,
+            "h": 643.8,
+            "span": "span 4",
+            "row": "auto"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Drop 01: la primera card ya no es más ancha ni más alta que el resto",
+      "ok": true,
+      "detail": {
+        "first": {
+          "id": "tee-black",
+          "x": 32,
+          "y": -1588,
+          "w": 496.3,
+          "h": 643.8,
+          "span": "span 4",
+          "row": "auto"
+        },
+        "second": {
+          "id": "tee-sage",
+          "x": 544.3,
+          "y": -1588,
+          "w": 496.3,
+          "h": 643.8,
+          "span": "span 4",
+          "row": "auto"
+        }
+      }
+    },
+    {
+      "name": "sin scroll horizontal",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "JS: talla XL activa y Quick Add responde con ADDED + toast",
+      "ok": true,
+      "detail": {
+        "activeSize": "XL",
+        "addedText": "ADDED [XL]",
+        "addedClass": true,
+        "toastVisible": true,
+        "notifyText": "REGISTERED ✓",
+        "notifyClass": true
+      }
+    },
+    {
+      "name": "JS: Notify Me entra en estado REGISTERED",
+      "ok": true,
+      "detail": {
+        "activeSize": "XL",
+        "addedText": "ADDED [XL]",
+        "addedClass": true,
+        "toastVisible": true,
+        "notifyText": "REGISTERED ✓",
+        "notifyClass": true
+      }
+    },
+    {
+      "name": "tablet (1000px): Drop 01 span 6 (2 por fila)",
+      "ok": true,
+      "detail": [
+        "span 6",
+        "span 6",
+        "span 6",
+        "span 6",
+        "span 6",
+        "span 6"
+      ]
+    },
+    {
+      "name": "tablet (1000px): Next Drop span 6 sin cambios",
+      "ok": true,
+      "detail": [
+        "span 6",
+        "span 6",
+        "span 6",
+        "span 6"
+      ]
+    },
+    {
+      "name": "tablet: sin scroll horizontal",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "móvil (390px): Drop 01 span 12 (1 por fila)",
+      "ok": true,
+      "detail": {
+        "mobileDrop": [
+          "span 12",
+          "span 12",
+          "span 12",
+          "span 12",
+          "span 12",
+          "span 12"
+        ],
+        "mobileRects": [
+          {
+            "x": 24,
+            "y": -2353.2,
+            "w": 327
+          },
+          {
+            "x": 24,
+            "y": -1862.7,
+            "w": 327
+          },
+          {
+            "x": 24,
+            "y": -1372.2,
+            "w": 327
+          },
+          {
+            "x": 24,
+            "y": -881.7,
+            "w": 327
+          },
+          {
+            "x": 24,
+            "y": -391.2,
+            "w": 327
+          },
+          {
+            "x": 24,
+            "y": 99.3,
+            "w": 327
+          }
+        ]
+      }
+    },
+    {
+      "name": "móvil (390px): Next Drop span 12 sin cambios",
+      "ok": true,
+      "detail": [
+        "span 12",
+        "span 12",
+        "span 12",
+        "span 12"
+      ]
+    },
+    {
+      "name": "móvil: sin scroll horizontal",
+      "ok": true,
+      "detail": "0px"
+    }
+  ],
+  "screenshots": [
+    "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\fa-cards-drop01.png",
+    "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\fa-cards-nextdrop.png"
+  ]
+}

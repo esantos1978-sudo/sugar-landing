@@ -49,7 +49,7 @@ Underneath that aggressive surface lives a **conversion-first e-commerce UX**: t
 
 ## ✨ Key Features
 
-- ✅ **Asymmetric CSS Grid** — A 12-column layout (`grid-template-columns: repeat(12, 1fr)`) that mixes scales on purpose: the hero product spans 7 columns × 2 rows, two drops stack at 5 columns beside it, and the three latest additions close the composition in a clean 4/4/4 row. Editorial rhythm instead of yet another uniform card wall.
+- ✅ **Uniform CSS Grid** — A 12-column layout (`grid-template-columns: repeat(12, 1fr)`) with six equal Drop 01 cards in two rows of three. Each card spans 4 columns on desktop, 6 on tablet (`≤ 1024px`, two per row) and 12 on mobile (`≤ 768px`, one per row), scoped to `.grid-section` so the Next Drop grid keeps its own four-up layout.
 - ✅ **E-Commerce UX** — Interactive size selector (`aria-pressed` state synced with the active class) and a *Quick Add* button that confirms the exact product **and** size in a live Toast notification — no page reload, no dead-end click.
 - ✅ **Next Drop / Waitlist Section** — A second, uniform 4-up grid (`.next-drop-grid`) for the upcoming collection, with neon `COMING SOON` badges and non-destructive *Notify Me* buttons that confirm with a 2-second `REGISTERED ✓` state. Collapses to 2 columns on tablet and 1 column on mobile.
 - ✅ **Scroll-Snap Lookbook** — Full-bleed horizontal gallery using `scroll-snap-type: x mandatory` + `scroll-snap-align: center`, with a hidden scrollbar for a native-app feel on touch devices.
@@ -195,7 +195,6 @@ Design is only valuable when it moves a business metric. These are the deliberat
 | **Quick Add** with inline confirmation | A single tap from interest to bag — no product page detour | `js/script.js` |
 | **Contextual Toast** (`PRODUCT (SIZE) ADDED TO BAG`) | Instant, unambiguous feedback, announced to screen readers | `#cart-toast` |
 | **Thumb-zone bottom nav** | Mobile users never stretch to reach navigation | `.mobile-bottom-nav` |
-| **Featured product with neon border + `EDITION 100`** | Creates a visual hierarchy and a focal point in the grid | `.product-item:nth-child(3)` |
 | **Scarcity messaging** (`NO RESTOCKS`, `0 Restocks`) | Frames the drop as time-sensitive and limited | Ticker / manifesto stats |
 | **Quality proof** (`320 GSM`, `GARMENT DYED`, `100% Organic Cotton`) | Justifies premium pricing at a glance | Product badges / stats |
 | **Editorial motion** (scroll reveals, marquees) | Guides the eye through the story without a single carousel plugin | `.fade-in`, `IntersectionObserver` |

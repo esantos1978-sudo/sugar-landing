@@ -1,0 +1,291 @@
+{
+  "checkedAt": "2026-11-25T11:41:45.559Z",
+  "total": 46,
+  "passed": 46,
+  "failed": [],
+  "index": {
+    "desktop": {
+      "viewport": "1600x900",
+      "tag": {
+        "inHero": true,
+        "text": "QUALITY LIKE QUALITY",
+        "bg": "rgb(10, 10, 10)",
+        "color": "rgb(255, 255, 255)",
+        "borderStyle": "dashed",
+        "borderColor": "rgb(255, 0, 153)",
+        "borderWidth": "1px",
+        "fontFamily": "\"Space Mono\", monospace",
+        "fontSize": "10.4px",
+        "fontWeight": "700",
+        "letterSpacing": "1.56px",
+        "transform": "matrix(0.999848, -0.0174524, 0.0174524, 0.999848, 0, 0)",
+        "zIndex": "10",
+        "padding": "6.4px 16px",
+        "width": 217,
+        "height": 34.2,
+        "left": 31.8,
+        "right": 248.7,
+        "top": 661.7,
+        "titleBottom": 639.6,
+        "belowTitle": true,
+        "overlapsPhoto": false,
+        "heroWidth": 1585
+      },
+      "stitchCount": 2,
+      "stitches": [
+        {
+          "w": 4.07,
+          "h": 4.07,
+          "bg": "rgb(255, 0, 153)",
+          "radius": "50%"
+        },
+        {
+          "w": 4.07,
+          "h": 4.07,
+          "bg": "rgb(255, 0, 153)",
+          "radius": "50%"
+        }
+      ],
+      "fonts": {
+        "spaceMono": true,
+        "unbounded": true
+      },
+      "teaser": {
+        "isLastInMain": true,
+        "label": "[ THE CRAFT ]",
+        "title": "QUALITY LIKE QUALITY.",
+        "subtitle": "A garment is more than a design. It's a combination of materials, proportions, and decisions. Read our full specifications.",
+        "buttonText": "READ FULL SPECIFICATIONS →",
+        "buttonHref": "craft.html",
+        "buttonBg": "rgb(10, 10, 10)",
+        "buttonColor": "rgb(255, 255, 255)",
+        "buttonDisplay": "inline-block",
+        "buttonWidth": 349.4
+      },
+      "overflowX": 0
+    },
+    "mobile": {
+      "viewport": "390x844",
+      "tag": {
+        "inHero": true,
+        "text": "QUALITY LIKE QUALITY",
+        "bg": "rgb(10, 10, 10)",
+        "color": "rgb(255, 255, 255)",
+        "borderStyle": "dashed",
+        "borderColor": "rgb(255, 0, 153)",
+        "borderWidth": "1px",
+        "fontFamily": "\"Space Mono\", monospace",
+        "fontSize": "9.6px",
+        "fontWeight": "700",
+        "letterSpacing": "1.44px",
+        "transform": "matrix(0.999848, -0.0174524, 0.0174524, 0.999848, 0, 0)",
+        "zIndex": "10",
+        "padding": "4.8px 12.8px",
+        "width": 198.3,
+        "height": 29.4,
+        "left": 23.8,
+        "right": 222.1,
+        "top": 493.1,
+        "titleBottom": 470.8,
+        "belowTitle": true,
+        "overlapsPhoto": true,
+        "heroWidth": 390
+      },
+      "stitchCount": 2,
+      "stitches": [
+        {
+          "w": 4.07,
+          "h": 4.07,
+          "bg": "rgb(255, 0, 153)",
+          "radius": "50%"
+        },
+        {
+          "w": 4.07,
+          "h": 4.07,
+          "bg": "rgb(255, 0, 153)",
+          "radius": "50%"
+        }
+      ],
+      "fonts": {
+        "spaceMono": true,
+        "unbounded": true
+      },
+      "teaser": {
+        "isLastInMain": true,
+        "label": "[ THE CRAFT ]",
+        "title": "QUALITY LIKE QUALITY.",
+        "subtitle": "A garment is more than a design. It's a combination of materials, proportions, and decisions. Read our full specifications.",
+        "buttonText": "READ FULL SPECIFICATIONS →",
+        "buttonHref": "craft.html",
+        "buttonBg": "rgb(10, 10, 10)",
+        "buttonColor": "rgb(255, 255, 255)",
+        "buttonDisplay": "block",
+        "buttonWidth": 342
+      },
+      "overflowX": 0
+    }
+  },
+  "craft": {
+    "desktop": {
+      "viewport": "1600x900",
+      "article": {
+        "maxWidth": "720px",
+        "padding": "64px 32px",
+        "color": "rgb(10, 10, 10)",
+        "width": 720,
+        "left": 432.5,
+        "height": 4890,
+        "label": "[ THE CRAFT / SPEC SHEET ]",
+        "title": "QUALITY LIKE QUALITY.",
+        "subtitle": "More than a good design.",
+        "h2Count": 8,
+        "h2Texts": [
+          "1. Weight: grams per square metre",
+          "2. The fibre comes before the fabric",
+          "3. The knit decides the shape",
+          "4. Colour is a process, not a hex code",
+          "5. Seams: where cheap garments fail",
+          "6. Fit is mathematics, not mood",
+          "7. Trims and finishing: the parts you touch",
+          "8. Quality is a number, not an adjective"
+        ],
+        "h2Border": "2px solid rgb(10, 10, 10)",
+        "pColor": "rgb(51, 51, 51)",
+        "pFontFamily": "Inter, sans-serif",
+        "fontSize": "16.8px",
+        "lineHeight": "28.56px",
+        "leadColor": "rgb(10, 10, 10)",
+        "leadFontSize": "18.4px",
+        "ulCount": 8,
+        "liCount": 35,
+        "ulPaddingLeft": "24px",
+        "ulListStyle": "square",
+        "backCount": 2,
+        "backTexts": [
+          "← BACK TO STORE",
+          "← BACK TO STORE"
+        ],
+        "backHrefs": [
+          "index.html",
+          "index.html"
+        ],
+        "backTopBeforeTitle": true,
+        "backBottomAfterContent": true,
+        "backFont": "\"Space Mono\", monospace"
+      },
+      "chrome": {
+        "nav": true,
+        "logoLink": "index.html",
+        "footer": true,
+        "ticker": true,
+        "bottomMarquee": true,
+        "toast": true,
+        "bottomNav": [
+          "index.html#drops",
+          "index.html#lookbook",
+          "index.html#manifesto"
+        ]
+      },
+      "fonts": {
+        "inter": true,
+        "spaceMono": true,
+        "unbounded": true
+      },
+      "overflowX": 0
+    },
+    "mobile": {
+      "viewport": "390x844",
+      "article": {
+        "maxWidth": "720px",
+        "padding": "48px 24px",
+        "color": "rgb(10, 10, 10)",
+        "width": 390,
+        "left": 0,
+        "height": 6953,
+        "label": "[ THE CRAFT / SPEC SHEET ]",
+        "title": "QUALITY LIKE QUALITY.",
+        "subtitle": "More than a good design.",
+        "h2Count": 8,
+        "h2Texts": [
+          "1. Weight: grams per square metre",
+          "2. The fibre comes before the fabric",
+          "3. The knit decides the shape",
+          "4. Colour is a process, not a hex code",
+          "5. Seams: where cheap garments fail",
+          "6. Fit is mathematics, not mood",
+          "7. Trims and finishing: the parts you touch",
+          "8. Quality is a number, not an adjective"
+        ],
+        "h2Border": "2px solid rgb(10, 10, 10)",
+        "pColor": "rgb(51, 51, 51)",
+        "pFontFamily": "Inter, sans-serif",
+        "fontSize": "16.8px",
+        "lineHeight": "28.56px",
+        "leadColor": "rgb(10, 10, 10)",
+        "leadFontSize": "18.4px",
+        "ulCount": 8,
+        "liCount": 35,
+        "ulPaddingLeft": "24px",
+        "ulListStyle": "square",
+        "backCount": 2,
+        "backTexts": [
+          "← BACK TO STORE",
+          "← BACK TO STORE"
+        ],
+        "backHrefs": [
+          "index.html",
+          "index.html"
+        ],
+        "backTopBeforeTitle": true,
+        "backBottomAfterContent": true,
+        "backFont": "\"Space Mono\", monospace"
+      },
+      "chrome": {
+        "nav": true,
+        "logoLink": "index.html",
+        "footer": true,
+        "ticker": true,
+        "bottomMarquee": true,
+        "toast": true,
+        "bottomNav": [
+          "index.html#drops",
+          "index.html#lookbook",
+          "index.html#manifesto"
+        ]
+      },
+      "fonts": {
+        "inter": true,
+        "spaceMono": true,
+        "unbounded": true
+      },
+      "overflowX": 0
+    }
+  },
+  "links": {
+    "index": [
+      {
+        "href": "craft.html",
+        "status": 200
+      }
+    ],
+    "craft": [
+      {
+        "href": "index.html",
+        "status": 200
+      },
+      {
+        "href": "index.html#drops",
+        "status": 200
+      },
+      {
+        "href": "index.html#lookbook",
+        "status": 200
+      },
+      {
+        "href": "index.html#manifesto",
+        "status": 200
+      }
+    ]
+  },
+  "consoleErrors": []
+}
