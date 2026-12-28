@@ -1,0 +1,1711 @@
+{
+  "generatedAt": "2026-12-28T17:48:43.197Z",
+  "url": "http://127.0.0.1:8124/index.html",
+  "screenshots": {
+    "desktop1600": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\catalog-1600.png",
+    "tablet1024": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\catalog-1024.png",
+    "mobile390": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\catalog-390.png",
+    "locked1600": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\catalog-locked.png",
+    "swapHover1600": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\catalog-swap-1600.png",
+    "loopFlamenco1600": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\catalog-loop-flamenco-1600.png",
+    "loopCarpas1600": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\catalog-loop-carpas-1600.png"
+  },
+  "layout": {
+    "desktop": {
+      "gridWidth": 1521,
+      "gap": "16px",
+      "rows": [
+        3,
+        2
+      ],
+      "rects": [
+        {
+          "product": "baldosines",
+          "x": 0,
+          "y": 0,
+          "right": 496.3,
+          "w": 496.3,
+          "h": 834.4,
+          "colStart": "span 4",
+          "colEnd": "auto"
+        },
+        {
+          "product": "flamenco",
+          "x": 512.3,
+          "y": 0,
+          "right": 1008.7,
+          "w": 496.3,
+          "h": 834.4,
+          "colStart": "span 4",
+          "colEnd": "auto"
+        },
+        {
+          "product": "poker",
+          "x": 1024.7,
+          "y": 0,
+          "right": 1521,
+          "w": 496.3,
+          "h": 834.4,
+          "colStart": "span 4",
+          "colEnd": "auto"
+        },
+        {
+          "product": "carpas",
+          "x": 256.2,
+          "y": 850.4,
+          "right": 752.5,
+          "w": 496.3,
+          "h": 834.4,
+          "colStart": "3",
+          "colEnd": "span 4"
+        },
+        {
+          "product": "vermut",
+          "x": 768.5,
+          "y": 850.4,
+          "right": 1264.8,
+          "w": 496.3,
+          "h": 834.4,
+          "colStart": "7",
+          "colEnd": "span 4"
+        }
+      ],
+      "leftGap": 256.2,
+      "rightGap": 256.2
+    },
+    "tablet": {
+      "gridWidth": 945,
+      "rows": [
+        2,
+        2,
+        1
+      ],
+      "rects": [
+        {
+          "product": "baldosines",
+          "x": 0,
+          "y": 0,
+          "right": 464.5,
+          "w": 464.5,
+          "h": 792,
+          "colStart": "span 6",
+          "colEnd": "auto"
+        },
+        {
+          "product": "flamenco",
+          "x": 480.5,
+          "y": 0,
+          "right": 945,
+          "w": 464.5,
+          "h": 792,
+          "colStart": "span 6",
+          "colEnd": "auto"
+        },
+        {
+          "product": "poker",
+          "x": 0,
+          "y": 808,
+          "right": 464.5,
+          "w": 464.5,
+          "h": 792,
+          "colStart": "span 6",
+          "colEnd": "auto"
+        },
+        {
+          "product": "carpas",
+          "x": 480.5,
+          "y": 808,
+          "right": 945,
+          "w": 464.5,
+          "h": 792,
+          "colStart": "span 6",
+          "colEnd": "auto"
+        },
+        {
+          "product": "vermut",
+          "x": 240.3,
+          "y": 1615.9,
+          "right": 704.8,
+          "w": 464.5,
+          "h": 792,
+          "colStart": "4",
+          "colEnd": "span 6"
+        }
+      ],
+      "centered": {
+        "left": 240.3,
+        "right": 240.2
+      }
+    },
+    "mobile": {
+      "gridWidth": 342,
+      "rows": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rects": [
+        {
+          "product": "baldosines",
+          "x": 0,
+          "y": 0,
+          "right": 342,
+          "w": 342,
+          "h": 628.6,
+          "colStart": "span 12",
+          "colEnd": "auto"
+        },
+        {
+          "product": "flamenco",
+          "x": 0,
+          "y": 644.6,
+          "right": 342,
+          "w": 342,
+          "h": 415.3,
+          "colStart": "span 12",
+          "colEnd": "auto"
+        },
+        {
+          "product": "poker",
+          "x": 0,
+          "y": 1075.9,
+          "right": 342,
+          "w": 342,
+          "h": 628.6,
+          "colStart": "span 12",
+          "colEnd": "auto"
+        },
+        {
+          "product": "carpas",
+          "x": 0,
+          "y": 1720.5,
+          "right": 342,
+          "w": 342,
+          "h": 430.3,
+          "colStart": "span 12",
+          "colEnd": "auto"
+        },
+        {
+          "product": "vermut",
+          "x": 0,
+          "y": 2166.8,
+          "right": 342,
+          "w": 342,
+          "h": 628.6,
+          "colStart": "span 12",
+          "colEnd": "auto"
+        }
+      ],
+      "overflowX": 1
+    }
+  },
+  "cards": [
+    {
+      "className": "product-item fade-in visible",
+      "product": "baldosines",
+      "cardModel": "BALDOSINES",
+      "badges": 0,
+      "name": "BALDOSINES",
+      "price": "€30.00",
+      "colorway": "OFF-WHITE · GOLD LOGO",
+      "colorwayStyle": {
+        "font": "\"Space Mono\", monospace",
+        "size": "10px",
+        "color": "rgb(136, 136, 136)",
+        "spacing": "1px",
+        "transform": "uppercase"
+      },
+      "colorwayBetween": true,
+      "infoOrder": [
+        "product-header",
+        "product-colorway",
+        "size-selector",
+        "reserve-btn"
+      ],
+      "imgs": [
+        {
+          "cls": "img-front",
+          "src": "assets/images/baldosines-front.webp",
+          "natural": [
+            1752,
+            2336
+          ],
+          "complete": true
+        },
+        {
+          "cls": "img-back",
+          "src": "assets/images/baldosines-back.webp",
+          "natural": [
+            1752,
+            2336
+          ],
+          "complete": true
+        }
+      ],
+      "videos": [],
+      "sizes": [
+        {
+          "size": "S",
+          "text": "S",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "size": "M",
+          "text": "M",
+          "active": true,
+          "pressed": "true"
+        },
+        {
+          "size": "L",
+          "text": "L",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "size": "XL",
+          "text": "XL",
+          "active": false,
+          "pressed": "false"
+        }
+      ],
+      "reserveModel": "BALDOSINES",
+      "reserveText": "RESERVE →"
+    },
+    {
+      "className": "product-item fade-in visible",
+      "product": "flamenco",
+      "cardModel": "FLAMENCO",
+      "badges": 0,
+      "name": "FLAMENCO",
+      "price": "€30.00",
+      "colorway": "BEIGE · FLAMENCO PRINT",
+      "colorwayStyle": {
+        "font": "\"Space Mono\", monospace",
+        "size": "10px",
+        "color": "rgb(136, 136, 136)",
+        "spacing": "1px",
+        "transform": "uppercase"
+      },
+      "colorwayBetween": true,
+      "infoOrder": [
+        "product-header",
+        "product-colorway",
+        "size-selector",
+        "reserve-btn"
+      ],
+      "imgs": [
+        {
+          "cls": "img-front",
+          "src": "assets/images/flamenco-front.webp",
+          "natural": [
+            2488,
+            1632
+          ],
+          "complete": true
+        }
+      ],
+      "videos": [
+        {
+          "cls": "product-loop",
+          "src": "assets/video/flamenco-loop.mp4",
+          "preload": "none",
+          "muted": true,
+          "loop": true,
+          "playsinline": true,
+          "autoplay": false
+        }
+      ],
+      "sizes": [
+        {
+          "size": "S",
+          "text": "S",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "size": "M",
+          "text": "M",
+          "active": true,
+          "pressed": "true"
+        },
+        {
+          "size": "L",
+          "text": "L",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "size": "XL",
+          "text": "XL",
+          "active": false,
+          "pressed": "false"
+        }
+      ],
+      "reserveModel": "FLAMENCO",
+      "reserveText": "RESERVE →"
+    },
+    {
+      "className": "product-item fade-in visible",
+      "product": "poker",
+      "cardModel": "POKER",
+      "badges": 0,
+      "name": "POKER",
+      "price": "€30.00",
+      "colorway": "BLACK · POKER PRINT",
+      "colorwayStyle": {
+        "font": "\"Space Mono\", monospace",
+        "size": "10px",
+        "color": "rgb(136, 136, 136)",
+        "spacing": "1px",
+        "transform": "uppercase"
+      },
+      "colorwayBetween": true,
+      "infoOrder": [
+        "product-header",
+        "product-colorway",
+        "size-selector",
+        "reserve-btn"
+      ],
+      "imgs": [
+        {
+          "cls": "img-front",
+          "src": "assets/images/poker-front.webp",
+          "natural": [
+            1752,
+            2336
+          ],
+          "complete": true
+        },
+        {
+          "cls": "img-back",
+          "src": "assets/images/poker-back.webp",
+          "natural": [
+            1752,
+            2336
+          ],
+          "complete": true
+        }
+      ],
+      "videos": [],
+      "sizes": [
+        {
+          "size": "S",
+          "text": "S",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "size": "M",
+          "text": "M",
+          "active": true,
+          "pressed": "true"
+        },
+        {
+          "size": "L",
+          "text": "L",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "size": "XL",
+          "text": "XL",
+          "active": false,
+          "pressed": "false"
+        }
+      ],
+      "reserveModel": "POKER",
+      "reserveText": "RESERVE →"
+    },
+    {
+      "className": "product-item fade-in visible",
+      "product": "carpas",
+      "cardModel": "CARPAS",
+      "badges": 0,
+      "name": "CARPAS",
+      "price": "€30.00",
+      "colorway": "BLACK · CARPAS PRINT",
+      "colorwayStyle": {
+        "font": "\"Space Mono\", monospace",
+        "size": "10px",
+        "color": "rgb(136, 136, 136)",
+        "spacing": "1px",
+        "transform": "uppercase"
+      },
+      "colorwayBetween": true,
+      "infoOrder": [
+        "product-header",
+        "product-colorway",
+        "size-selector",
+        "reserve-btn"
+      ],
+      "imgs": [
+        {
+          "cls": "img-front",
+          "src": "assets/images/carpas-front.webp",
+          "natural": [
+            2336,
+            1752
+          ],
+          "complete": true
+        }
+      ],
+      "videos": [
+        {
+          "cls": "product-loop",
+          "src": "assets/video/carpas-loop.mp4",
+          "preload": "none",
+          "muted": true,
+          "loop": true,
+          "playsinline": true,
+          "autoplay": false
+        }
+      ],
+      "sizes": [
+        {
+          "size": "S",
+          "text": "S",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "size": "M",
+          "text": "M",
+          "active": true,
+          "pressed": "true"
+        },
+        {
+          "size": "L",
+          "text": "L",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "size": "XL",
+          "text": "XL",
+          "active": false,
+          "pressed": "false"
+        }
+      ],
+      "reserveModel": "CARPAS",
+      "reserveText": "RESERVE →"
+    },
+    {
+      "className": "product-item fade-in visible",
+      "product": "vermut",
+      "cardModel": "VERMUT",
+      "badges": 0,
+      "name": "VERMUT",
+      "price": "€30.00",
+      "colorway": "NAVY · ORANGE LOGO",
+      "colorwayStyle": {
+        "font": "\"Space Mono\", monospace",
+        "size": "10px",
+        "color": "rgb(136, 136, 136)",
+        "spacing": "1px",
+        "transform": "uppercase"
+      },
+      "colorwayBetween": true,
+      "infoOrder": [
+        "product-header",
+        "product-colorway",
+        "size-selector",
+        "reserve-btn"
+      ],
+      "imgs": [
+        {
+          "cls": "img-front",
+          "src": "assets/images/vermut-front.webp",
+          "natural": [
+            1752,
+            2336
+          ],
+          "complete": true
+        },
+        {
+          "cls": "img-back",
+          "src": "assets/images/vermut-back.webp",
+          "natural": [
+            1752,
+            2336
+          ],
+          "complete": true
+        }
+      ],
+      "videos": [],
+      "sizes": [
+        {
+          "size": "S",
+          "text": "S",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "size": "M",
+          "text": "M",
+          "active": true,
+          "pressed": "true"
+        },
+        {
+          "size": "L",
+          "text": "L",
+          "active": false,
+          "pressed": "false"
+        },
+        {
+          "size": "XL",
+          "text": "XL",
+          "active": false,
+          "pressed": "false"
+        }
+      ],
+      "reserveModel": "VERMUT",
+      "reserveText": "RESERVE →"
+    }
+  ],
+  "section": {
+    "counterText": "05 ITEMS",
+    "counterVisible": true,
+    "counterStyle": {
+      "font": "\"Space Mono\", monospace",
+      "size": "10px",
+      "color": "rgb(212, 0, 127)",
+      "spacing": "2px"
+    },
+    "subtitle": "Five models. Thirty euros. No restocks. Named after the block we come from.",
+    "lockText": "047 is our postal code — the block we were born in. Enter your code to view the five models.",
+    "lockVisible": false,
+    "badgesInSection": 0,
+    "cardsInGrid": 5
+  },
+  "swap": [
+    {
+      "n": 1,
+      "idleBack": 0,
+      "hoverBack": 1,
+      "afterBack": 0
+    },
+    {
+      "n": 3,
+      "idleBack": 0,
+      "hoverBack": 1,
+      "afterBack": 0
+    },
+    {
+      "n": 5,
+      "idleBack": 0,
+      "hoverBack": 1,
+      "afterBack": 0
+    }
+  ],
+  "videoLoops": [
+    {
+      "n": 2,
+      "src": "assets/video/flamenco-loop.mp4",
+      "idleOpacity": 0,
+      "idlePaused": true,
+      "hoverOpacity": 1,
+      "hoverPaused": false,
+      "muted": true,
+      "loop": true,
+      "t1": 0.86,
+      "t2": 1.66,
+      "duration": 4.01,
+      "loopedPaused": false,
+      "loopedTime": 0.75,
+      "afterPaused": true,
+      "afterTime": 0,
+      "afterOpacity": 0
+    },
+    {
+      "n": 4,
+      "src": "assets/video/carpas-loop.mp4",
+      "idleOpacity": 0,
+      "idlePaused": true,
+      "hoverOpacity": 1,
+      "hoverPaused": false,
+      "muted": true,
+      "loop": true,
+      "t1": 0.87,
+      "t2": 1.68,
+      "duration": 4.01,
+      "loopedPaused": false,
+      "loopedTime": 0.74,
+      "afterPaused": true,
+      "afterTime": 0,
+      "afterOpacity": 0
+    }
+  ],
+  "loopRequests": [
+    "http://127.0.0.1:8124/assets/video/flamenco-loop.mp4",
+    "http://127.0.0.1:8124/assets/video/carpas-loop.mp4"
+  ],
+  "cards390": [
+    {
+      "model": "BALDOSINES",
+      "hasVideo": false,
+      "opacity": null,
+      "paused": null,
+      "covers": null,
+      "frontOpacity": 1
+    },
+    {
+      "model": "FLAMENCO",
+      "hasVideo": true,
+      "opacity": 0,
+      "paused": true,
+      "covers": true,
+      "frontOpacity": 1
+    },
+    {
+      "model": "POKER",
+      "hasVideo": false,
+      "opacity": null,
+      "paused": null,
+      "covers": null,
+      "frontOpacity": 1
+    },
+    {
+      "model": "CARPAS",
+      "hasVideo": true,
+      "opacity": 0,
+      "paused": true,
+      "covers": true,
+      "frontOpacity": 1
+    },
+    {
+      "model": "VERMUT",
+      "hasVideo": false,
+      "opacity": null,
+      "paused": null,
+      "covers": null,
+      "frontOpacity": 1
+    }
+  ],
+  "reserveUrls": [
+    "https://tally.so/r/WJz19Q?model=BALDOSINES&size=M",
+    "https://tally.so/r/WJz19Q?model=FLAMENCO&size=M",
+    "https://tally.so/r/WJz19Q?model=POKER&size=M",
+    "https://tally.so/r/WJz19Q?model=CARPAS&size=M",
+    "https://tally.so/r/WJz19Q?model=VERMUT&size=M"
+  ],
+  "nextDrop": {
+    "desktop": [
+      {
+        "x": 0,
+        "y": 40,
+        "w": 332,
+        "start": "span 3",
+        "end": "auto"
+      },
+      {
+        "x": 356,
+        "y": 40,
+        "w": 332,
+        "start": "span 3",
+        "end": "auto"
+      },
+      {
+        "x": 712,
+        "y": 40,
+        "w": 332,
+        "start": "span 3",
+        "end": "auto"
+      },
+      {
+        "x": 1068,
+        "y": 40,
+        "w": 332,
+        "start": "span 3",
+        "end": "auto"
+      }
+    ],
+    "tablet": [
+      {
+        "x": 0,
+        "y": 40,
+        "w": 468,
+        "start": "span 6",
+        "end": "auto"
+      },
+      {
+        "x": 492,
+        "y": 40,
+        "w": 468,
+        "start": "span 6",
+        "end": "auto"
+      },
+      {
+        "x": 0,
+        "y": 635.5,
+        "w": 468,
+        "start": "span 6",
+        "end": "auto"
+      },
+      {
+        "x": 492,
+        "y": 635.5,
+        "w": 468,
+        "start": "span 6",
+        "end": "auto"
+      }
+    ],
+    "mobile": [
+      {
+        "x": 0,
+        "y": 40,
+        "w": 326,
+        "start": "span 12",
+        "end": "auto"
+      },
+      {
+        "x": 0,
+        "y": 493.5,
+        "w": 326,
+        "start": "span 12",
+        "end": "auto"
+      },
+      {
+        "x": 0,
+        "y": 947,
+        "w": 326,
+        "start": "span 12",
+        "end": "auto"
+      },
+      {
+        "x": 0,
+        "y": 1400.5,
+        "w": 326,
+        "start": "span 12",
+        "end": "auto"
+      }
+    ]
+  },
+  "lockedSection": {
+    "counterText": "05 ITEMS",
+    "counterVisible": true,
+    "counterStyle": {
+      "font": "\"Space Mono\", monospace",
+      "size": "10px",
+      "color": "rgb(212, 0, 127)",
+      "spacing": "2px"
+    },
+    "subtitle": "Five models. Thirty euros. No restocks. Named after the block we come from.",
+    "lockText": "047 is our postal code — the block we were born in. Enter your code to view the five models.",
+    "lockVisible": true,
+    "badgesInSection": 0,
+    "cardsInGrid": 5
+  },
+  "http": {
+    "localNon200": [],
+    "allNon200": [],
+    "imageStatuses": [
+      {
+        "file": "bleed-block.webp",
+        "status": 200
+      },
+      {
+        "file": "hero-overlay.webp",
+        "status": 200
+      },
+      {
+        "file": "baldosines-back.webp",
+        "status": 200
+      },
+      {
+        "file": "baldosines-front.webp",
+        "status": 200
+      },
+      {
+        "file": "flamenco-front.webp",
+        "status": 200
+      },
+      {
+        "file": "poker-front.webp",
+        "status": 200
+      },
+      {
+        "file": "poker-back.webp",
+        "status": 200
+      },
+      {
+        "file": "carpas-front.webp",
+        "status": 200
+      },
+      {
+        "file": "vermut-front.webp",
+        "status": 200
+      },
+      {
+        "file": "vermut-back.webp",
+        "status": 200
+      },
+      {
+        "file": "bleed-block.webp",
+        "status": 200
+      },
+      {
+        "file": "hero-overlay.webp",
+        "status": 200
+      },
+      {
+        "file": "bleed-block.webp",
+        "status": 200
+      },
+      {
+        "file": "hero-overlay.webp",
+        "status": 200
+      }
+    ],
+    "runtimeExceptions": []
+  },
+  "summary": {
+    "total": 52,
+    "passed": 52,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "red: en carga inicial NO se solicita ningún .mp4 de card (preload=\"none\")",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "1600: el grid 047 tiene 5 cards",
+      "ok": true,
+      "detail": [
+        "baldosines",
+        "flamenco",
+        "poker",
+        "carpas",
+        "vermut"
+      ]
+    },
+    {
+      "name": "1600: fila de 3 + fila de 2",
+      "ok": true,
+      "detail": [
+        3,
+        2
+      ]
+    },
+    {
+      "name": "1600: las 5 cards miden lo mismo (span 4)",
+      "ok": true,
+      "detail": [
+        496.3,
+        496.3,
+        496.3,
+        496.3,
+        496.3
+      ]
+    },
+    {
+      "name": "1600: la fila de 3 ocupa toda la retícula (pega a ambos bordes)",
+      "ok": true,
+      "detail": {
+        "firstX": 0,
+        "lastRight": 1521,
+        "gridWidth": 1521
+      }
+    },
+    {
+      "name": "1600: la fila de 2 queda centrada (hueco igual a izquierda y derecha, 2 columnas cada lado)",
+      "ok": true,
+      "detail": {
+        "leftGap": 256.2,
+        "rightGap": 256.2,
+        "gridWidth": 1521
+      }
+    },
+    {
+      "name": "1600: mismo alto dentro de cada fila",
+      "ok": true,
+      "detail": {
+        "row1": [
+          834.4,
+          834.4,
+          834.4
+        ],
+        "row2": [
+          834.4,
+          834.4
+        ]
+      }
+    },
+    {
+      "name": "1600: grid-column efectivo = 3 / span 4 y 7 / span 4 en la fila de 2",
+      "ok": true,
+      "detail": [
+        "3 / span 4",
+        "7 / span 4"
+      ]
+    },
+    {
+      "name": "1600: sin scroll horizontal",
+      "ok": true,
+      "detail": {
+        "overflowX": 0,
+        "clientWidth": 1585
+      }
+    },
+    {
+      "name": "catálogo: nombres en orden BALDOSINES → VERMUT",
+      "ok": true,
+      "detail": [
+        "BALDOSINES",
+        "FLAMENCO",
+        "POKER",
+        "CARPAS",
+        "VERMUT"
+      ]
+    },
+    {
+      "name": "catálogo: colorways exactos en cada card",
+      "ok": true,
+      "detail": [
+        "OFF-WHITE · GOLD LOGO",
+        "BEIGE · FLAMENCO PRINT",
+        "BLACK · POKER PRINT",
+        "BLACK · CARPAS PRINT",
+        "NAVY · ORANGE LOGO"
+      ]
+    },
+    {
+      "name": "catálogo: precio €30.00 en las 5 y botón RESERVE →",
+      "ok": true,
+      "detail": [
+        "€30.00 | RESERVE →",
+        "€30.00 | RESERVE →",
+        "€30.00 | RESERVE →",
+        "€30.00 | RESERVE →",
+        "€30.00 | RESERVE →"
+      ]
+    },
+    {
+      "name": "catálogo: data-model en card y en RESERVE (y data-product = slug)",
+      "ok": true,
+      "detail": [
+        "baldosines / BALDOSINES / BALDOSINES",
+        "flamenco / FLAMENCO / FLAMENCO",
+        "poker / POKER / POKER",
+        "carpas / CARPAS / CARPAS",
+        "vermut / VERMUT / VERMUT"
+      ]
+    },
+    {
+      "name": "catálogo: 0 badges (.product-badge / .neon-badge) en las cards y en la sección",
+      "ok": true,
+      "detail": {
+        "perCard": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "section": 0
+      }
+    },
+    {
+      "name": "catálogo: sin featured-item (grid uniforme)",
+      "ok": true,
+      "detail": [
+        "product-item fade-in visible",
+        "product-item fade-in visible",
+        "product-item fade-in visible",
+        "product-item fade-in visible",
+        "product-item fade-in visible"
+      ]
+    },
+    {
+      "name": "catálogo: orden header → colorway → tallas → RESERVE",
+      "ok": true,
+      "detail": [
+        "product-header",
+        "product-colorway",
+        "size-selector",
+        "reserve-btn"
+      ]
+    },
+    {
+      "name": "catálogo: colorway entre nombre y selector de tallas (geometría)",
+      "ok": true,
+      "detail": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "colorway: Space Mono 10px #888, letter-spacing .1em, uppercase",
+      "ok": true,
+      "detail": {
+        "font": "\"Space Mono\", monospace",
+        "size": "10px",
+        "color": "rgb(136, 136, 136)",
+        "spacing": "1px",
+        "transform": "uppercase"
+      }
+    },
+    {
+      "name": "imágenes: BALDOSINES/POKER/VERMUT con par front/back .webp y FLAMENCO/CARPAS con img-front + <video.product-loop> (sin img-back)",
+      "ok": true,
+      "detail": [
+        {
+          "slug": "baldosines",
+          "imgs": [
+            "baldosines-front.webp 1752x2336",
+            "baldosines-back.webp 1752x2336"
+          ],
+          "videos": []
+        },
+        {
+          "slug": "flamenco",
+          "imgs": [
+            "flamenco-front.webp 2488x1632"
+          ],
+          "videos": [
+            "assets/video/flamenco-loop.mp4 preload=none autoplay=false"
+          ]
+        },
+        {
+          "slug": "poker",
+          "imgs": [
+            "poker-front.webp 1752x2336",
+            "poker-back.webp 1752x2336"
+          ],
+          "videos": []
+        },
+        {
+          "slug": "carpas",
+          "imgs": [
+            "carpas-front.webp 2336x1752"
+          ],
+          "videos": [
+            "assets/video/carpas-loop.mp4 preload=none autoplay=false"
+          ]
+        },
+        {
+          "slug": "vermut",
+          "imgs": [
+            "vermut-front.webp 1752x2336",
+            "vermut-back.webp 1752x2336"
+          ],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "name": "tallas: S/M/L/XL en las 5 cards, con exactamente una activa y aria-pressed coherente",
+      "ok": true,
+      "detail": [
+        "S M* L XL",
+        "S M* L XL",
+        "S M* L XL",
+        "S M* L XL",
+        "S M* L XL"
+      ]
+    },
+    {
+      "name": "textos: subtítulo \"Five models…\" y lock-text del código postal",
+      "ok": true,
+      "detail": {
+        "subtitle": "Five models. Thirty euros. No restocks. Named after the block we come from.",
+        "lockText": "047 is our postal code — the block we were born in. Enter your code to view the five models."
+      }
+    },
+    {
+      "name": "contador: 05 ITEMS visible en Space Mono 10px fucsia y 5 cards en el grid",
+      "ok": true,
+      "detail": {
+        "text": "05 ITEMS",
+        "visible": true,
+        "style": {
+          "font": "\"Space Mono\", monospace",
+          "size": "10px",
+          "color": "rgb(212, 0, 127)",
+          "spacing": "2px"
+        },
+        "cards": 5
+      }
+    },
+    {
+      "name": "estado desbloqueado: lock oculto",
+      "ok": true,
+      "detail": false
+    },
+    {
+      "name": "swap (BALDOSINES, POKER, VERMUT): .img-back aparece (opacity 1) al hover sin apagar el front",
+      "ok": true,
+      "detail": [
+        {
+          "n": 1,
+          "idleBack": 0,
+          "hoverBack": 1,
+          "afterBack": 0
+        },
+        {
+          "n": 3,
+          "idleBack": 0,
+          "hoverBack": 1,
+          "afterBack": 0
+        },
+        {
+          "n": 5,
+          "idleBack": 0,
+          "hoverBack": 1,
+          "afterBack": 0
+        }
+      ]
+    },
+    {
+      "name": "swap (BALDOSINES, POKER, VERMUT): al salir del hover la trasera vuelve a opacity 0",
+      "ok": true,
+      "detail": [
+        {
+          "n": 1,
+          "idleBack": 0,
+          "hoverBack": 1,
+          "afterBack": 0
+        },
+        {
+          "n": 3,
+          "idleBack": 0,
+          "hoverBack": 1,
+          "afterBack": 0
+        },
+        {
+          "n": 5,
+          "idleBack": 0,
+          "hoverBack": 1,
+          "afterBack": 0
+        }
+      ]
+    },
+    {
+      "name": "las 5 cards: la img frontal nunca baja de opacity 1 (reposo, hover y salida)",
+      "ok": true,
+      "detail": [
+        {
+          "n": 1,
+          "idle": 1,
+          "hover": 1,
+          "after": 1
+        },
+        {
+          "n": 2,
+          "idle": 1,
+          "hover": 1,
+          "after": 1
+        },
+        {
+          "n": 3,
+          "idle": 1,
+          "hover": 1,
+          "after": 1
+        },
+        {
+          "n": 4,
+          "idle": 1,
+          "hover": 1,
+          "after": 1
+        },
+        {
+          "n": 5,
+          "idle": 1,
+          "hover": 1,
+          "after": 1
+        }
+      ]
+    },
+    {
+      "name": "hover minimal intacto: solo sombra, borde #E1E1E1 y la card no se mueve",
+      "ok": true,
+      "detail": {
+        "idle": {
+          "frontOpacity": 1,
+          "backOpacity": 0,
+          "frontTransform": "none",
+          "boxShadow": "none",
+          "borderColor": "rgb(225, 225, 225)",
+          "cardTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "cardTransition": "box-shadow, opacity, transform"
+        },
+        "hover": {
+          "frontOpacity": 1,
+          "backOpacity": 1,
+          "frontTransform": "matrix(1.05, 0, 0, 1.05, 0, 0)",
+          "boxShadow": "rgba(0, 0, 0, 0.17) 0px 3px 8px 0px",
+          "borderColor": "rgb(225, 225, 225)",
+          "cardTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "cardTransition": "box-shadow, opacity, transform"
+        }
+      }
+    },
+    {
+      "name": "zoom suave de la imagen: scale 1.05 al hover en las 5 cards",
+      "ok": true,
+      "detail": [
+        "matrix(1.05, 0, 0, 1.05, 0, 0)",
+        "matrix(1.05, 0, 0, 1.05, 0, 0)",
+        "matrix(1.05, 0, 0, 1.05, 0, 0)",
+        "matrix(1.05, 0, 0, 1.05, 0, 0)",
+        "matrix(1.05, 0, 0, 1.05, 0, 0)"
+      ]
+    },
+    {
+      "name": "encuadre en reposo: scale 1.06 solo en FLAMENCO y CARPAS (fotos pequeñas); el resto sin transform",
+      "ok": true,
+      "detail": [
+        {
+          "n": 1,
+          "idle": "none"
+        },
+        {
+          "n": 2,
+          "idle": "matrix(1.06, 0, 0, 1.06, 0, 0)"
+        },
+        {
+          "n": 3,
+          "idle": "none"
+        },
+        {
+          "n": 4,
+          "idle": "matrix(1.06, 0, 0, 1.06, 0, 0)"
+        },
+        {
+          "n": 5,
+          "idle": "none"
+        }
+      ]
+    },
+    {
+      "name": "red: los 2 .mp4 de card se piden solo tras el primer hover (flamenco + carpas, ninguno más)",
+      "ok": true,
+      "detail": [
+        "http://127.0.0.1:8124/assets/video/flamenco-loop.mp4",
+        "http://127.0.0.1:8124/assets/video/carpas-loop.mp4"
+      ]
+    },
+    {
+      "name": "loop: <video> encima del frontal (absolute, inset 0, object-fit cover, z-index 2) y oculto en reposo",
+      "ok": true,
+      "detail": [
+        {
+          "n": 2,
+          "idle": {
+            "src": "assets/video/flamenco-loop.mp4",
+            "className": "product-loop",
+            "preload": "none",
+            "playsinline": true,
+            "mutedAttr": true,
+            "muted": true,
+            "loop": true,
+            "paused": true,
+            "currentTime": 0,
+            "duration": 4.01,
+            "readyState": 4,
+            "videoSize": [
+              1920,
+              1080
+            ],
+            "opacity": 0,
+            "objectFit": "cover",
+            "position": "absolute",
+            "inset": "0px 0px 0px 0px",
+            "zIndex": "2",
+            "transition": "opacity 0.6s",
+            "coversPlate": true,
+            "frontOpacity": 1,
+            "hasBack": false,
+            "plate": {
+              "w": 494.3,
+              "h": 659.1
+            }
+          }
+        },
+        {
+          "n": 4,
+          "idle": {
+            "src": "assets/video/carpas-loop.mp4",
+            "className": "product-loop",
+            "preload": "none",
+            "playsinline": true,
+            "mutedAttr": true,
+            "muted": true,
+            "loop": true,
+            "paused": true,
+            "currentTime": 0,
+            "duration": 4.01,
+            "readyState": 4,
+            "videoSize": [
+              1920,
+              1080
+            ],
+            "opacity": 0,
+            "objectFit": "cover",
+            "position": "absolute",
+            "inset": "0px 0px 0px 0px",
+            "zIndex": "2",
+            "transition": "opacity 0.6s",
+            "coversPlate": true,
+            "frontOpacity": 1,
+            "hasBack": false,
+            "plate": {
+              "w": 494.3,
+              "h": 659.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "loop: al hover el clip se funde a opacity 1, muteado, en loop y reproduciendo (clip de ~4s)",
+      "ok": true,
+      "detail": [
+        {
+          "n": 2,
+          "src": "assets/video/flamenco-loop.mp4",
+          "idleOpacity": 0,
+          "idlePaused": true,
+          "hoverOpacity": 1,
+          "hoverPaused": false,
+          "muted": true,
+          "loop": true,
+          "t1": 0.86,
+          "t2": 1.66,
+          "duration": 4.01,
+          "loopedPaused": false,
+          "loopedTime": 0.75,
+          "afterPaused": true,
+          "afterTime": 0,
+          "afterOpacity": 0
+        },
+        {
+          "n": 4,
+          "src": "assets/video/carpas-loop.mp4",
+          "idleOpacity": 0,
+          "idlePaused": true,
+          "hoverOpacity": 1,
+          "hoverPaused": false,
+          "muted": true,
+          "loop": true,
+          "t1": 0.87,
+          "t2": 1.68,
+          "duration": 4.01,
+          "loopedPaused": false,
+          "loopedTime": 0.74,
+          "afterPaused": true,
+          "afterTime": 0,
+          "afterOpacity": 0
+        }
+      ]
+    },
+    {
+      "name": "loop: el tiempo avanza mientras el puntero está encima",
+      "ok": true,
+      "detail": [
+        {
+          "n": 2,
+          "t1": 0.86,
+          "t2": 1.66
+        },
+        {
+          "n": 4,
+          "t1": 0.87,
+          "t2": 1.68
+        }
+      ]
+    },
+    {
+      "name": "loop: al llegar al final reinicia solo (no se queda parado)",
+      "ok": true,
+      "detail": [
+        {
+          "n": 2,
+          "paused": false,
+          "time": 0.75
+        },
+        {
+          "n": 4,
+          "paused": false,
+          "time": 0.74
+        }
+      ]
+    },
+    {
+      "name": "loop: al salir del hover se pausa, vuelve al fotograma 0 y se oculta (opacity 0)",
+      "ok": true,
+      "detail": [
+        {
+          "n": 2,
+          "paused": true,
+          "time": 0,
+          "opacity": 0
+        },
+        {
+          "n": 4,
+          "paused": true,
+          "time": 0,
+          "opacity": 0
+        }
+      ]
+    },
+    {
+      "name": "loop: la img frontal sigue a opacity 1 en todo el ciclo (sin huecos)",
+      "ok": true,
+      "detail": [
+        {
+          "n": 2,
+          "idle": 1,
+          "hover": 1,
+          "after": 1
+        },
+        {
+          "n": 4,
+          "idle": 1,
+          "hover": 1,
+          "after": 1
+        }
+      ]
+    },
+    {
+      "name": "toast oculto en reposo (sin .visible y por debajo del viewport)",
+      "ok": true,
+      "detail": {
+        "className": "cart-toast",
+        "text": "✓\n        ITEM ADDED TO BAG",
+        "top": 1064,
+        "vh": 1000,
+        "visible": false
+      }
+    },
+    {
+      "name": "Next Drop intacto en 1600: 4 cards en una fila (span 3)",
+      "ok": true,
+      "detail": [
+        "span 3 y=40",
+        "span 3 y=40",
+        "span 3 y=40",
+        "span 3 y=40"
+      ]
+    },
+    {
+      "name": "RESERVE: URL Tally con el data-model nuevo + talla activa (M) en las 5 cards",
+      "ok": true,
+      "detail": [
+        {
+          "got": "https://tally.so/r/WJz19Q?model=BALDOSINES&size=M",
+          "expected": "https://tally.so/r/WJz19Q?model=BALDOSINES&size=M"
+        },
+        {
+          "got": "https://tally.so/r/WJz19Q?model=FLAMENCO&size=M",
+          "expected": "https://tally.so/r/WJz19Q?model=FLAMENCO&size=M"
+        },
+        {
+          "got": "https://tally.so/r/WJz19Q?model=POKER&size=M",
+          "expected": "https://tally.so/r/WJz19Q?model=POKER&size=M"
+        },
+        {
+          "got": "https://tally.so/r/WJz19Q?model=CARPAS&size=M",
+          "expected": "https://tally.so/r/WJz19Q?model=CARPAS&size=M"
+        },
+        {
+          "got": "https://tally.so/r/WJz19Q?model=VERMUT&size=M",
+          "expected": "https://tally.so/r/WJz19Q?model=VERMUT&size=M"
+        }
+      ]
+    },
+    {
+      "name": "RESERVE: al elegir la talla L la URL pasa a model=FLAMENCO&size=L",
+      "ok": true,
+      "detail": {
+        "url2": "https://tally.so/r/WJz19Q?model=FLAMENCO&size=L",
+        "sizeAfter": [
+          "S:false",
+          "M:false",
+          "L*:true",
+          "XL:false"
+        ]
+      }
+    },
+    {
+      "name": "1024: layout 2 + 2 + 1",
+      "ok": true,
+      "detail": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "1024: las 5 cards a media retícula (span 6) y sin scroll horizontal",
+      "ok": true,
+      "detail": {
+        "widths": [
+          464.5,
+          464.5,
+          464.5,
+          464.5,
+          464.5
+        ],
+        "gridWidth": 945,
+        "gap": "16px",
+        "overflowX": 0
+      }
+    },
+    {
+      "name": "1024: la 5ª card queda centrada (hueco igual a ambos lados)",
+      "ok": true,
+      "detail": {
+        "left": 240.3,
+        "right": 240.2
+      }
+    },
+    {
+      "name": "Next Drop intacto en 1024: 2 + 2 (span 6)",
+      "ok": true,
+      "detail": [
+        "span 6 y=40",
+        "span 6 y=40",
+        "span 6 y=635.5",
+        "span 6 y=635.5"
+      ]
+    },
+    {
+      "name": "390: apilado (5 filas de 1 card)",
+      "ok": true,
+      "detail": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "390: todas las cards a ancho completo y sin scroll horizontal",
+      "ok": true,
+      "detail": {
+        "xs": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "widths": [
+          342,
+          342,
+          342,
+          342,
+          342
+        ],
+        "gridWidth": 342,
+        "overflowX": 1
+      }
+    },
+    {
+      "name": "Next Drop intacto en 390: 4 filas de 1 (span 12)",
+      "ok": true,
+      "detail": [
+        "span 12",
+        "span 12",
+        "span 12",
+        "span 12"
+      ]
+    },
+    {
+      "name": "390: sin hover las 2 cards de vídeo muestran la foto limpia (vídeo oculto, en pausa y tapando el plato)",
+      "ok": true,
+      "detail": [
+        {
+          "model": "BALDOSINES",
+          "hasVideo": false,
+          "opacity": null,
+          "paused": null,
+          "covers": null,
+          "frontOpacity": 1
+        },
+        {
+          "model": "FLAMENCO",
+          "hasVideo": true,
+          "opacity": 0,
+          "paused": true,
+          "covers": true,
+          "frontOpacity": 1
+        },
+        {
+          "model": "POKER",
+          "hasVideo": false,
+          "opacity": null,
+          "paused": null,
+          "covers": null,
+          "frontOpacity": 1
+        },
+        {
+          "model": "CARPAS",
+          "hasVideo": true,
+          "opacity": 0,
+          "paused": true,
+          "covers": true,
+          "frontOpacity": 1
+        },
+        {
+          "model": "VERMUT",
+          "hasVideo": false,
+          "opacity": null,
+          "paused": null,
+          "covers": null,
+          "frontOpacity": 1
+        }
+      ]
+    },
+    {
+      "name": "red: una recarga fresca sin hover no vuelve a pedir los .mp4 de card",
+      "ok": true,
+      "detail": {
+        "before": 2,
+        "after": 2,
+        "urls": [
+          "http://127.0.0.1:8124/assets/video/flamenco-loop.mp4",
+          "http://127.0.0.1:8124/assets/video/carpas-loop.mp4"
+        ]
+      }
+    },
+    {
+      "name": "estado bloqueado: lock visible con el nuevo lock-text, contador 05 ITEMS y subtítulo visibles",
+      "ok": true,
+      "detail": {
+        "counterText": "05 ITEMS",
+        "counterVisible": true,
+        "counterStyle": {
+          "font": "\"Space Mono\", monospace",
+          "size": "10px",
+          "color": "rgb(212, 0, 127)",
+          "spacing": "2px"
+        },
+        "subtitle": "Five models. Thirty euros. No restocks. Named after the block we come from.",
+        "lockText": "047 is our postal code — the block we were born in. Enter your code to view the five models.",
+        "lockVisible": true,
+        "badgesInSection": 0,
+        "cardsInGrid": 5
+      }
+    },
+    {
+      "name": "red: todas las peticiones locales responden 200/206 (imágenes nuevas incluidas)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "sin excepciones de runtime",
+      "ok": true,
+      "detail": []
+    }
+  ]
+}

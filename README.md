@@ -50,13 +50,13 @@ Underneath that aggressive surface lives a **conversion-first e-commerce UX**: t
 
 ## ✨ Key Features
 
-- ✅ **Uniform CSS Grid** — A 12-column layout (`grid-template-columns: repeat(12, 1fr)`) with six equal Drop 01 cards in two rows of three. Each card spans 4 columns on desktop, 6 on tablet (`≤ 1024px`, two per row) and 12 on mobile (`≤ 768px`, one per row), scoped to `.grid-section` so the Next Drop grid keeps its own four-up layout.
+- ✅ **047 Catalogue Grid (3 + 2)** — A 12-column layout (`grid-template-columns: repeat(12, 1fr)`) for the five 047 models: three cards on the first row and two centred on the second (cards 4 and 5 start at columns 3 and 7, so every card is 4 columns wide and the second row leaves no hole on the right). On tablet (`≤ 1024px`) it becomes 2 + 2 + 1 with the fifth card centred (column 4) and on mobile (`≤ 768px`) every card spans 12. All of it is scoped to `.grid-section` so the Next Drop grid keeps its own four-up layout.
 - ✅ **047 Friends & Family Gate** — The Drop 01 section is private by default: a lock panel replaces the grid until the visitor enters `SUGR047`. The unlock persists in `sessionStorage` and can be shared with `?code=SUGR047`; the rest of the storefront stays public.
-- ✅ **E-Commerce UX** — Interactive size selector (`aria-pressed` state synced with the active class) and a *RESERVE* link that carries the exact model **and** active size to the Tally form. While the form URL is still a placeholder, the existing Toast explains that reservations are not configured yet.
+- ✅ **E-Commerce UX** — Interactive size selector (`aria-pressed` state synced with the active class) and a *RESERVE* link that carries the exact model **and** active size to the Tally form (`?model=…&size=…`). If `TALLY_FORM_URL` is ever left on the `CAMBIAR_ESTO` placeholder, the existing Toast explains that reservations are not configured yet.
 - ✅ **Next Drop / Waitlist Section** — A second, uniform 4-up grid (`.next-drop-grid`) for the upcoming collection, with neon `COMING SOON` badges and non-destructive *Notify Me* buttons that confirm with a 2-second `REGISTERED ✓` state. Collapses to 2 columns on tablet and 1 column on mobile.
 - ✅ **Scroll-Snap Lookbook** — Full-bleed horizontal gallery using `scroll-snap-type: x mandatory` + `scroll-snap-align: center`, with a hidden scrollbar for a native-app feel on touch devices.
 - ✅ **Mobile-First Navigation** — Fixed bottom navigation bar on mobile (`≤ 768px`), engineered around the thumb-zone and padded with `env(safe-area-inset-bottom)` so it never collides with iOS gesture bars.
-- ✅ **Performance Optimized** — Compressed WebP/JPEG assets (the newest product shots are 58 KB and 29 KB), `fetchpriority="high"` + `loading="eager"` on the LCP hero image, and `loading="lazy"` + `decoding="async"` on everything below the fold.
+- ✅ **Performance Optimized** — Compressed WebP assets (every 047 product shot is between 20 KB and 53 KB), `fetchpriority="high"` + `loading="eager"` on the LCP hero image, and `loading="lazy"` + `decoding="async"` on everything below the fold. The two 047 hover loops (`flamenco-loop.mp4`, `carpas-loop.mp4`) are `preload="none"`, so neither `.mp4` is requested until the visitor actually hovers that card.
 - ✅ **Zero Bloat** — 100% Vanilla JS (no jQuery, no React) and Tailwind CSS via CDN. No `npm install`, no bundler, no hydration cost.
 - ✅ **Progressive Enhancement** — A `<noscript>` fallback reveals every `.fade-in` element, and the rest of the storefront stays readable without JavaScript. The private 047 grid is the deliberate exception: it needs JS to unlock.
 - ✅ **Motion That Respects Users** — Scroll reveals use `IntersectionObserver`, and the entire motion layer is disabled under `prefers-reduced-motion: reduce`, both in CSS and in JS.
@@ -75,13 +75,33 @@ The main product section (`#drops`) is a private drop, not a public catalogue. T
 | **Share link** | `?code=SUGR047` unlocks on load, then `history.replaceState` removes the `code` parameter so the URL ends clean. |
 | **Locked state** | `.lock-panel` visible, `.grid-wrapper.is-locked` hidden. |
 | **Unlocked state** | `.lock-panel.is-unlocked` hidden, grid visible. |
-| **Products** | Six cards at `€30.00`, each with `<a class="reserve-btn" data-model="...">RESERVE →</a>`. |
-| **Models sent to Tally** | `TEE BLACK`, `TEE SAGE`, `TEE FLAMINGO`, `KOI GRAPHIC TEE / BLACK`, `ESSENTIAL TEE / OFF WHITE`, `BIRD GRAPHIC TEE / SAGE`. |
-| **Tally form** | `TALLY_FORM_URL` in `js/script.js` is currently `https://tally.so/r/CAMBIAR_ESTO`. Replace it with the real form URL (the `TODO` marks the line). |
+| **Products** | Five cards at `€30.00`, each with a `.product-colorway` line (Space Mono 10px, `#888`, `letter-spacing: .1em`, uppercase) between the name and the size selector, and `<a class="reserve-btn" data-model="...">RESERVE →</a>`. |
+| **Counter** | `.grid-counter` under the section subtitle reads `05 ITEMS`. |
+| **Badges** | None: the 047 cards carry no `.product-badge` (the Next Drop cards keep their neon `COMING SOON` badges). |
+| **Layout** | 3 + 2 on desktop (row 1 = cards 1-3 at `span 4`; card 4 at `grid-column: 3 / span 4`; card 5 at `grid-column: 7 / span 4`, so the 2-card row is centred), 2 + 2 + 1 on tablet (`≤ 1024px`, card 5 at `grid-column: 4 / span 6`) and 1 per row on mobile (`≤ 768px`). |
+| **Models sent to Tally** | `BALDOSINES`, `FLAMENCO`, `POKER`, `CARPAS`, `VERMUT`. |
+| **Tally form** | `TALLY_FORM_URL` in `js/script.js` is `https://tally.so/r/WJz19Q` (the `TODO` marks the line, so it is trivial to swap if the form changes). |
 | **Reservation URL** | `${TALLY_FORM_URL}?model=${encodeURIComponent(model)}&size=${encodeURIComponent(size)}`, opened in a new tab. `size` comes from the active `.size-btn` inside the same card. |
-| **Placeholder behaviour** | While `TALLY_FORM_URL` still contains `CAMBIAR_ESTO`, RESERVE does not navigate; it shows the existing toast: *Formulario de reserva sin configurar todavía*. |
+| **Placeholder behaviour** | If `TALLY_FORM_URL` ever contains `CAMBIAR_ESTO`, RESERVE does not navigate; it shows the existing toast: *Formulario de reserva sin configurar todavía*. |
 
 To test the locked state again after unlocking, clear `sessionStorage` for the site (or use a private window) and reload without `?code=`.
+
+### 🧾 047 catalogue (definitive)
+
+Five models, named after the block. Every card is `€30.00`, has no badge, carries `data-product` + `data-model` on the `.product-item` wrapper and `data-model` on its RESERVE link. Three cards hover-swap to a back shot; FLAMENCO and CARPAS play a muted 4 s loop instead.
+
+| # | Model (`data-model`) | Colorway | Front image | Back image | Hover | Tally `model` |
+| :-- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | **BALDOSINES** | `OFF-WHITE · GOLD LOGO` | `assets/images/baldosines-front.webp` | `assets/images/baldosines-back.webp` | swap | `BALDOSINES` |
+| 2 | **FLAMENCO** | `BEIGE · FLAMENCO PRINT` | `assets/images/flamenco-front.webp` | — (video loop) | loop | `FLAMENCO` |
+| 3 | **POKER** | `BLACK · POKER PRINT` | `assets/images/poker-front.webp` | `assets/images/poker-back.webp` | swap | `POKER` |
+| 4 | **CARPAS** | `BLACK · CARPAS PRINT` | `assets/images/carpas-front.webp` | — (video loop) | loop | `CARPAS` |
+| 5 | **VERMUT** | `NAVY · ORANGE LOGO` | `assets/images/vermut-front.webp` | `assets/images/vermut-back.webp` | swap | `VERMUT` |
+
+- **Layout** — desktop 3 + 2 (row of three, then a centred row of two), tablet 2 + 2 + 1 with the last card centred, mobile stacked.
+- **Swap (BALDOSINES, POKER, VERMUT)** — `.img-front` + `.img-back` inside `.product-img-wrap`: the back shot fades in over the front on hover (no fade-out of the front, so the plate never shows through).
+- **Hover loop (FLAMENCO, CARPAS)** — no `.img-back`: `<video class="product-loop" muted loop playsinline preload="none">` sits on top of the front shot (`position: absolute; inset: 0; object-fit: cover; opacity: 0 → 1`, same 0.6 s fade), so the anti-gap rule still holds. `js/script.js` calls `play()` on the card's `mouseenter` and `pause()` + `currentTime = 0` on `mouseleave`; with `preload="none"` the `.mp4` is only fetched on the first hover (no IntersectionObserver, no autoplay). The two small source photos get `transform: scale(1.06)` at rest so their framing matches the other three plates.
+- **No badges** — the old `320 GSM` / `GARMENT DYED` / `EDITION 100` / `NEW DROP` / `LIMITED` / `BEST SELLER` badges and the six `tee-*` product shots were retired from the grid. The `tee-*` files are still in `assets/images/` (nothing deleted) in case the previous drop is restored.
 
 ---
 
@@ -92,7 +112,7 @@ To test the locked state again after unlocking, clear `sessionStorage` for the s
 | **HTML5** | Semantic structure and accessibility: `<nav>`, `<main>`, `<section>`, `<footer>`, plus ARIA labels, `aria-live` and `aria-pressed` states. |
 | **Tailwind CSS** | Utility-first styling (CDN build) for rapid iteration on spacing, responsive utilities and small state styles. |
 | **Custom CSS** | The design layer: brutalist borders, marquees, image filters, `clamp()` fluid type, scroll-snap and all motion. |
-| **Vanilla JS** | Intersection Observer reveals, size selector state, 047 unlock/sessionStorage logic, RESERVE + Toast and mobile nav state — no dependencies. |
+| **Vanilla JS** | Intersection Observer reveals, size selector state, 047 unlock/sessionStorage logic, hover loops for the FLAMENCO / CARPAS cards, RESERVE + Toast and mobile nav state — no dependencies. |
 | **Vercel** | Deploy, CI/CD on every push to `main`, and global edge hosting. |
 | **Unbounded** | Display typeface (Google Fonts, weights 300/500/700/900) that carries the entire brand voice. |
 
@@ -110,18 +130,22 @@ sugar-landing/
 ├── js/
 │   └── script.js       # Lógica de UI, Observer y E-commerce
 ├── assets/
-│   └── images/         # Assets optimizados (WebP/JPG/PNG)
-│       ├── hero-overlay.webp    # LCP image (fetchpriority="high")
-│       ├── bleed-block.webp    # "Born in the block" full-bleed overlay
-│       ├── lookbook-01.webp    # Lookbook slide 01
-│       ├── lookbook-02.jpg     # Lookbook slide 02
-│       ├── lookbook-03.webp    # Lookbook slide 03
-│       ├── tee-black.png       # Product: Heavyweight Tee / Black
-│       ├── tee-sage.png        # Product: Logo Tee / Sage
-│       ├── tee-flamingo.png    # Product: Graphic Tee / Flamingo
-│       ├── tee-04.jpeg         # Product: Koi Graphic Tee / Black
-│       ├── tee-05.jpeg         # Product: Essential Tee / Off White
-│       └── tee-06.jpeg         # Product: Bird Graphic Tee / Sage
+│   ├── images/         # Assets optimizados (WebP/JPG/PNG)
+│   │   ├── hero-overlay.webp    # LCP image (fetchpriority="high")
+│   │   ├── bleed-block.webp    # "Born in the block" full-bleed overlay
+│   │   ├── lookbook-01.webp    # Lookbook slide 01
+│   │   ├── lookbook-02.jpg     # Lookbook slide 02
+│   │   ├── lookbook-03.webp    # Lookbook slide 03
+│   │   ├── baldosines-front.webp / baldosines-back.webp   # 047: BALDOSINES
+│   │   ├── flamenco-front.webp   / flamenco-back.webp     # 047: FLAMENCO
+│   │   ├── poker-front.webp      / poker-back.webp        # 047: POKER
+│   │   ├── carpas-front.webp     / carpas-back.webp       # 047: CARPAS
+│   │   ├── vermut-front.webp     / vermut-back.webp       # 047: VERMUT
+│   │   └── tee-black.png … tee-06.jpeg    # Legacy drop shots (unused, kept on disk)
+│   └── video/
+│       ├── sugr-culture.mp4    # SUGR CULTURE loop (preload="metadata")
+│       ├── flamenco-loop.mp4   # 047: hover loop de FLAMENCO (~4 s, 1920×1080)
+│       └── carpas-loop.mp4     # 047: hover loop de CARPAS (~4 s, 1920×1080)
 └── README.md           # You are here
 ```
 
@@ -219,7 +243,7 @@ Design is only valuable when it moves a business metric. These are the deliberat
 | **Contextual Toast** (e.g. reservation form not configured) | Instant, unambiguous feedback, announced to screen readers | `#cart-toast` |
 | **Thumb-zone bottom nav** | Mobile users never stretch to reach navigation | `.mobile-bottom-nav` |
 | **Scarcity messaging** (`NO RESTOCKS`, `0 Restocks`) | Frames the drop as time-sensitive and limited | Ticker / manifesto stats |
-| **Quality proof** (`320 GSM`, `GARMENT DYED`, `100% Organic Cotton`) | Justifies premium pricing at a glance | Product badges / stats |
+| **Quality proof** (`COMING SOON`, `100% Organic Cotton`) | Justifies premium pricing at a glance | Next Drop badges / manifesto stats |
 | **Editorial motion** (scroll reveals, marquees) | Guides the eye through the story without a single carousel plugin | `.fade-in`, `IntersectionObserver` |
 
 The page tells a story in a fixed order — **identity → origins → product → next drop → manifesto → social proof** — so the visitor is emotionally primed before seeing a price.

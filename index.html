@@ -36,6 +36,7 @@
             <a href="#" class="nav-link">Shop All</a>
             <a href="#" class="nav-link">Collections</a>
             <a href="#" class="nav-link">Archive</a>
+            <a href="#culture" class="nav-link">CULTURE</a>
         </div>
         <button class="btn-cart" type="button">Bag [0]</button>
     </nav>
@@ -65,6 +66,15 @@
             </div>
         </section>
 
+        <!-- SUGR CULTURE: vídeo a sangre entre el hero y el drop 047 -->
+        <section class="culture-section" id="culture" aria-label="SUGR culture film">
+            <div class="culture-video-wrap">
+                <video class="culture-video" id="culture-video" src="assets/video/sugr-culture.mp4" muted loop playsinline preload="metadata"></video>
+                <span class="culture-label">[ SUGR CULTURE ]</span>
+                <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false">SOUND ON</button>
+            </div>
+        </section>
+
         <!-- Bleed Overlay: origen / barrio -->
         <section class="bleed-overlay bleed-overlay--portrait" aria-label="Brand origins">
             <div class="bleed-bg">
@@ -85,13 +95,14 @@
             <div class="section-header">
                 <span class="section-label">[ FRIENDS &amp; FAMILY ]</span>
                 <h2 class="section-title font-display">047 COLLECTION.</h2>
-                <p class="section-subtitle">Six models. Thirty euros. No restocks. If you have the code, this is your drop.</p>
+                <p class="section-subtitle">Five models. Thirty euros. No restocks. Named after the block we come from.</p>
+                <span class="grid-counter">05 ITEMS</span>
             </div>
 
             <div class="lock-panel" id="lock-047">
                 <span class="lock-kicker">PRIVATE DROP</span>
                 <h3 class="lock-title">047 COLLECTION</h3>
-                <p class="lock-text">Edición exclusiva para amigos y familia. Introduce tu código para ver los 6 modelos.</p>
+                <p class="lock-text">047 is our postal code — the block we were born in. Enter your code to view the five models.</p>
                 <form class="lock-form" id="lock-form" novalidate>
                     <input type="text" id="lock-code" class="lock-input" placeholder="ENTER CODE" autocomplete="off" autocapitalize="characters" aria-label="Código colección 047">
                     <button type="submit" class="lock-button">UNLOCK</button>
@@ -100,18 +111,18 @@
             </div>
 
             <div class="product-grid grid-wrapper is-locked" id="drop-047-grid">
-                <!-- ITEM 1: BLACK TEE -->
-                <div class="product-item fade-in" data-product="tee-black">
+                <!-- ITEM 1: BALDOSINES -->
+                <div class="product-item fade-in" data-product="baldosines" data-model="BALDOSINES">
                     <div class="product-img-wrap">
-                        <img src="assets/images/tee-black.png" alt="SUGR Heavyweight Tee Black" loading="lazy" class="img-front">
-                        <img src="assets/images/tee-black-back.jpeg" alt="SUGR Heavyweight Tee Black — Back view" loading="lazy" decoding="async" class="img-back">
-                        <div class="product-badge">320 GSM</div>
+                        <img src="assets/images/baldosines-front.webp" alt="SUGR Baldosines Tee — Off-White with gold logo, front view" loading="lazy" class="img-front">
+                        <img src="assets/images/baldosines-back.webp" alt="SUGR Baldosines Tee — Off-White with gold logo, back view" loading="lazy" decoding="async" class="img-back">
                     </div>
                     <div class="product-info-rich">
                         <div class="product-header">
-                            <h3 class="product-name">HEAVYWEIGHT TEE / BLACK</h3>
+                            <h3 class="product-name">BALDOSINES</h3>
                             <span class="product-price">€30.00</span>
                         </div>
+                        <p class="product-colorway">OFF-WHITE · GOLD LOGO</p>
                         <div class="size-selector">
                             <span class="size-label">SIZE:</span>
                             <button class="size-btn" type="button" data-size="S">S</button>
@@ -119,66 +130,22 @@
                             <button class="size-btn" type="button" data-size="L">L</button>
                             <button class="size-btn" type="button" data-size="XL">XL</button>
                         </div>
-                        <a href="#" class="reserve-btn" data-model="TEE BLACK">RESERVE →</a>
+                        <a href="#" class="reserve-btn" data-model="BALDOSINES">RESERVE →</a>
                     </div>
                 </div>
 
-                <!-- ITEM 2: SAGE TEE -->
-                <div class="product-item fade-in" data-product="tee-sage">
+                <!-- ITEM 2: FLAMENCO -->
+                <div class="product-item fade-in" data-product="flamenco" data-model="FLAMENCO">
                     <div class="product-img-wrap">
-                        <img src="assets/images/tee-sage.png" alt="SUGR Logo Tee Sage" loading="lazy">
-                        <div class="product-badge">GARMENT DYED</div>
+                        <img src="assets/images/flamenco-front.webp" alt="SUGR Flamenco Tee — Beige with flamenco print, front view" loading="lazy" class="img-front">
+                        <video class="product-loop" src="assets/video/flamenco-loop.mp4" muted loop playsinline preload="none"></video>
                     </div>
                     <div class="product-info-rich">
                         <div class="product-header">
-                            <h3 class="product-name">LOGO TEE / SAGE</h3>
+                            <h3 class="product-name">FLAMENCO</h3>
                             <span class="product-price">€30.00</span>
                         </div>
-                        <div class="size-selector">
-                            <span class="size-label">SIZE:</span>
-                            <button class="size-btn" type="button" data-size="S">S</button>
-                            <button class="size-btn" type="button" data-size="M">M</button>
-                            <button class="size-btn active" type="button" data-size="L">L</button>
-                            <button class="size-btn" type="button" data-size="XL">XL</button>
-                        </div>
-                        <a href="#" class="reserve-btn" data-model="TEE SAGE">RESERVE →</a>
-                    </div>
-                </div>
-
-                <!-- ITEM 3: FLAMINGO TEE (Destacado) -->
-                <div class="product-item fade-in featured-item" data-product="tee-flamingo">
-                    <div class="product-img-wrap">
-                        <img src="assets/images/tee-flamingo.png" alt="SUGR Graphic Tee Flamingo — Back view" loading="lazy" class="img-front">
-                        <img src="assets/images/tee-flamingo-back.jpeg" alt="SUGR Graphic Tee Flamingo — Front view" loading="lazy" decoding="async" class="img-back">
-                        <div class="product-badge neon-badge">EDITION 100</div>
-                    </div>
-                    <div class="product-info-rich">
-                        <div class="product-header">
-                            <h3 class="product-name">GRAPHIC TEE / FLAMINGO</h3>
-                            <span class="product-price">€30.00</span>
-                        </div>
-                        <div class="size-selector">
-                            <span class="size-label">SIZE:</span>
-                            <button class="size-btn active" type="button" data-size="S">S</button>
-                            <button class="size-btn" type="button" data-size="M">M</button>
-                            <button class="size-btn" type="button" data-size="L">L</button>
-                            <button class="size-btn" type="button" data-size="XL">XL</button>
-                        </div>
-                        <a href="#" class="reserve-btn" data-model="TEE FLAMINGO">RESERVE →</a>
-                    </div>
-                </div>
-
-                <!-- ITEM 4: KOI TEE (negro, estampado de carpas) -->
-                <div class="product-item fade-in" data-product="tee-04">
-                    <div class="product-img-wrap">
-                        <img src="assets/images/tee-04.jpeg" alt="SUGR Koi Graphic Tee Black — back print" loading="lazy" decoding="async">
-                        <div class="product-badge">NEW DROP</div>
-                    </div>
-                    <div class="product-info-rich">
-                        <div class="product-header">
-                            <h3 class="product-name">KOI GRAPHIC TEE / BLACK</h3>
-                            <span class="product-price">€30.00</span>
-                        </div>
+                        <p class="product-colorway">BEIGE · FLAMENCO PRINT</p>
                         <div class="size-selector">
                             <span class="size-label">SIZE:</span>
                             <button class="size-btn" type="button" data-size="S">S</button>
@@ -186,51 +153,76 @@
                             <button class="size-btn" type="button" data-size="L">L</button>
                             <button class="size-btn" type="button" data-size="XL">XL</button>
                         </div>
-                        <a href="#" class="reserve-btn" data-model="KOI GRAPHIC TEE / BLACK">RESERVE →</a>
+                        <a href="#" class="reserve-btn" data-model="FLAMENCO">RESERVE →</a>
                     </div>
                 </div>
 
-                <!-- ITEM 5: ESSENTIAL TEE (off-white, logo SUGR en el bajo) -->
-                <div class="product-item fade-in" data-product="tee-05">
+                <!-- ITEM 3: POKER -->
+                <div class="product-item fade-in" data-product="poker" data-model="POKER">
                     <div class="product-img-wrap">
-                        <img src="assets/images/tee-05.jpeg" alt="SUGR Essential Tee Off White" loading="lazy" decoding="async">
-                        <div class="product-badge">LIMITED</div>
+                        <img src="assets/images/poker-front.webp" alt="SUGR Poker Tee — Black with poker print, front view" loading="lazy" class="img-front">
+                        <img src="assets/images/poker-back.webp" alt="SUGR Poker Tee — Black with poker print, back view" loading="lazy" decoding="async" class="img-back">
                     </div>
                     <div class="product-info-rich">
                         <div class="product-header">
-                            <h3 class="product-name">ESSENTIAL TEE / OFF WHITE</h3>
+                            <h3 class="product-name">POKER</h3>
                             <span class="product-price">€30.00</span>
                         </div>
+                        <p class="product-colorway">BLACK · POKER PRINT</p>
                         <div class="size-selector">
                             <span class="size-label">SIZE:</span>
                             <button class="size-btn" type="button" data-size="S">S</button>
-                            <button class="size-btn" type="button" data-size="M">M</button>
-                            <button class="size-btn active" type="button" data-size="L">L</button>
-                            <button class="size-btn" type="button" data-size="XL">XL</button>
-                        </div>
-                        <a href="#" class="reserve-btn" data-model="ESSENTIAL TEE / OFF WHITE">RESERVE →</a>
-                    </div>
-                </div>
-
-                <!-- ITEM 6: BIRD TEE (sage, estampado de pájaro) -->
-                <div class="product-item fade-in" data-product="tee-06">
-                    <div class="product-img-wrap">
-                        <img src="assets/images/tee-06.jpeg" alt="SUGR Bird Graphic Tee Sage — back print" loading="lazy" decoding="async">
-                        <div class="product-badge neon-badge">BEST SELLER</div>
-                    </div>
-                    <div class="product-info-rich">
-                        <div class="product-header">
-                            <h3 class="product-name">BIRD GRAPHIC TEE / SAGE</h3>
-                            <span class="product-price">€30.00</span>
-                        </div>
-                        <div class="size-selector">
-                            <span class="size-label">SIZE:</span>
-                            <button class="size-btn active" type="button" data-size="S">S</button>
-                            <button class="size-btn" type="button" data-size="M">M</button>
+                            <button class="size-btn active" type="button" data-size="M">M</button>
                             <button class="size-btn" type="button" data-size="L">L</button>
                             <button class="size-btn" type="button" data-size="XL">XL</button>
                         </div>
-                        <a href="#" class="reserve-btn" data-model="BIRD GRAPHIC TEE / SAGE">RESERVE →</a>
+                        <a href="#" class="reserve-btn" data-model="POKER">RESERVE →</a>
+                    </div>
+                </div>
+
+                <!-- ITEM 4: CARPAS -->
+                <div class="product-item fade-in" data-product="carpas" data-model="CARPAS">
+                    <div class="product-img-wrap">
+                        <img src="assets/images/carpas-front.webp" alt="SUGR Carpas Tee — Black with carpas print, front view" loading="lazy" class="img-front">
+                        <video class="product-loop" src="assets/video/carpas-loop.mp4" muted loop playsinline preload="none"></video>
+                    </div>
+                    <div class="product-info-rich">
+                        <div class="product-header">
+                            <h3 class="product-name">CARPAS</h3>
+                            <span class="product-price">€30.00</span>
+                        </div>
+                        <p class="product-colorway">BLACK · CARPAS PRINT</p>
+                        <div class="size-selector">
+                            <span class="size-label">SIZE:</span>
+                            <button class="size-btn" type="button" data-size="S">S</button>
+                            <button class="size-btn active" type="button" data-size="M">M</button>
+                            <button class="size-btn" type="button" data-size="L">L</button>
+                            <button class="size-btn" type="button" data-size="XL">XL</button>
+                        </div>
+                        <a href="#" class="reserve-btn" data-model="CARPAS">RESERVE →</a>
+                    </div>
+                </div>
+
+                <!-- ITEM 5: VERMUT -->
+                <div class="product-item fade-in" data-product="vermut" data-model="VERMUT">
+                    <div class="product-img-wrap">
+                        <img src="assets/images/vermut-front.webp" alt="SUGR Vermut Tee — Navy with orange logo, front view" loading="lazy" class="img-front">
+                        <img src="assets/images/vermut-back.webp" alt="SUGR Vermut Tee — Navy with orange logo, back view" loading="lazy" decoding="async" class="img-back">
+                    </div>
+                    <div class="product-info-rich">
+                        <div class="product-header">
+                            <h3 class="product-name">VERMUT</h3>
+                            <span class="product-price">€30.00</span>
+                        </div>
+                        <p class="product-colorway">NAVY · ORANGE LOGO</p>
+                        <div class="size-selector">
+                            <span class="size-label">SIZE:</span>
+                            <button class="size-btn" type="button" data-size="S">S</button>
+                            <button class="size-btn active" type="button" data-size="M">M</button>
+                            <button class="size-btn" type="button" data-size="L">L</button>
+                            <button class="size-btn" type="button" data-size="XL">XL</button>
+                        </div>
+                        <a href="#" class="reserve-btn" data-model="VERMUT">RESERVE →</a>
                     </div>
                 </div>
             </div>

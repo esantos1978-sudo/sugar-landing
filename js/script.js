@@ -206,4 +206,106 @@ document.addEventListener("DOMContentLoaded", () => {
       }, 2000);
     });
   });
+
+  // 5. SUGR CULTURE: vídeo silenciado en loop que solo corre mientras está en
+  //    pantalla (ahorra datos y batería). El sonido se activa a demanda: al
+  //    activarlo rompemos el loop para poder detectar el final del clip y
+  //    devolver el vídeo a su estado inicial (mute + loop).
+  const cultureWrap = document.querySelector(".culture-video-wrap");
+  const cultureVideo = document.getElementById("culture-video");
+  const soundToggle = document.getElementById("sound-toggle");
+
+  if (cultureVideo) {
+    const playCultureVideo = () => {
+      const playback = cultureVideo.play();
+      // El navegador puede rechazar el play() (política de autoplay): no es un error.
+      if (playback && typeof playback.catch === "function") {
+        playback.catch(() => {});
+      }
+    };
+
+    // Estado inicial del botón: vídeo muteado y en loop.
+    const resetSoundButton = () => {
+      if (!soundToggle) return;
+      soundToggle.textContent = "SOUND ON";
+      soundToggle.classList.remove("active");
+      soundToggle.setAttribute("aria-pressed", "false");
+    };
+
+    // Fin del clip con sonido: volvemos al loop silenciado desde el principio.
+    const resetCultureVideo = () => {
+      cultureVideo.muted = true;
+      cultureVideo.loop = true;
+      cultureVideo.currentTime = 0;
+      resetSoundButton();
+      playCultureVideo();
+    };
+
+    // Con movimiento reducido no hay autoplay: el vídeo se queda en su primer
+    // fotograma y solo se reproduce si el usuario pulsa el botón de sonido.
+    if (!prefersReducedMotion && cultureWrap && "IntersectionObserver" in window) {
+      const cultureObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              playCultureVideo();
+            } else {
+              cultureVideo.pause();
+            }
+          });
+        },
+        { threshold: 0.25 },
+      );
+
+      cultureObserver.observe(cultureWrap);
+    }
+
+    cultureVideo.addEventListener("ended", resetCultureVideo);
+
+    if (soundToggle) {
+      soundToggle.addEventListener("click", () => {
+        const soundEnabled =
+          soundToggle.getAttribute("aria-pressed") === "true";
+
+        if (soundEnabled) {
+          // Desactivar sonido: de vuelta al loop silenciado.
+          cultureVideo.muted = true;
+          cultureVideo.loop = true;
+          resetSoundButton();
+          return;
+        }
+
+        // Activar sonido: sin loop para poder detectar el final del vídeo.
+        cultureVideo.muted = false;
+        cultureVideo.loop = false;
+        playCultureVideo();
+        soundToggle.textContent = "SOUND OFF";
+        soundToggle.classList.add("active");
+        soundToggle.setAttribute("aria-pressed", "true");
+      });
+    }
+  }
+
+  // 6. Catálogo 047: loop en vídeo al hover (FLAMENCO y CARPAS). Mismo patrón
+  //    anti-hueco que el swap: el vídeo se funde encima del frontal, que nunca
+  //    pierde opacidad. Sin IntersectionObserver ni autoplay: con
+  //    preload="none" el mp4 no se descarga hasta el primer hover, y al salir
+  //    se pausa y vuelve al fotograma 0.
+  document.querySelectorAll(".product-loop").forEach((video) => {
+    const card = video.closest(".product-item");
+    if (!card) return;
+
+    card.addEventListener("mouseenter", () => {
+      const playback = video.play();
+      // El navegador puede rechazar el play() (política de autoplay): no es un error.
+      if (playback && typeof playback.catch === "function") {
+        playback.catch(() => {});
+      }
+    });
+
+    card.addEventListener("mouseleave", () => {
+      video.pause();
+      video.currentTime = 0;
+    });
+  });
 });

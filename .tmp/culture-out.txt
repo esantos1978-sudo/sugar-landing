@@ -1,0 +1,652 @@
+﻿=== LOG ENDED ===
+[
+  {
+    "type": "beforeSeek",
+    "t": 6.63,
+    "paused": false,
+    "muted": false,
+    "loop": false,
+    "ended": false,
+    "btn": "SOUND OFF",
+    "pressed": "true"
+  },
+  {
+    "type": "seeking",
+    "t": 36.13,
+    "paused": false,
+    "muted": false,
+    "loop": false,
+    "ended": false,
+    "btn": "SOUND OFF",
+    "pressed": "true"
+  },
+  {
+    "type": "seeked",
+    "t": 36.13,
+    "paused": false,
+    "muted": false,
+    "loop": false,
+    "ended": false,
+    "btn": "SOUND OFF",
+    "pressed": "true"
+  },
+  {
+    "type": "timeupdate",
+    "t": 36.93,
+    "paused": true,
+    "muted": false,
+    "loop": false,
+    "ended": true,
+    "btn": "SOUND OFF",
+    "pressed": "true"
+  },
+  {
+    "type": "pause",
+    "t": 36.93,
+    "paused": true,
+    "muted": false,
+    "loop": false,
+    "ended": true,
+    "btn": "SOUND OFF",
+    "pressed": "true"
+  },
+  {
+    "type": "ended",
+    "t": 0,
+    "paused": false,
+    "muted": true,
+    "loop": true,
+    "ended": false,
+    "btn": "SOUND ON",
+    "pressed": "false"
+  },
+  {
+    "type": "seeking",
+    "t": 0,
+    "paused": false,
+    "muted": true,
+    "loop": true,
+    "ended": false,
+    "btn": "SOUND ON",
+    "pressed": "false"
+  },
+  {
+    "type": "play",
+    "t": 0,
+    "paused": false,
+    "muted": true,
+    "loop": true,
+    "ended": false,
+    "btn": "SOUND ON",
+    "pressed": "false"
+  },
+  {
+    "type": "timeupdate",
+    "t": 0,
+    "paused": false,
+    "muted": true,
+    "loop": true,
+    "ended": false,
+    "btn": "SOUND ON",
+    "pressed": "false"
+  },
+  {
+    "type": "seeked",
+    "t": 0,
+    "paused": false,
+    "muted": true,
+    "loop": true,
+    "ended": false,
+    "btn": "SOUND ON",
+    "pressed": "false"
+  },
+  {
+    "type": "timeupdate",
+    "t": 0.24,
+    "paused": false,
+    "muted": true,
+    "loop": true,
+    "ended": false,
+    "btn": "SOUND ON",
+    "pressed": "false"
+  }
+]
+=== MP4 (red, antes de hacer scroll) ===
+[
+  {
+    "event": "requestWillBeSent",
+    "type": "Media",
+    "initialPriority": "Low"
+  },
+  {
+    "event": "responseReceived",
+    "status": 206,
+    "mimeType": "video/mp4",
+    "encodedDataLength": 253
+  },
+  {
+    "event": "requestWillBeSent",
+    "type": "Media",
+    "initialPriority": "Low"
+  },
+  {
+    "event": "responseReceived",
+    "status": 206,
+    "mimeType": "video/mp4",
+    "encodedDataLength": 257
+  },
+  {
+    "event": "loadingFinished",
+    "encodedDataLength": 71121
+  },
+  {
+    "event": "requestWillBeSent",
+    "type": "Media",
+    "initialPriority": "Low"
+  },
+  {
+    "event": "responseReceived",
+    "status": 206,
+    "mimeType": "video/mp4",
+    "encodedDataLength": 257
+  }
+]
+bytes antes del primer scroll: 71121
+NOTA mp4: OK: con Range activo, preload="metadata" solo descarga las cabeceras antes del primer scroll (71121 B de 7.181.520 B). Ojo: sin Range (p. ej. python -m http.server) Chrome se descarga el mp4 completo porque el moov est├í al final (no es faststart).
+
+=== LCP / RESOURCE TIMING ===
+{
+  "lcp": {
+    "startTime": 376,
+    "renderTime": 376,
+    "loadTime": 252.7,
+    "size": 381374,
+    "tag": "IMG",
+    "cls": "hero-image",
+    "url": "bleed-block.webp"
+  },
+  "lcpCount": 1,
+  "heroImg": {
+    "name": "bleed-block.webp",
+    "startTime": 23,
+    "responseEnd": 59.6,
+    "transferSize": 333022,
+    "initiatorType": "img"
+  },
+  "cultureVideo": {
+    "name": "sugr-culture.mp4",
+    "startTime": 263.4,
+    "responseEnd": 281.9,
+    "transferSize": 300,
+    "initiatorType": "video"
+  },
+  "firstContentfulPaint": 376
+}
+
+=== ESTADOS ===
+{
+  "initialDesktop": {
+    "exists": true,
+    "paused": true,
+    "muted": true,
+    "loop": true,
+    "loopAttr": true,
+    "currentTime": 0,
+    "duration": 36.93,
+    "readyState": 4,
+    "preload": "metadata",
+    "src": "assets/video/sugr-culture.mp4",
+    "currentSrc": "sugr-culture.mp4",
+    "videoWidth": 1920,
+    "videoHeight": 1080,
+    "btnText": "SOUND ON",
+    "btnPressed": "false",
+    "btnActive": false,
+    "sectionBox": {
+      "x": 0,
+      "y": 1030,
+      "w": 1585,
+      "h": 700
+    },
+    "wrapHeight": 700,
+    "labelInset": {
+      "top": 24,
+      "left": 24
+    },
+    "btnInset": {
+      "right": 24,
+      "bottom": 24
+    },
+    "overflowX": 0,
+    "innerWidth": 1600,
+    "clientWidth": 1585
+  },
+  "inViewDesktop": {
+    "exists": true,
+    "paused": false,
+    "muted": true,
+    "loop": true,
+    "loopAttr": true,
+    "currentTime": 1.42,
+    "duration": 36.93,
+    "readyState": 4,
+    "preload": "metadata",
+    "src": "assets/video/sugr-culture.mp4",
+    "currentSrc": "sugr-culture.mp4",
+    "videoWidth": 1920,
+    "videoHeight": 1080,
+    "btnText": "SOUND ON",
+    "btnPressed": "false",
+    "btnActive": false,
+    "sectionBox": {
+      "x": 0,
+      "y": 150,
+      "w": 1585,
+      "h": 700
+    },
+    "wrapHeight": 700,
+    "labelInset": {
+      "top": 24,
+      "left": 24
+    },
+    "btnInset": {
+      "right": 24,
+      "bottom": 24
+    },
+    "overflowX": 0,
+    "innerWidth": 1600,
+    "clientWidth": 1585
+  },
+  "outOfViewDesktop": {
+    "exists": true,
+    "paused": true,
+    "muted": true,
+    "loop": true,
+    "loopAttr": true,
+    "currentTime": 2.04,
+    "duration": 36.93,
+    "readyState": 4,
+    "preload": "metadata",
+    "src": "assets/video/sugr-culture.mp4",
+    "currentSrc": "sugr-culture.mp4",
+    "videoWidth": 1920,
+    "videoHeight": 1080,
+    "btnText": "SOUND ON",
+    "btnPressed": "false",
+    "btnActive": false,
+    "sectionBox": {
+      "x": 0,
+      "y": 1030,
+      "w": 1585,
+      "h": 700
+    },
+    "wrapHeight": 700,
+    "labelInset": {
+      "top": 24,
+      "left": 24
+    },
+    "btnInset": {
+      "right": 24,
+      "bottom": 24
+    },
+    "overflowX": 0,
+    "innerWidth": 1600,
+    "clientWidth": 1585
+  },
+  "soundOn": {
+    "exists": true,
+    "paused": false,
+    "muted": false,
+    "loop": false,
+    "loopAttr": false,
+    "currentTime": 5.81,
+    "duration": 36.93,
+    "readyState": 4,
+    "preload": "metadata",
+    "src": "assets/video/sugr-culture.mp4",
+    "currentSrc": "sugr-culture.mp4",
+    "videoWidth": 1920,
+    "videoHeight": 1080,
+    "btnText": "SOUND OFF",
+    "btnPressed": "true",
+    "btnActive": true,
+    "sectionBox": {
+      "x": 0,
+      "y": 150,
+      "w": 1585,
+      "h": 700
+    },
+    "wrapHeight": 700,
+    "labelInset": {
+      "top": 24,
+      "left": 24
+    },
+    "btnInset": {
+      "right": 24,
+      "bottom": 24
+    },
+    "overflowX": 0,
+    "innerWidth": 1600,
+    "clientWidth": 1585
+  },
+  "soundOnAway": {
+    "exists": true,
+    "paused": true,
+    "muted": false,
+    "loop": false,
+    "loopAttr": false,
+    "currentTime": 5.83,
+    "duration": 36.93,
+    "readyState": 4,
+    "preload": "metadata",
+    "src": "assets/video/sugr-culture.mp4",
+    "currentSrc": "sugr-culture.mp4",
+    "videoWidth": 1920,
+    "videoHeight": 1080,
+    "btnText": "SOUND OFF",
+    "btnPressed": "true",
+    "btnActive": true,
+    "sectionBox": {
+      "x": 0,
+      "y": 1030,
+      "w": 1585,
+      "h": 700
+    },
+    "wrapHeight": 700,
+    "labelInset": {
+      "top": 24,
+      "left": 24
+    },
+    "btnInset": {
+      "right": 24,
+      "bottom": 24
+    },
+    "overflowX": 0,
+    "innerWidth": 1600,
+    "clientWidth": 1585
+  },
+  "afterEnded": {
+    "exists": true,
+    "paused": false,
+    "muted": true,
+    "loop": true,
+    "loopAttr": true,
+    "currentTime": 2.85,
+    "duration": 36.93,
+    "readyState": 4,
+    "preload": "metadata",
+    "src": "assets/video/sugr-culture.mp4",
+    "currentSrc": "sugr-culture.mp4",
+    "videoWidth": 1920,
+    "videoHeight": 1080,
+    "btnText": "SOUND ON",
+    "btnPressed": "false",
+    "btnActive": false,
+    "sectionBox": {
+      "x": 0,
+      "y": 150,
+      "w": 1585,
+      "h": 700
+    },
+    "wrapHeight": 700,
+    "labelInset": {
+      "top": 24,
+      "left": 24
+    },
+    "btnInset": {
+      "right": 24,
+      "bottom": 24
+    },
+    "overflowX": 0,
+    "innerWidth": 1600,
+    "clientWidth": 1585
+  },
+  "onAgain": {
+    "exists": true,
+    "paused": false,
+    "muted": false,
+    "loop": false,
+    "loopAttr": false,
+    "currentTime": 4.35,
+    "duration": 36.93,
+    "readyState": 4,
+    "preload": "metadata",
+    "src": "assets/video/sugr-culture.mp4",
+    "currentSrc": "sugr-culture.mp4",
+    "videoWidth": 1920,
+    "videoHeight": 1080,
+    "btnText": "SOUND OFF",
+    "btnPressed": "true",
+    "btnActive": true,
+    "sectionBox": {
+      "x": 0,
+      "y": 150,
+      "w": 1585,
+      "h": 700
+    },
+    "wrapHeight": 700,
+    "labelInset": {
+      "top": 24,
+      "left": 24
+    },
+    "btnInset": {
+      "right": 24,
+      "bottom": 24
+    },
+    "overflowX": 0,
+    "innerWidth": 1600,
+    "clientWidth": 1585
+  },
+  "offAgain": {
+    "exists": true,
+    "paused": false,
+    "muted": true,
+    "loop": true,
+    "loopAttr": true,
+    "currentTime": 5.24,
+    "duration": 36.93,
+    "readyState": 4,
+    "preload": "metadata",
+    "src": "assets/video/sugr-culture.mp4",
+    "currentSrc": "sugr-culture.mp4",
+    "videoWidth": 1920,
+    "videoHeight": 1080,
+    "btnText": "SOUND ON",
+    "btnPressed": "false",
+    "btnActive": false,
+    "sectionBox": {
+      "x": 0,
+      "y": 150,
+      "w": 1585,
+      "h": 700
+    },
+    "wrapHeight": 700,
+    "labelInset": {
+      "top": 24,
+      "left": 24
+    },
+    "btnInset": {
+      "right": 24,
+      "bottom": 24
+    },
+    "overflowX": 0,
+    "innerWidth": 1600,
+    "clientWidth": 1585
+  },
+  "reduced": {
+    "mediaMatches": true,
+    "state": {
+      "exists": true,
+      "paused": true,
+      "muted": true,
+      "loop": true,
+      "loopAttr": true,
+      "currentTime": 0,
+      "duration": 36.93,
+      "readyState": 4,
+      "preload": "metadata",
+      "src": "assets/video/sugr-culture.mp4",
+      "currentSrc": "sugr-culture.mp4",
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "btnText": "SOUND ON",
+      "btnPressed": "false",
+      "btnActive": false,
+      "sectionBox": {
+        "x": 0,
+        "y": 150,
+        "w": 1585,
+        "h": 700
+      },
+      "wrapHeight": 700,
+      "labelInset": {
+        "top": 24,
+        "left": 24
+      },
+      "btnInset": {
+        "right": 24,
+        "bottom": 24
+      },
+      "overflowX": 0,
+      "innerWidth": 1600,
+      "clientWidth": 1585
+    },
+    "afterClick": {
+      "exists": true,
+      "paused": false,
+      "muted": false,
+      "loop": false,
+      "loopAttr": false,
+      "currentTime": 0.91,
+      "duration": 36.93,
+      "readyState": 4,
+      "preload": "metadata",
+      "src": "assets/video/sugr-culture.mp4",
+      "currentSrc": "sugr-culture.mp4",
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "btnText": "SOUND OFF",
+      "btnPressed": "true",
+      "btnActive": true,
+      "sectionBox": {
+        "x": 0,
+        "y": 150,
+        "w": 1585,
+        "h": 700
+      },
+      "wrapHeight": 700,
+      "labelInset": {
+        "top": 24,
+        "left": 24
+      },
+      "btnInset": {
+        "right": 24,
+        "bottom": 24
+      },
+      "overflowX": 0,
+      "innerWidth": 1600,
+      "clientWidth": 1585
+    }
+  },
+  "mobile": {
+    "state": {
+      "exists": true,
+      "paused": false,
+      "muted": true,
+      "loop": true,
+      "loopAttr": true,
+      "currentTime": 1.43,
+      "duration": 36.93,
+      "readyState": 4,
+      "preload": "metadata",
+      "src": "assets/video/sugr-culture.mp4",
+      "currentSrc": "sugr-culture.mp4",
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "btnText": "SOUND ON",
+      "btnPressed": "false",
+      "btnActive": false,
+      "sectionBox": {
+        "x": 0,
+        "y": 214.2,
+        "w": 390,
+        "h": 422
+      },
+      "wrapHeight": 422,
+      "labelInset": {
+        "top": 16,
+        "left": 16
+      },
+      "btnInset": {
+        "right": 16,
+        "bottom": 16
+      },
+      "overflowX": 1,
+      "innerWidth": 391,
+      "clientWidth": 390
+    },
+    "afterClick": {
+      "exists": true,
+      "paused": false,
+      "muted": false,
+      "loop": false,
+      "loopAttr": false,
+      "currentTime": 2.95,
+      "duration": 36.93,
+      "readyState": 4,
+      "preload": "metadata",
+      "src": "assets/video/sugr-culture.mp4",
+      "currentSrc": "sugr-culture.mp4",
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "btnText": "SOUND OFF",
+      "btnPressed": "true",
+      "btnActive": true,
+      "sectionBox": {
+        "x": 0,
+        "y": 214.2,
+        "w": 390,
+        "h": 422
+      },
+      "wrapHeight": 422,
+      "labelInset": {
+        "top": 16,
+        "left": 16
+      },
+      "btnInset": {
+        "right": 16,
+        "bottom": 16
+      },
+      "overflowX": 1,
+      "innerWidth": 391,
+      "clientWidth": 390
+    }
+  }
+}
+
+=== CHECKS ===
+PASS  1600: culture es el hermano inmediato del hero  -> true
+PASS  1600: culture queda entre el hero y el drop 047  -> {"heroBottom":1030,"culture":{"top":1030,"bottom":1730,"left":0,"width":1585},"dropsTop":2530}
+PASS  1600: secci├│n a sangre (left 0, ancho = viewport)  -> {"left":0,"width":1585,"innerWidth":1600}
+PASS  1600: sin scroll horizontal  -> {"docScrollWidth":1585,"bodyScrollWidth":1585,"clientWidth":1585}
+PASS  v├¡deo con preload="metadata" y sin autoplay inicial  -> {"preload":"metadata","paused":true}
+PASS  mp4 con metadatos reales (~36s, dimensiones > 0)  -> {"duration":36.93,"size":"1920x1080","readyState":4}
+PASS  el LCP sigue siendo la imagen del hero y el v├¡deo no compite con ella (Media/Low, petici├│n posterior)  -> {"lcp":{"startTime":376,"renderTime":376,"loadTime":252.7,"size":381374,"tag":"IMG","cls":"hero-image","url":"bleed-block.webp"},"heroImage":{"name":"bleed-block.webp","startTime":23,"responseEnd":59.6,"transferSize":333022,"initiatorType":"img"},"videoRequest":{"name":"sugr-culture.mp4","startTime":263.4,"responseEnd":281.9,"transferSize":300,"initiatorType":"video"},"videoPriority":"Low","videoType":"Media","fcp":376}
+PASS  observer: al entrar en viewport el v├¡deo se reproduce muteado en loop  -> {"paused":false,"muted":true,"loop":true,"currentTime":1.42}
+PASS  bot├│n arranca en "SOUND ON" con aria-pressed="false"  -> {"btnText":"SOUND ON","btnPressed":"false","btnActive":false}
+PASS  observer: al salir de pantalla el v├¡deo se pausa  -> {"paused":true,"currentTime":2.04}
+PASS  nav de escritorio incluye CULTURE ÔåÆ #culture y el bottom nav m├│vil no  -> {"text":"CULTURE","href":"#culture","inMobileNav":false,"targetExists":true}
+PASS  el enlace CULTURE lleva a #culture  -> {"cultureTopInViewport":0,"scrollY":1030,"hash":"#culture"}
+PASS  click SOUND ON: desmutea, rompe el loop y el bot├│n pasa a SOUND OFF/.active  -> {"muted":false,"loop":false,"loopAttr":false,"paused":false,"btnText":"SOUND OFF","btnPressed":"true","btnActive":true}
+PASS  observer pausa tambi├®n con el sonido activado al salir de pantalla (ahorro de datos)  -> {"paused":true,"muted":false,"loop":false,"btnText":"SOUND OFF"}
+PASS  al terminar ('ended'): vuelve a mute+loop desde 0 y el bot├│n se resetea  -> {"muted":true,"loop":true,"paused":false,"currentTime":2.85,"btnText":"SOUND ON","btnPressed":"false","btnActive":false}
+PASS  click SOUND OFF: vuelve a mute+loop y el bot├│n a SOUND ON  -> {"on":{"muted":false,"loop":false,"btn":"SOUND OFF"},"off":{"muted":true,"loop":true,"btn":"SOUND ON","pressed":"false"}}
+PASS  prefers-reduced-motion: sin autoplay al entrar en viewport  -> {"mediaMatches":true,"paused":true,"currentTime":0,"muted":true,"loop":true}
+PASS  prefers-reduced-motion: el bot├│n de sonido s├¡ lo reproduce  -> {"paused":false,"muted":false,"btnText":"SOUND OFF"}
+PASS  390: culture entre el hero y el drop 047, a sangre y sin scroll horizontal  -> {"immediatelyAfterHero":true,"betweenHeroAndDrops":true,"culture":{"top":884.2,"bottom":1306.2,"left":0,"width":390},"dropsTop":1812.6,"heroBottom":884.2,"docScrollWidth":391,"clientWidth":390}
+PASS  390: alto del wrap = 50vh y etiqueta/bot├│n a 16px del borde  -> {"wrapHeight":422,"labelInset":{"top":16,"left":16},"btnInset":{"right":16,"bottom":16}}
+PASS  390: observer reproduce muteado y el bot├│n responde al toque  -> {"idle":{"paused":false,"muted":true},"afterClick":{"paused":false,"muted":false,"btn":"SOUND OFF"}}
+
+=== RESUMEN: 21/21 OK, 0 fallos ===
+Capturas: C:\Users\Kalamar\Documents\1.Workspace\MyProjects\09_Sugr\.tmp\validation\culture-1600.png | C:\Users\Kalamar\Documents\1.Workspace\MyProjects\09_Sugr\.tmp\validation\culture-390.png
+Informe: C:\Users\Kalamar\Documents\1.Workspace\MyProjects\09_Sugr\.tmp\validation\culture-report.json

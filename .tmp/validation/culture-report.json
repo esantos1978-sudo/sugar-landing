@@ -1,0 +1,888 @@
+{
+  "generatedAt": "2026-12-28T14:14:37.877Z",
+  "url": "http://127.0.0.1:8124/index.html",
+  "screenshots": {
+    "desktop1600": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\culture-1600.png",
+    "mobile390": "C:\\Users\\Kalamar\\Documents\\1.Workspace\\MyProjects\\09_Sugr\\.tmp\\validation\\culture-390.png"
+  },
+  "mp4": {
+    "requestsOnLoad": [
+      {
+        "event": "requestWillBeSent",
+        "type": "Media",
+        "initialPriority": "Low"
+      },
+      {
+        "event": "responseReceived",
+        "status": 206,
+        "mimeType": "video/mp4",
+        "encodedDataLength": 253
+      },
+      {
+        "event": "requestWillBeSent",
+        "type": "Media",
+        "initialPriority": "Low"
+      },
+      {
+        "event": "responseReceived",
+        "status": 206,
+        "mimeType": "video/mp4",
+        "encodedDataLength": 257
+      },
+      {
+        "event": "loadingFinished",
+        "encodedDataLength": 71121
+      },
+      {
+        "event": "requestWillBeSent",
+        "type": "Media",
+        "initialPriority": "Low"
+      },
+      {
+        "event": "responseReceived",
+        "status": 206,
+        "mimeType": "video/mp4",
+        "encodedDataLength": 257
+      }
+    ],
+    "bytesBeforeScroll": 71121,
+    "resourceTiming": {
+      "name": "sugr-culture.mp4",
+      "startTime": 263.4,
+      "responseEnd": 281.9,
+      "transferSize": 300,
+      "initiatorType": "video"
+    },
+    "note": "OK: con Range activo, preload=\"metadata\" solo descarga las cabeceras antes del primer scroll (71121 B de 7.181.520 B). Ojo: sin Range (p. ej. python -m http.server) Chrome se descarga el mp4 completo porque el moov está al final (no es faststart)."
+  },
+  "lcpDesktop": {
+    "lcp": {
+      "startTime": 376,
+      "renderTime": 376,
+      "loadTime": 252.7,
+      "size": 381374,
+      "tag": "IMG",
+      "cls": "hero-image",
+      "url": "bleed-block.webp"
+    },
+    "lcpCount": 1,
+    "heroImg": {
+      "name": "bleed-block.webp",
+      "startTime": 23,
+      "responseEnd": 59.6,
+      "transferSize": 333022,
+      "initiatorType": "img"
+    },
+    "cultureVideo": {
+      "name": "sugr-culture.mp4",
+      "startTime": 263.4,
+      "responseEnd": 281.9,
+      "transferSize": 300,
+      "initiatorType": "video"
+    },
+    "firstContentfulPaint": 376
+  },
+  "layout": {
+    "desktop": {
+      "hero": {
+        "top": 130,
+        "bottom": 1030,
+        "left": 0,
+        "width": 1585
+      },
+      "culture": {
+        "top": 1030,
+        "bottom": 1730,
+        "left": 0,
+        "width": 1585
+      },
+      "bleed": {
+        "top": 1730,
+        "bottom": 2530,
+        "left": 0,
+        "width": 1585
+      },
+      "drops": {
+        "top": 2530,
+        "bottom": 3287.5,
+        "left": 0,
+        "width": 1585
+      },
+      "immediatelyAfterHero": true,
+      "betweenHeroAndDrops": true,
+      "fullBleed": true,
+      "docScrollWidth": 1585,
+      "bodyScrollWidth": 1585,
+      "innerWidth": 1600,
+      "clientWidth": 1585
+    },
+    "mobile": {
+      "hero": {
+        "top": 166.8,
+        "bottom": 884.2,
+        "left": 0,
+        "width": 390
+      },
+      "culture": {
+        "top": 884.2,
+        "bottom": 1306.2,
+        "left": 0,
+        "width": 390
+      },
+      "bleed": {
+        "top": 1306.2,
+        "bottom": 1812.6,
+        "left": 0,
+        "width": 390
+      },
+      "drops": {
+        "top": 1812.6,
+        "bottom": 2539.6,
+        "left": 0,
+        "width": 390
+      },
+      "immediatelyAfterHero": true,
+      "betweenHeroAndDrops": true,
+      "fullBleed": true,
+      "docScrollWidth": 391,
+      "bodyScrollWidth": 391,
+      "innerWidth": 391,
+      "clientWidth": 390
+    }
+  },
+  "states": {
+    "initialDesktop": {
+      "exists": true,
+      "paused": true,
+      "muted": true,
+      "loop": true,
+      "loopAttr": true,
+      "currentTime": 0,
+      "duration": 36.93,
+      "readyState": 4,
+      "preload": "metadata",
+      "src": "assets/video/sugr-culture.mp4",
+      "currentSrc": "sugr-culture.mp4",
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "btnText": "SOUND ON",
+      "btnPressed": "false",
+      "btnActive": false,
+      "sectionBox": {
+        "x": 0,
+        "y": 1030,
+        "w": 1585,
+        "h": 700
+      },
+      "wrapHeight": 700,
+      "labelInset": {
+        "top": 24,
+        "left": 24
+      },
+      "btnInset": {
+        "right": 24,
+        "bottom": 24
+      },
+      "overflowX": 0,
+      "innerWidth": 1600,
+      "clientWidth": 1585
+    },
+    "inViewDesktop": {
+      "exists": true,
+      "paused": false,
+      "muted": true,
+      "loop": true,
+      "loopAttr": true,
+      "currentTime": 1.42,
+      "duration": 36.93,
+      "readyState": 4,
+      "preload": "metadata",
+      "src": "assets/video/sugr-culture.mp4",
+      "currentSrc": "sugr-culture.mp4",
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "btnText": "SOUND ON",
+      "btnPressed": "false",
+      "btnActive": false,
+      "sectionBox": {
+        "x": 0,
+        "y": 150,
+        "w": 1585,
+        "h": 700
+      },
+      "wrapHeight": 700,
+      "labelInset": {
+        "top": 24,
+        "left": 24
+      },
+      "btnInset": {
+        "right": 24,
+        "bottom": 24
+      },
+      "overflowX": 0,
+      "innerWidth": 1600,
+      "clientWidth": 1585
+    },
+    "outOfViewDesktop": {
+      "exists": true,
+      "paused": true,
+      "muted": true,
+      "loop": true,
+      "loopAttr": true,
+      "currentTime": 2.04,
+      "duration": 36.93,
+      "readyState": 4,
+      "preload": "metadata",
+      "src": "assets/video/sugr-culture.mp4",
+      "currentSrc": "sugr-culture.mp4",
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "btnText": "SOUND ON",
+      "btnPressed": "false",
+      "btnActive": false,
+      "sectionBox": {
+        "x": 0,
+        "y": 1030,
+        "w": 1585,
+        "h": 700
+      },
+      "wrapHeight": 700,
+      "labelInset": {
+        "top": 24,
+        "left": 24
+      },
+      "btnInset": {
+        "right": 24,
+        "bottom": 24
+      },
+      "overflowX": 0,
+      "innerWidth": 1600,
+      "clientWidth": 1585
+    },
+    "soundOn": {
+      "exists": true,
+      "paused": false,
+      "muted": false,
+      "loop": false,
+      "loopAttr": false,
+      "currentTime": 5.81,
+      "duration": 36.93,
+      "readyState": 4,
+      "preload": "metadata",
+      "src": "assets/video/sugr-culture.mp4",
+      "currentSrc": "sugr-culture.mp4",
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "btnText": "SOUND OFF",
+      "btnPressed": "true",
+      "btnActive": true,
+      "sectionBox": {
+        "x": 0,
+        "y": 150,
+        "w": 1585,
+        "h": 700
+      },
+      "wrapHeight": 700,
+      "labelInset": {
+        "top": 24,
+        "left": 24
+      },
+      "btnInset": {
+        "right": 24,
+        "bottom": 24
+      },
+      "overflowX": 0,
+      "innerWidth": 1600,
+      "clientWidth": 1585
+    },
+    "soundOnAway": {
+      "exists": true,
+      "paused": true,
+      "muted": false,
+      "loop": false,
+      "loopAttr": false,
+      "currentTime": 5.83,
+      "duration": 36.93,
+      "readyState": 4,
+      "preload": "metadata",
+      "src": "assets/video/sugr-culture.mp4",
+      "currentSrc": "sugr-culture.mp4",
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "btnText": "SOUND OFF",
+      "btnPressed": "true",
+      "btnActive": true,
+      "sectionBox": {
+        "x": 0,
+        "y": 1030,
+        "w": 1585,
+        "h": 700
+      },
+      "wrapHeight": 700,
+      "labelInset": {
+        "top": 24,
+        "left": 24
+      },
+      "btnInset": {
+        "right": 24,
+        "bottom": 24
+      },
+      "overflowX": 0,
+      "innerWidth": 1600,
+      "clientWidth": 1585
+    },
+    "afterEnded": {
+      "exists": true,
+      "paused": false,
+      "muted": true,
+      "loop": true,
+      "loopAttr": true,
+      "currentTime": 2.85,
+      "duration": 36.93,
+      "readyState": 4,
+      "preload": "metadata",
+      "src": "assets/video/sugr-culture.mp4",
+      "currentSrc": "sugr-culture.mp4",
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "btnText": "SOUND ON",
+      "btnPressed": "false",
+      "btnActive": false,
+      "sectionBox": {
+        "x": 0,
+        "y": 150,
+        "w": 1585,
+        "h": 700
+      },
+      "wrapHeight": 700,
+      "labelInset": {
+        "top": 24,
+        "left": 24
+      },
+      "btnInset": {
+        "right": 24,
+        "bottom": 24
+      },
+      "overflowX": 0,
+      "innerWidth": 1600,
+      "clientWidth": 1585
+    },
+    "onAgain": {
+      "exists": true,
+      "paused": false,
+      "muted": false,
+      "loop": false,
+      "loopAttr": false,
+      "currentTime": 4.35,
+      "duration": 36.93,
+      "readyState": 4,
+      "preload": "metadata",
+      "src": "assets/video/sugr-culture.mp4",
+      "currentSrc": "sugr-culture.mp4",
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "btnText": "SOUND OFF",
+      "btnPressed": "true",
+      "btnActive": true,
+      "sectionBox": {
+        "x": 0,
+        "y": 150,
+        "w": 1585,
+        "h": 700
+      },
+      "wrapHeight": 700,
+      "labelInset": {
+        "top": 24,
+        "left": 24
+      },
+      "btnInset": {
+        "right": 24,
+        "bottom": 24
+      },
+      "overflowX": 0,
+      "innerWidth": 1600,
+      "clientWidth": 1585
+    },
+    "offAgain": {
+      "exists": true,
+      "paused": false,
+      "muted": true,
+      "loop": true,
+      "loopAttr": true,
+      "currentTime": 5.24,
+      "duration": 36.93,
+      "readyState": 4,
+      "preload": "metadata",
+      "src": "assets/video/sugr-culture.mp4",
+      "currentSrc": "sugr-culture.mp4",
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "btnText": "SOUND ON",
+      "btnPressed": "false",
+      "btnActive": false,
+      "sectionBox": {
+        "x": 0,
+        "y": 150,
+        "w": 1585,
+        "h": 700
+      },
+      "wrapHeight": 700,
+      "labelInset": {
+        "top": 24,
+        "left": 24
+      },
+      "btnInset": {
+        "right": 24,
+        "bottom": 24
+      },
+      "overflowX": 0,
+      "innerWidth": 1600,
+      "clientWidth": 1585
+    },
+    "reduced": {
+      "mediaMatches": true,
+      "state": {
+        "exists": true,
+        "paused": true,
+        "muted": true,
+        "loop": true,
+        "loopAttr": true,
+        "currentTime": 0,
+        "duration": 36.93,
+        "readyState": 4,
+        "preload": "metadata",
+        "src": "assets/video/sugr-culture.mp4",
+        "currentSrc": "sugr-culture.mp4",
+        "videoWidth": 1920,
+        "videoHeight": 1080,
+        "btnText": "SOUND ON",
+        "btnPressed": "false",
+        "btnActive": false,
+        "sectionBox": {
+          "x": 0,
+          "y": 150,
+          "w": 1585,
+          "h": 700
+        },
+        "wrapHeight": 700,
+        "labelInset": {
+          "top": 24,
+          "left": 24
+        },
+        "btnInset": {
+          "right": 24,
+          "bottom": 24
+        },
+        "overflowX": 0,
+        "innerWidth": 1600,
+        "clientWidth": 1585
+      },
+      "afterClick": {
+        "exists": true,
+        "paused": false,
+        "muted": false,
+        "loop": false,
+        "loopAttr": false,
+        "currentTime": 0.91,
+        "duration": 36.93,
+        "readyState": 4,
+        "preload": "metadata",
+        "src": "assets/video/sugr-culture.mp4",
+        "currentSrc": "sugr-culture.mp4",
+        "videoWidth": 1920,
+        "videoHeight": 1080,
+        "btnText": "SOUND OFF",
+        "btnPressed": "true",
+        "btnActive": true,
+        "sectionBox": {
+          "x": 0,
+          "y": 150,
+          "w": 1585,
+          "h": 700
+        },
+        "wrapHeight": 700,
+        "labelInset": {
+          "top": 24,
+          "left": 24
+        },
+        "btnInset": {
+          "right": 24,
+          "bottom": 24
+        },
+        "overflowX": 0,
+        "innerWidth": 1600,
+        "clientWidth": 1585
+      }
+    },
+    "mobile": {
+      "state": {
+        "exists": true,
+        "paused": false,
+        "muted": true,
+        "loop": true,
+        "loopAttr": true,
+        "currentTime": 1.43,
+        "duration": 36.93,
+        "readyState": 4,
+        "preload": "metadata",
+        "src": "assets/video/sugr-culture.mp4",
+        "currentSrc": "sugr-culture.mp4",
+        "videoWidth": 1920,
+        "videoHeight": 1080,
+        "btnText": "SOUND ON",
+        "btnPressed": "false",
+        "btnActive": false,
+        "sectionBox": {
+          "x": 0,
+          "y": 214.2,
+          "w": 390,
+          "h": 422
+        },
+        "wrapHeight": 422,
+        "labelInset": {
+          "top": 16,
+          "left": 16
+        },
+        "btnInset": {
+          "right": 16,
+          "bottom": 16
+        },
+        "overflowX": 1,
+        "innerWidth": 391,
+        "clientWidth": 390
+      },
+      "afterClick": {
+        "exists": true,
+        "paused": false,
+        "muted": false,
+        "loop": false,
+        "loopAttr": false,
+        "currentTime": 2.95,
+        "duration": 36.93,
+        "readyState": 4,
+        "preload": "metadata",
+        "src": "assets/video/sugr-culture.mp4",
+        "currentSrc": "sugr-culture.mp4",
+        "videoWidth": 1920,
+        "videoHeight": 1080,
+        "btnText": "SOUND OFF",
+        "btnPressed": "true",
+        "btnActive": true,
+        "sectionBox": {
+          "x": 0,
+          "y": 214.2,
+          "w": 390,
+          "h": 422
+        },
+        "wrapHeight": 422,
+        "labelInset": {
+          "top": 16,
+          "left": 16
+        },
+        "btnInset": {
+          "right": 16,
+          "bottom": 16
+        },
+        "overflowX": 1,
+        "innerWidth": 391,
+        "clientWidth": 390
+      }
+    }
+  },
+  "navLink": {
+    "text": "CULTURE",
+    "href": "#culture",
+    "inMobileNav": false,
+    "targetExists": true
+  },
+  "afterNavClick": {
+    "cultureTopInViewport": 0,
+    "scrollY": 1030,
+    "hash": "#culture"
+  },
+  "http": {
+    "non200": [
+      {
+        "url": "http://127.0.0.1:8124/assets/video/sugr-culture.mp4",
+        "status": 206
+      },
+      {
+        "url": "http://127.0.0.1:8124/assets/video/sugr-culture.mp4",
+        "status": 206
+      },
+      {
+        "url": "http://127.0.0.1:8124/assets/video/sugr-culture.mp4",
+        "status": 206
+      },
+      {
+        "url": "http://127.0.0.1:8124/assets/video/sugr-culture.mp4",
+        "status": 206
+      },
+      {
+        "url": "http://127.0.0.1:8124/favicon.ico",
+        "status": 404
+      }
+    ],
+    "runtimeExceptions": []
+  },
+  "summary": {
+    "total": 21,
+    "passed": 21,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "1600: culture es el hermano inmediato del hero",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "name": "1600: culture queda entre el hero y el drop 047",
+      "ok": true,
+      "detail": {
+        "heroBottom": 1030,
+        "culture": {
+          "top": 1030,
+          "bottom": 1730,
+          "left": 0,
+          "width": 1585
+        },
+        "dropsTop": 2530
+      }
+    },
+    {
+      "name": "1600: sección a sangre (left 0, ancho = viewport)",
+      "ok": true,
+      "detail": {
+        "left": 0,
+        "width": 1585,
+        "innerWidth": 1600
+      }
+    },
+    {
+      "name": "1600: sin scroll horizontal",
+      "ok": true,
+      "detail": {
+        "docScrollWidth": 1585,
+        "bodyScrollWidth": 1585,
+        "clientWidth": 1585
+      }
+    },
+    {
+      "name": "vídeo con preload=\"metadata\" y sin autoplay inicial",
+      "ok": true,
+      "detail": {
+        "preload": "metadata",
+        "paused": true
+      }
+    },
+    {
+      "name": "mp4 con metadatos reales (~36s, dimensiones > 0)",
+      "ok": true,
+      "detail": {
+        "duration": 36.93,
+        "size": "1920x1080",
+        "readyState": 4
+      }
+    },
+    {
+      "name": "el LCP sigue siendo la imagen del hero y el vídeo no compite con ella (Media/Low, petición posterior)",
+      "ok": true,
+      "detail": {
+        "lcp": {
+          "startTime": 376,
+          "renderTime": 376,
+          "loadTime": 252.7,
+          "size": 381374,
+          "tag": "IMG",
+          "cls": "hero-image",
+          "url": "bleed-block.webp"
+        },
+        "heroImage": {
+          "name": "bleed-block.webp",
+          "startTime": 23,
+          "responseEnd": 59.6,
+          "transferSize": 333022,
+          "initiatorType": "img"
+        },
+        "videoRequest": {
+          "name": "sugr-culture.mp4",
+          "startTime": 263.4,
+          "responseEnd": 281.9,
+          "transferSize": 300,
+          "initiatorType": "video"
+        },
+        "videoPriority": "Low",
+        "videoType": "Media",
+        "fcp": 376
+      }
+    },
+    {
+      "name": "observer: al entrar en viewport el vídeo se reproduce muteado en loop",
+      "ok": true,
+      "detail": {
+        "paused": false,
+        "muted": true,
+        "loop": true,
+        "currentTime": 1.42
+      }
+    },
+    {
+      "name": "botón arranca en \"SOUND ON\" con aria-pressed=\"false\"",
+      "ok": true,
+      "detail": {
+        "btnText": "SOUND ON",
+        "btnPressed": "false",
+        "btnActive": false
+      }
+    },
+    {
+      "name": "observer: al salir de pantalla el vídeo se pausa",
+      "ok": true,
+      "detail": {
+        "paused": true,
+        "currentTime": 2.04
+      }
+    },
+    {
+      "name": "nav de escritorio incluye CULTURE → #culture y el bottom nav móvil no",
+      "ok": true,
+      "detail": {
+        "text": "CULTURE",
+        "href": "#culture",
+        "inMobileNav": false,
+        "targetExists": true
+      }
+    },
+    {
+      "name": "el enlace CULTURE lleva a #culture",
+      "ok": true,
+      "detail": {
+        "cultureTopInViewport": 0,
+        "scrollY": 1030,
+        "hash": "#culture"
+      }
+    },
+    {
+      "name": "click SOUND ON: desmutea, rompe el loop y el botón pasa a SOUND OFF/.active",
+      "ok": true,
+      "detail": {
+        "muted": false,
+        "loop": false,
+        "loopAttr": false,
+        "paused": false,
+        "btnText": "SOUND OFF",
+        "btnPressed": "true",
+        "btnActive": true
+      }
+    },
+    {
+      "name": "observer pausa también con el sonido activado al salir de pantalla (ahorro de datos)",
+      "ok": true,
+      "detail": {
+        "paused": true,
+        "muted": false,
+        "loop": false,
+        "btnText": "SOUND OFF"
+      }
+    },
+    {
+      "name": "al terminar ('ended'): vuelve a mute+loop desde 0 y el botón se resetea",
+      "ok": true,
+      "detail": {
+        "muted": true,
+        "loop": true,
+        "paused": false,
+        "currentTime": 2.85,
+        "btnText": "SOUND ON",
+        "btnPressed": "false",
+        "btnActive": false
+      }
+    },
+    {
+      "name": "click SOUND OFF: vuelve a mute+loop y el botón a SOUND ON",
+      "ok": true,
+      "detail": {
+        "on": {
+          "muted": false,
+          "loop": false,
+          "btn": "SOUND OFF"
+        },
+        "off": {
+          "muted": true,
+          "loop": true,
+          "btn": "SOUND ON",
+          "pressed": "false"
+        }
+      }
+    },
+    {
+      "name": "prefers-reduced-motion: sin autoplay al entrar en viewport",
+      "ok": true,
+      "detail": {
+        "mediaMatches": true,
+        "paused": true,
+        "currentTime": 0,
+        "muted": true,
+        "loop": true
+      }
+    },
+    {
+      "name": "prefers-reduced-motion: el botón de sonido sí lo reproduce",
+      "ok": true,
+      "detail": {
+        "paused": false,
+        "muted": false,
+        "btnText": "SOUND OFF"
+      }
+    },
+    {
+      "name": "390: culture entre el hero y el drop 047, a sangre y sin scroll horizontal",
+      "ok": true,
+      "detail": {
+        "immediatelyAfterHero": true,
+        "betweenHeroAndDrops": true,
+        "culture": {
+          "top": 884.2,
+          "bottom": 1306.2,
+          "left": 0,
+          "width": 390
+        },
+        "dropsTop": 1812.6,
+        "heroBottom": 884.2,
+        "docScrollWidth": 391,
+        "clientWidth": 390
+      }
+    },
+    {
+      "name": "390: alto del wrap = 50vh y etiqueta/botón a 16px del borde",
+      "ok": true,
+      "detail": {
+        "wrapHeight": 422,
+        "labelInset": {
+          "top": 16,
+          "left": 16
+        },
+        "btnInset": {
+          "right": 16,
+          "bottom": 16
+        }
+      }
+    },
+    {
+      "name": "390: observer reproduce muteado y el botón responde al toque",
+      "ok": true,
+      "detail": {
+        "idle": {
+          "paused": false,
+          "muted": true
+        },
+        "afterClick": {
+          "paused": false,
+          "muted": false,
+          "btn": "SOUND OFF"
+        }
+      }
+    }
+  ]
+}

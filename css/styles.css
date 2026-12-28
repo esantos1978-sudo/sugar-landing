@@ -191,6 +191,30 @@ img { display: block; max-width: 100%; }
 .hero-meta-info { max-width: 300px; }
 .hero-meta-scroll { white-space: nowrap; color: var(--accent-hover); }
 
+/* ---------- SUGR CULTURE: vídeo a sangre entre el hero y el drop 047 ---------- */
+.culture-section { width: 100%; background: #0a0a0a; }
+.culture-video-wrap { position: relative; width: 100%; height: 70vh; overflow: hidden; }
+.culture-video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.culture-label {
+    position: absolute; top: 24px; left: 24px;
+    font-family: 'Space Mono', monospace; font-size: 10px; font-weight: 700;
+    letter-spacing: 0.2em; color: #ffffff; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+.sound-toggle {
+    position: absolute; bottom: 24px; right: 24px;
+    font-family: 'Space Mono', monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.15em;
+    color: #ffffff; background: rgba(0, 0, 0, 0.35); border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 3px; padding: 8px 12px; cursor: pointer;
+    backdrop-filter: blur(4px); transition: all 0.2s ease;
+}
+.sound-toggle:hover { border-color: #ffffff; background: rgba(0, 0, 0, 0.55); }
+.sound-toggle.active { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 768px) {
+    .culture-video-wrap { height: 50vh; }
+    .culture-label { top: 16px; left: 16px; }
+    .sound-toggle { bottom: 16px; right: 16px; }
+}
+
 /* ---------- Etiqueta tejida: QUALITY LIKE QUALITY ---------- */
 /* Etiqueta física simulada: fondo negro, texto mono, costura punteada fucsia
    y una rotación mínima para que no parezca un badge de interfaz.
@@ -234,6 +258,17 @@ img { display: block; max-width: 100%; }
     text-transform: uppercase;
 }
 .grid-header span:last-child { color: var(--accent-hover); }
+/* Contador del catálogo 047 (05 ITEMS): pie del section-header centrado */
+.grid-counter {
+    display: block;
+    margin-top: 1rem;
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent-hover);
+}
 
 /* ---------- 047 Collection: Friends & Family gate ---------- */
 .lock-panel {
@@ -362,6 +397,14 @@ img { display: block; max-width: 100%; }
     grid-column: span 4;
     grid-row: auto;
 }
+/* Catálogo 047 (5 modelos): fila de 3 + fila de 2 centrada en la retícula de 12.
+   4ª card arranca en la columna 3 y 5ª en la 7 -> mismas 4 columnas de ancho,
+   con 2 columnas libres a cada lado (sin hueco a la derecha). */
+.grid-section .product-item:nth-child(1),
+.grid-section .product-item:nth-child(2),
+.grid-section .product-item:nth-child(3) { grid-column: span 4; }
+.grid-section .product-item:nth-child(4) { grid-column: 3 / span 4; }
+.grid-section .product-item:nth-child(5) { grid-column: 7 / span 4; }
 
 .product-img-wrap {
     position: relative;
@@ -393,6 +436,28 @@ img { display: block; max-width: 100%; }
 }
 .product-item:hover .img-back {
     opacity: 1;
+}
+/* Loop en vídeo (FLAMENCO y CARPAS): mismo patrón anti-hueco que el swap.
+   El vídeo vive encima del frontal y se funde a opacity 1 al hover; la img
+   frontal nunca pierde opacidad, así que el plato no asoma en el crossfade. */
+.product-loop {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    z-index: 2;
+    transition: opacity 0.6s ease;
+}
+.product-item:hover .product-loop {
+    opacity: 1;
+}
+/* Igualar el encuadre en reposo de las dos fotos pequeñas (FLAMENCO y CARPAS):
+   el scale recorta un 6% y hace que ocupen más plato, como el resto. */
+.product-item[data-model="FLAMENCO"] .img-front,
+.product-item[data-model="CARPAS"] .img-front {
+    transform: scale(1.06);
 }
 
 /* Bottom Marquee */
@@ -697,6 +762,15 @@ footer .logo-svg { color: var(--inverse-text); }
     font-weight: 600;
     color: #000000; /* Negro, no fucsia */
     white-space: nowrap;
+}
+/* Línea de colorway del catálogo 047, entre el nombre y el selector de tallas */
+.product-colorway {
+    margin: 0;
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #888888;
 }
 .product-badge {
     position: absolute;
@@ -1077,6 +1151,14 @@ footer .logo-svg { color: var(--inverse-text); }
     .hero-image-container { width: 50vw; height: 50vh; }
     /* Drop 01: 2 cards por fila en tablet */
     .grid-section .product-item { grid-column: span 6; }
+    /* Catálogo 047 en tablet: 2 + 2 + 1 con la 5ª card centrada (arranca en la
+       columna 4 de 12). Misma especificidad que el 3+2 de escritorio, pero
+       declarado después -> gana dentro de este media query. */
+    .grid-section .product-item:nth-child(1),
+    .grid-section .product-item:nth-child(2),
+    .grid-section .product-item:nth-child(3),
+    .grid-section .product-item:nth-child(4) { grid-column: span 6; }
+    .grid-section .product-item:nth-child(5) { grid-column: 4 / span 6; }
     /* Next Drop: 2 columnas en tablet (evita cards de ~180px) */
     .next-drop-grid .product-item { grid-column: span 6; }
 }
@@ -1101,6 +1183,9 @@ footer .logo-svg { color: var(--inverse-text); }
     .lock-panel { padding: 32px 16px; }
     /* Drop 01: 1 card por fila en móvil */
     .grid-section .product-item { grid-column: span 12; }
+    /* Catálogo 047 en móvil: apilado. :nth-child(n) iguala la especificidad del
+       3+2 de escritorio (misma familia de selectores) y lo neutraliza. */
+    .grid-section .product-item:nth-child(n) { grid-column: span 12; }
     body { padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px)); }
     .mobile-bottom-nav { display: flex; }
     .next-drop-grid .product-item { grid-column: span 12; /* 1 columna en móvil */ }
